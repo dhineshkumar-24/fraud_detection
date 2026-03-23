@@ -1,0 +1,5001 @@
+transaction_amount,transaction_time,location,device_type,is_fraud
+58.14,16,Mumbai,desktop,0
+82.9,6,Mumbai,mobile,0
+51.06,6,Mumbai,mobile,0
+131.52,12,New York,tablet,0
+45.84,7,London,desktop,0
+46.75,17,New York,desktop,0
+136.39,8,New York,desktop,0
+103.17,15,London,desktop,0
+29.55,19,London,mobile,0
+78.08,11,Mumbai,mobile,0
+55.4,15,Tokyo,mobile,0
+50.14,17,Berlin,mobile,0
+120.51,8,New York,mobile,0
+17.47,10,London,desktop,0
+132.54,10,London,mobile,0
+94.16,12,Berlin,mobile,0
+24.25,15,Tokyo,desktop,0
+94.71,14,Berlin,mobile,0
+103.49,10,Tokyo,mobile,0
+83.86,21,Mumbai,desktop,0
+74.06,10,London,desktop,0
+129.82,11,Berlin,mobile,0
+67.36,22,New York,mobile,0
+151.84,11,London,desktop,0
+308.19,11,New York,mobile,1
+111.33,6,Berlin,desktop,0
+51.16,19,New York,mobile,0
+44.52,16,Tokyo,desktop,0
+57.28,15,Berlin,mobile,0
+52.72,13,New York,mobile,0
+70.52,22,Berlin,desktop,0
+96.08,21,London,mobile,0
+571.29,1,Mumbai,mobile,1
+163.63,5,London,mobile,1
+102.01,7,Tokyo,mobile,0
+59.47,11,New York,desktop,0
+151.13,11,Mumbai,desktop,0
+78.16,14,Berlin,tablet,0
+343.98,2,Mumbai,mobile,1
+134.02,19,Berlin,tablet,0
+128.86,14,New York,mobile,0
+105.64,11,Mumbai,mobile,0
+95.08,16,New York,mobile,0
+107.77,14,New York,mobile,0
+144.31,16,Mumbai,mobile,0
+24.18,22,Mumbai,mobile,0
+99.11,13,Mumbai,mobile,0
+38.02,12,New York,mobile,0
+99.13,17,New York,desktop,0
+95.74,8,Berlin,mobile,0
+138.06,6,Mumbai,mobile,0
+55.56,12,Mumbai,mobile,0
+65.89,16,Mumbai,desktop,0
+60.13,21,London,mobile,0
+80.51,7,Mumbai,mobile,0
+35.94,7,Mumbai,desktop,0
+98.19,12,Mumbai,mobile,0
+74.52,16,Berlin,desktop,0
+76.87,22,London,mobile,0
+159.55,21,New York,desktop,0
+55.53,8,New York,desktop,0
+88.76,19,Tokyo,desktop,0
+119.12,18,Mumbai,mobile,0
+38.57,22,New York,tablet,0
+74.59,12,London,tablet,0
+80.19,9,Berlin,desktop,0
+67.81,6,London,desktop,0
+80.49,9,Mumbai,mobile,0
+84.79,13,New York,mobile,0
+88.65,22,London,mobile,0
+85.16,20,London,mobile,0
+38.15,19,London,tablet,0
+145.69,9,New York,desktop,0
+90.36,20,New York,mobile,0
+54.47,20,Tokyo,desktop,0
+91.17,15,London,tablet,0
+104.56,7,Berlin,mobile,0
+113.94,6,London,mobile,0
+67.0,16,London,mobile,0
+73.77,22,Berlin,mobile,0
+69.04,14,Mumbai,mobile,0
+27.57,14,Mumbai,mobile,0
+162.45,21,Berlin,desktop,0
+98.62,21,New York,mobile,0
+74.04,14,London,desktop,0
+124.13,11,New York,mobile,0
+102.29,19,Mumbai,mobile,0
+91.18,22,Tokyo,mobile,0
+472.81,3,Mumbai,mobile,1
+51.62,18,Mumbai,mobile,0
+50.64,12,Berlin,mobile,0
+118.71,17,Berlin,mobile,0
+114.4,16,Mumbai,mobile,0
+109.59,22,New York,desktop,0
+68.25,16,London,mobile,0
+70.53,19,New York,mobile,0
+137.49,13,New York,mobile,0
+88.27,19,Berlin,mobile,0
+109.46,19,London,tablet,0
+69.17,8,London,mobile,0
+67.21,16,London,tablet,0
+55.55,7,Mumbai,tablet,0
+161.82,10,Mumbai,desktop,0
+46.31,10,Tokyo,desktop,0
+63.95,15,London,desktop,0
+181.68,10,Tokyo,mobile,0
+95.69,8,New York,tablet,0
+145.08,18,Mumbai,mobile,0
+116.37,22,Berlin,mobile,0
+174.88,9,London,mobile,0
+88.96,19,Mumbai,mobile,0
+59.14,16,Mumbai,desktop,0
+67.98,10,London,mobile,0
+44.28,16,New York,tablet,0
+80.41,8,New York,desktop,0
+164.62,9,New York,desktop,0
+82.37,6,Mumbai,desktop,0
+83.31,15,Mumbai,mobile,0
+49.31,9,Berlin,mobile,0
+101.76,22,London,mobile,0
+26.98,16,New York,tablet,0
+94.39,11,Mumbai,mobile,0
+168.67,2,Mumbai,mobile,1
+74.28,11,Berlin,mobile,0
+123.23,12,Mumbai,tablet,0
+18.8,17,Berlin,desktop,0
+83.24,20,New York,mobile,0
+826.45,4,Tokyo,tablet,1
+109.51,17,Berlin,desktop,0
+89.47,19,Mumbai,mobile,0
+19.19,20,London,desktop,0
+84.61,14,New York,desktop,0
+139.38,6,Tokyo,mobile,0
+92.76,20,New York,desktop,0
+58.37,15,Berlin,desktop,0
+57.18,14,Mumbai,tablet,0
+42.28,14,Mumbai,mobile,0
+94.34,7,New York,desktop,0
+78.75,14,London,mobile,0
+90.0,10,London,mobile,0
+42.83,12,Tokyo,mobile,0
+123.12,12,New York,mobile,0
+16.46,20,Tokyo,mobile,1
+91.24,9,Berlin,mobile,0
+43.24,15,Berlin,desktop,0
+111.82,6,New York,desktop,0
+84.17,21,New York,mobile,0
+102.58,15,London,desktop,0
+84.96,20,Tokyo,mobile,0
+93.34,7,London,mobile,0
+80.98,17,Tokyo,desktop,0
+43.33,21,New York,mobile,0
+85.3,16,Berlin,desktop,0
+550.96,16,Tokyo,tablet,1
+102.95,14,Berlin,mobile,0
+79.41,14,Mumbai,mobile,0
+56.82,6,Mumbai,desktop,0
+58.27,21,Mumbai,mobile,0
+74.09,21,New York,desktop,0
+51.55,12,New York,desktop,0
+70.21,15,Berlin,mobile,0
+88.93,15,Mumbai,mobile,0
+81.25,11,New York,mobile,0
+71.46,19,Mumbai,mobile,0
+43.75,22,Berlin,mobile,0
+127.16,20,London,desktop,0
+83.84,8,London,desktop,0
+31.47,8,Mumbai,desktop,0
+70.54,11,Tokyo,mobile,0
+63.27,19,Tokyo,desktop,0
+84.78,21,Mumbai,desktop,0
+79.98,20,New York,mobile,0
+97.33,17,Mumbai,desktop,0
+77.48,8,London,mobile,0
+70.05,18,New York,desktop,0
+44.0,9,London,tablet,0
+37.45,17,New York,desktop,0
+115.12,11,London,desktop,0
+89.2,17,London,mobile,0
+131.71,21,Mumbai,desktop,0
+144.38,13,Berlin,desktop,0
+97.9,11,London,desktop,0
+83.32,14,Berlin,desktop,0
+66.76,15,New York,mobile,0
+50.06,19,London,mobile,0
+105.4,14,Mumbai,tablet,0
+43.24,8,Tokyo,mobile,0
+94.09,18,New York,mobile,0
+67.34,11,Tokyo,mobile,0
+42.78,19,Mumbai,mobile,0
+101.88,7,Berlin,mobile,0
+28.3,19,London,mobile,0
+123.3,18,London,desktop,0
+125.65,11,Mumbai,mobile,0
+100.36,13,New York,mobile,0
+135.27,11,Berlin,desktop,0
+1.0,22,New York,mobile,0
+83.8,13,Tokyo,desktop,0
+40.62,16,Tokyo,mobile,0
+90.94,15,Berlin,desktop,0
+30.53,7,Berlin,desktop,0
+91.93,7,Berlin,mobile,0
+141.34,9,Berlin,mobile,0
+99.89,10,Tokyo,desktop,0
+101.71,13,Mumbai,desktop,0
+86.06,9,Berlin,mobile,0
+91.34,12,Mumbai,mobile,0
+93.13,19,New York,mobile,0
+107.13,11,New York,desktop,0
+93.9,6,Mumbai,mobile,0
+93.03,14,New York,desktop,0
+108.83,19,Tokyo,mobile,0
+105.17,13,London,mobile,0
+78.75,16,New York,mobile,0
+1.0,10,New York,mobile,0
+41.48,19,New York,desktop,0
+798.17,14,Mumbai,tablet,1
+51.52,20,London,tablet,0
+62.75,21,Tokyo,mobile,0
+91.9,8,Tokyo,mobile,0
+120.93,7,Berlin,mobile,0
+73.43,18,Berlin,desktop,0
+85.21,8,London,mobile,0
+12.91,9,Mumbai,mobile,0
+100.21,10,Mumbai,desktop,0
+40.63,12,Mumbai,mobile,0
+13.16,12,London,tablet,0
+1.0,9,New York,tablet,0
+66.98,14,Tokyo,desktop,0
+109.54,10,New York,mobile,0
+41.37,20,Mumbai,mobile,0
+118.17,20,London,desktop,0
+58.0,10,Mumbai,desktop,0
+43.03,20,New York,desktop,0
+28.78,19,London,desktop,0
+113.64,21,Tokyo,mobile,0
+64.29,19,Berlin,mobile,0
+71.4,21,Mumbai,mobile,0
+117.77,14,New York,mobile,0
+195.17,4,Mumbai,mobile,1
+81.21,17,Mumbai,desktop,0
+12.21,6,Mumbai,mobile,0
+53.21,7,New York,mobile,0
+63.17,18,London,mobile,0
+60.37,22,London,mobile,0
+82.01,20,Berlin,mobile,0
+101.11,7,New York,mobile,0
+114.84,22,New York,desktop,0
+1.0,6,Mumbai,mobile,0
+137.27,7,Berlin,desktop,0
+62.86,10,New York,desktop,0
+55.28,14,London,mobile,0
+98.77,8,New York,desktop,0
+91.55,18,Tokyo,mobile,0
+1.0,14,London,desktop,0
+72.27,22,London,tablet,0
+134.89,17,Berlin,mobile,0
+79.02,15,London,desktop,0
+108.13,13,Mumbai,mobile,0
+65.59,15,Mumbai,tablet,0
+64.06,14,New York,desktop,0
+52.21,17,New York,desktop,0
+76.57,18,Tokyo,desktop,0
+88.03,8,London,desktop,0
+51.67,6,New York,desktop,0
+83.9,17,Mumbai,mobile,0
+143.58,6,London,mobile,0
+96.11,8,London,mobile,0
+56.79,17,Berlin,desktop,0
+85.5,16,New York,desktop,0
+163.39,22,London,desktop,0
+83.41,6,Mumbai,desktop,0
+307.83,0,London,mobile,1
+82.31,18,New York,mobile,0
+94.51,10,Berlin,mobile,0
+110.53,11,London,desktop,0
+79.21,17,Berlin,mobile,0
+74.07,14,Berlin,desktop,0
+37.55,16,London,desktop,0
+86.35,13,Mumbai,mobile,0
+86.64,14,New York,desktop,0
+110.4,13,Mumbai,desktop,0
+82.04,12,Berlin,mobile,0
+40.7,12,London,desktop,0
+89.91,20,Mumbai,mobile,0
+121.99,10,Mumbai,mobile,0
+111.04,19,Tokyo,mobile,0
+69.04,10,Berlin,tablet,0
+32.75,9,London,mobile,0
+151.23,11,New York,desktop,0
+92.83,21,Berlin,desktop,0
+90.66,18,Mumbai,mobile,0
+114.99,8,London,desktop,0
+15.03,10,Mumbai,desktop,0
+69.85,20,New York,desktop,0
+86.21,13,London,mobile,0
+67.59,12,New York,tablet,0
+88.2,14,Mumbai,desktop,0
+56.51,12,New York,mobile,0
+39.78,21,London,mobile,0
+102.23,14,New York,desktop,0
+65.75,16,New York,desktop,0
+59.28,18,London,mobile,0
+104.31,8,London,desktop,0
+33.72,7,London,mobile,0
+55.46,18,New York,desktop,0
+89.29,15,Mumbai,desktop,0
+144.48,17,New York,mobile,0
+81.84,15,New York,mobile,0
+88.24,18,London,mobile,0
+90.06,21,Mumbai,mobile,0
+150.77,17,Mumbai,mobile,0
+127.91,8,New York,mobile,0
+378.25,5,Mumbai,desktop,1
+91.34,22,London,mobile,0
+76.16,13,Mumbai,mobile,0
+65.66,18,New York,mobile,0
+46.07,19,Tokyo,desktop,0
+5.0,17,Mumbai,mobile,1
+33.25,10,Berlin,mobile,0
+280.57,3,Berlin,tablet,1
+164.79,6,New York,desktop,0
+43.34,6,Berlin,mobile,0
+87.03,13,Tokyo,mobile,0
+118.12,12,Mumbai,desktop,0
+65.57,16,London,mobile,0
+57.88,16,London,mobile,0
+60.98,16,London,mobile,0
+93.16,22,Mumbai,mobile,0
+114.34,20,Mumbai,mobile,0
+69.35,22,New York,mobile,0
+70.03,16,Berlin,mobile,0
+75.93,14,London,mobile,0
+102.15,7,Berlin,mobile,0
+74.04,8,Mumbai,tablet,0
+81.35,11,Mumbai,mobile,0
+118.5,22,Mumbai,desktop,0
+69.25,20,London,mobile,0
+71.05,12,London,mobile,0
+47.57,19,Berlin,mobile,0
+15.72,19,New York,mobile,0
+100.61,15,Tokyo,mobile,0
+5.48,7,New York,tablet,0
+53.11,8,Tokyo,mobile,0
+85.65,15,Berlin,mobile,0
+101.82,6,Berlin,desktop,0
+260.47,0,Tokyo,tablet,1
+10.92,10,Tokyo,desktop,0
+108.66,10,London,mobile,0
+63.61,8,London,mobile,0
+84.87,14,Tokyo,desktop,0
+87.75,16,Berlin,desktop,0
+66.88,11,Mumbai,mobile,0
+71.18,22,New York,mobile,0
+330.78,3,New York,mobile,1
+140.5,17,Berlin,desktop,0
+91.79,10,Tokyo,desktop,0
+92.89,15,Berlin,desktop,0
+92.79,7,New York,mobile,0
+57.58,7,New York,tablet,0
+59.2,21,London,tablet,0
+103.29,21,Mumbai,desktop,0
+88.65,20,Tokyo,desktop,0
+78.63,15,Berlin,mobile,0
+107.47,11,Tokyo,desktop,0
+124.09,21,Tokyo,mobile,0
+98.63,21,London,mobile,0
+93.75,13,Tokyo,mobile,0
+61.75,7,New York,mobile,0
+58.41,6,Mumbai,desktop,0
+78.23,17,New York,desktop,0
+24.5,17,New York,desktop,0
+109.4,6,Berlin,desktop,0
+62.73,22,Mumbai,desktop,0
+34.96,16,Tokyo,tablet,0
+57.4,7,London,tablet,0
+99.1,21,New York,mobile,0
+71.42,11,London,desktop,0
+116.59,19,Tokyo,desktop,0
+42.36,12,Mumbai,mobile,0
+68.83,14,London,mobile,0
+91.42,21,New York,mobile,0
+69.25,17,London,mobile,0
+122.09,15,London,mobile,0
+25.3,19,Tokyo,mobile,0
+25.15,6,Berlin,mobile,0
+53.22,10,London,mobile,0
+69.62,16,Berlin,desktop,0
+138.93,16,Berlin,mobile,0
+61.27,8,New York,mobile,0
+2.5,19,London,mobile,0
+93.6,10,New York,desktop,0
+56.66,10,Mumbai,desktop,0
+73.3,9,London,desktop,0
+103.33,10,Berlin,mobile,0
+83.99,8,London,mobile,0
+85.11,20,London,desktop,0
+62.27,15,New York,mobile,0
+37.49,7,Mumbai,mobile,0
+106.54,16,Berlin,mobile,0
+48.05,12,Tokyo,desktop,0
+111.33,17,Berlin,mobile,0
+72.9,15,Mumbai,mobile,0
+48.59,22,London,mobile,0
+105.44,6,New York,desktop,0
+81.55,20,Berlin,mobile,0
+42.74,11,Mumbai,desktop,0
+59.77,20,Tokyo,desktop,0
+98.35,8,London,desktop,0
+106.33,6,London,desktop,0
+23.99,15,London,mobile,0
+72.77,10,London,mobile,0
+87.4,13,New York,mobile,0
+99.68,16,New York,mobile,0
+28.12,22,New York,mobile,0
+99.39,11,New York,mobile,0
+19.54,10,Tokyo,mobile,0
+409.03,6,London,mobile,1
+107.74,18,London,mobile,0
+31.84,16,Mumbai,mobile,0
+23.71,20,London,mobile,0
+99.4,19,Berlin,desktop,0
+75.98,10,London,desktop,0
+52.26,21,London,mobile,0
+47.01,16,New York,desktop,0
+368.84,2,New York,mobile,1
+17.88,18,New York,desktop,0
+88.29,13,Mumbai,mobile,0
+335.26,5,Mumbai,mobile,1
+1.0,9,London,desktop,0
+119.48,9,New York,mobile,0
+129.99,12,Mumbai,desktop,0
+58.43,16,Berlin,mobile,0
+43.42,18,New York,mobile,0
+180.01,6,New York,tablet,0
+80.7,12,London,desktop,0
+116.18,7,New York,mobile,0
+63.35,19,New York,mobile,0
+85.6,20,New York,mobile,0
+51.39,21,Berlin,mobile,0
+12.36,13,London,desktop,0
+95.99,10,Tokyo,mobile,0
+81.61,21,New York,desktop,0
+147.3,11,London,desktop,0
+17.81,8,New York,tablet,0
+71.72,6,London,desktop,0
+85.93,10,Mumbai,desktop,0
+56.69,12,New York,tablet,0
+88.49,19,Tokyo,mobile,0
+77.21,11,Mumbai,desktop,0
+33.42,12,London,desktop,0
+145.74,17,Mumbai,mobile,0
+49.66,13,New York,desktop,0
+73.61,17,London,desktop,0
+35.09,22,Berlin,mobile,0
+66.19,12,New York,desktop,0
+101.17,21,New York,desktop,0
+53.72,11,New York,desktop,0
+19.3,14,Mumbai,desktop,0
+88.85,12,Mumbai,mobile,0
+140.89,11,Berlin,mobile,0
+20.36,11,Berlin,mobile,0
+97.85,6,Berlin,mobile,0
+74.34,9,Berlin,mobile,0
+132.15,11,Mumbai,mobile,0
+58.71,21,Berlin,mobile,0
+123.15,21,New York,mobile,0
+114.72,14,New York,desktop,0
+465.91,2,Mumbai,desktop,1
+41.66,6,Berlin,mobile,0
+80.99,21,New York,mobile,0
+63.75,10,London,mobile,0
+91.7,21,New York,tablet,0
+96.29,20,London,desktop,0
+105.41,7,New York,tablet,0
+107.3,9,Tokyo,tablet,0
+106.26,16,Berlin,mobile,0
+139.85,6,Mumbai,desktop,0
+47.7,22,Berlin,desktop,0
+55.64,9,New York,desktop,0
+90.69,15,London,mobile,0
+114.41,9,Berlin,desktop,0
+45.53,10,Mumbai,mobile,0
+86.22,10,New York,mobile,0
+25.27,13,New York,tablet,0
+67.8,9,Berlin,mobile,0
+88.13,22,Berlin,mobile,0
+104.07,15,London,desktop,0
+112.06,17,Mumbai,tablet,0
+94.71,6,Mumbai,mobile,0
+117.4,8,Mumbai,mobile,0
+22.76,18,Berlin,tablet,0
+1.0,20,New York,desktop,0
+105.61,21,Mumbai,desktop,0
+123.68,11,Mumbai,desktop,0
+29.8,8,Mumbai,desktop,0
+71.13,18,Berlin,mobile,0
+51.22,13,Berlin,mobile,0
+78.51,9,New York,desktop,0
+54.01,18,Tokyo,mobile,0
+106.92,11,Tokyo,mobile,0
+14.0,21,Tokyo,desktop,0
+44.45,8,London,mobile,0
+87.55,8,London,tablet,0
+1.0,15,New York,tablet,0
+87.83,10,London,mobile,0
+66.78,19,Tokyo,desktop,0
+89.74,16,Tokyo,desktop,0
+150.31,13,Berlin,mobile,0
+30.83,16,London,mobile,0
+74.01,16,Mumbai,mobile,0
+20.1,6,Berlin,desktop,0
+83.66,13,Berlin,tablet,0
+106.84,10,London,mobile,0
+68.28,21,Mumbai,tablet,0
+125.62,18,Tokyo,mobile,0
+22.34,21,New York,mobile,0
+29.35,19,New York,mobile,0
+80.22,19,Tokyo,mobile,0
+148.41,11,New York,mobile,0
+57.5,15,New York,mobile,0
+100.89,12,London,tablet,0
+101.49,8,Berlin,mobile,0
+116.61,6,London,desktop,0
+50.22,20,Tokyo,desktop,0
+120.99,14,Tokyo,mobile,0
+52.33,8,Tokyo,mobile,0
+72.04,10,London,desktop,0
+68.28,8,London,tablet,0
+103.09,11,New York,mobile,1
+56.33,13,Berlin,mobile,0
+116.06,19,London,mobile,0
+55.45,13,London,mobile,0
+85.34,18,London,desktop,0
+125.48,7,Mumbai,desktop,0
+44.17,18,London,mobile,0
+95.83,20,New York,desktop,0
+131.38,11,London,mobile,0
+90.19,20,London,desktop,0
+347.71,12,Mumbai,mobile,1
+71.18,10,Tokyo,mobile,0
+121.24,20,Mumbai,desktop,0
+106.22,14,New York,desktop,0
+79.73,13,London,mobile,0
+82.58,13,Berlin,mobile,0
+78.04,6,Berlin,desktop,0
+24.63,9,Berlin,desktop,0
+69.24,17,New York,desktop,0
+81.62,8,Tokyo,mobile,0
+38.82,14,New York,mobile,0
+57.34,17,Berlin,mobile,0
+62.24,13,Tokyo,mobile,0
+121.88,12,Tokyo,mobile,0
+105.0,22,New York,tablet,0
+64.75,20,Tokyo,desktop,0
+131.71,8,New York,desktop,0
+38.44,13,New York,mobile,0
+363.43,7,New York,mobile,1
+247.94,16,Mumbai,desktop,1
+118.98,13,Mumbai,mobile,0
+1.0,6,Tokyo,mobile,0
+42.24,22,London,desktop,0
+129.94,14,Mumbai,desktop,0
+97.37,11,Mumbai,desktop,0
+77.03,16,Berlin,mobile,0
+91.41,3,Mumbai,mobile,1
+69.33,22,London,desktop,0
+103.75,16,Tokyo,mobile,0
+15.01,9,Mumbai,mobile,0
+94.61,11,London,tablet,0
+899.39,2,Mumbai,mobile,1
+77.51,10,Tokyo,mobile,0
+76.71,19,Mumbai,desktop,0
+53.93,17,London,desktop,0
+35.35,21,Mumbai,desktop,0
+422.83,5,Mumbai,mobile,1
+142.0,6,New York,desktop,0
+48.94,22,Mumbai,desktop,0
+120.23,15,London,tablet,0
+103.19,8,New York,desktop,0
+122.92,13,London,desktop,0
+80.74,13,Berlin,mobile,0
+73.49,21,New York,mobile,0
+68.94,16,Berlin,tablet,0
+48.1,17,Mumbai,mobile,0
+88.98,11,New York,mobile,0
+19.14,13,New York,mobile,0
+88.98,19,New York,desktop,0
+36.45,20,London,tablet,0
+77.26,20,New York,desktop,0
+70.13,18,New York,desktop,0
+19.34,8,London,desktop,0
+94.17,8,Mumbai,mobile,0
+108.04,9,Mumbai,tablet,0
+76.08,14,New York,mobile,0
+67.24,9,Berlin,mobile,0
+51.55,17,Mumbai,desktop,0
+93.67,19,Berlin,tablet,0
+114.09,13,New York,mobile,0
+105.54,20,Berlin,tablet,0
+113.17,9,Tokyo,mobile,0
+73.41,6,London,mobile,0
+71.02,11,Berlin,mobile,0
+132.56,13,New York,desktop,0
+70.82,15,Mumbai,desktop,0
+97.08,7,Mumbai,desktop,0
+96.49,13,New York,mobile,0
+99.61,9,Mumbai,desktop,0
+24.91,18,New York,desktop,0
+5.0,20,London,mobile,1
+122.2,11,London,mobile,0
+1.0,7,Berlin,mobile,0
+76.41,16,New York,mobile,0
+86.92,9,New York,desktop,0
+87.54,7,Berlin,tablet,0
+37.42,13,London,desktop,0
+160.49,17,New York,mobile,0
+142.92,22,Berlin,desktop,0
+46.44,9,Tokyo,tablet,0
+33.71,21,London,mobile,0
+87.13,22,New York,mobile,0
+113.81,20,London,desktop,0
+61.78,14,London,desktop,0
+47.99,7,New York,mobile,0
+124.45,17,London,mobile,0
+85.42,11,Berlin,mobile,0
+97.46,13,Berlin,mobile,0
+25.12,20,New York,mobile,0
+96.98,22,New York,desktop,0
+126.51,8,London,tablet,0
+52.07,14,New York,mobile,0
+88.46,11,New York,desktop,0
+42.82,15,Tokyo,tablet,0
+93.96,16,Tokyo,desktop,0
+78.87,6,New York,mobile,0
+72.93,20,Mumbai,mobile,0
+57.04,11,New York,mobile,0
+47.34,19,Berlin,desktop,0
+136.12,19,London,mobile,1
+43.35,13,New York,mobile,0
+97.2,15,Mumbai,mobile,0
+116.84,17,Mumbai,desktop,0
+106.24,6,London,desktop,0
+112.47,6,Mumbai,mobile,0
+100.17,17,Mumbai,mobile,0
+75.03,12,Tokyo,tablet,0
+93.25,17,Tokyo,mobile,0
+96.88,19,London,mobile,0
+93.27,14,Berlin,desktop,0
+115.11,13,Berlin,mobile,0
+71.88,12,London,desktop,0
+69.53,10,New York,desktop,0
+78.52,11,New York,desktop,0
+98.98,10,Berlin,tablet,0
+81.12,14,Berlin,mobile,0
+53.75,8,Tokyo,desktop,0
+88.24,15,New York,mobile,0
+74.41,8,New York,mobile,0
+125.1,7,London,desktop,0
+57.23,12,Mumbai,desktop,0
+98.99,12,Berlin,tablet,0
+102.1,10,Mumbai,mobile,0
+88.98,19,Mumbai,desktop,0
+53.32,9,Tokyo,desktop,0
+88.21,17,Mumbai,mobile,0
+125.04,11,Mumbai,desktop,0
+25.2,22,Tokyo,mobile,0
+104.15,21,Berlin,mobile,0
+80.36,19,Berlin,mobile,0
+126.22,10,London,mobile,0
+82.45,6,New York,mobile,0
+48.68,6,New York,mobile,0
+82.76,16,Tokyo,desktop,0
+17.57,14,Berlin,mobile,0
+16.9,12,Berlin,desktop,0
+32.75,17,New York,desktop,0
+148.81,8,Berlin,desktop,0
+49.61,18,Berlin,mobile,0
+51.68,14,New York,desktop,0
+40.32,8,London,mobile,0
+35.45,7,Tokyo,mobile,0
+68.19,18,New York,desktop,0
+95.31,22,London,mobile,0
+67.17,16,New York,mobile,0
+38.53,18,New York,mobile,0
+134.15,18,Mumbai,mobile,0
+44.18,11,Berlin,mobile,0
+120.56,14,London,mobile,0
+132.89,14,Mumbai,desktop,0
+359.02,16,London,mobile,1
+100.21,14,New York,desktop,0
+90.26,16,Tokyo,mobile,0
+28.52,16,Tokyo,desktop,0
+35.92,6,New York,desktop,0
+87.54,7,New York,mobile,0
+38.39,8,Berlin,mobile,0
+95.01,9,New York,desktop,0
+61.01,21,London,mobile,0
+35.27,16,New York,mobile,0
+69.59,15,London,desktop,0
+68.57,9,Tokyo,mobile,0
+100.02,7,Tokyo,mobile,0
+117.3,14,Mumbai,desktop,0
+57.05,15,Tokyo,desktop,0
+372.0,3,Mumbai,desktop,1
+237.43,11,New York,mobile,1
+83.76,19,New York,tablet,0
+91.95,12,Tokyo,desktop,0
+93.47,16,Berlin,desktop,0
+51.08,6,Mumbai,desktop,0
+88.98,11,London,mobile,0
+78.49,11,Berlin,desktop,0
+87.7,12,New York,mobile,0
+67.07,12,London,mobile,0
+66.09,13,Berlin,mobile,0
+60.34,15,London,mobile,0
+12.14,6,New York,mobile,0
+57.15,7,New York,mobile,0
+109.02,8,New York,mobile,0
+32.12,9,London,desktop,0
+9.9,7,New York,mobile,0
+85.24,11,London,mobile,0
+91.78,10,Tokyo,desktop,0
+68.85,16,Mumbai,mobile,0
+28.6,18,Berlin,mobile,0
+473.17,15,New York,mobile,1
+41.73,22,Mumbai,mobile,0
+76.63,12,Berlin,mobile,0
+78.23,6,London,mobile,0
+79.28,7,Berlin,desktop,0
+545.41,4,Berlin,tablet,1
+124.61,20,New York,desktop,0
+77.77,14,London,desktop,0
+116.57,14,New York,desktop,0
+193.39,5,Mumbai,mobile,1
+154.39,16,Mumbai,mobile,1
+114.64,13,London,mobile,0
+122.5,22,Mumbai,mobile,0
+136.42,15,Mumbai,desktop,0
+135.07,17,Mumbai,mobile,0
+65.21,6,Berlin,mobile,0
+103.19,11,New York,mobile,0
+138.27,15,Tokyo,desktop,0
+61.04,8,Berlin,mobile,0
+203.51,1,New York,mobile,1
+53.57,20,Berlin,desktop,0
+98.94,18,New York,desktop,0
+56.34,15,London,mobile,0
+84.6,8,New York,mobile,0
+125.4,15,New York,mobile,0
+55.79,6,Berlin,desktop,0
+147.38,22,Berlin,tablet,0
+313.85,1,Mumbai,desktop,1
+221.55,1,Berlin,mobile,1
+41.44,7,Mumbai,mobile,0
+18.51,19,London,desktop,0
+107.04,19,Mumbai,mobile,0
+49.71,10,Berlin,mobile,0
+154.2,15,Berlin,desktop,0
+67.04,7,Mumbai,mobile,0
+128.54,19,Mumbai,mobile,0
+114.98,9,Mumbai,mobile,0
+108.32,20,London,desktop,0
+51.35,15,New York,mobile,0
+74.22,14,New York,mobile,0
+47.77,6,Tokyo,mobile,0
+36.78,16,Berlin,mobile,0
+118.51,12,Mumbai,desktop,0
+81.44,9,London,mobile,0
+110.52,18,London,mobile,0
+89.71,20,New York,desktop,0
+45.08,21,Tokyo,mobile,0
+40.89,14,New York,desktop,0
+72.82,6,Berlin,mobile,0
+67.81,16,New York,mobile,0
+121.71,11,London,desktop,0
+115.9,21,London,mobile,0
+136.15,17,Berlin,mobile,0
+1.0,12,New York,desktop,0
+69.49,15,New York,mobile,0
+52.5,18,Tokyo,mobile,0
+123.03,15,Mumbai,mobile,0
+85.66,22,London,desktop,0
+67.84,22,Mumbai,mobile,0
+104.04,8,New York,tablet,0
+83.98,22,Mumbai,desktop,0
+30.24,16,New York,mobile,0
+108.2,9,Mumbai,mobile,0
+68.19,14,New York,desktop,0
+43.87,7,London,desktop,0
+112.18,6,Berlin,mobile,0
+31.08,21,London,desktop,0
+55.69,17,Mumbai,mobile,0
+86.04,10,London,mobile,0
+294.63,23,London,mobile,1
+95.24,18,Mumbai,desktop,0
+87.65,9,Mumbai,desktop,0
+78.59,16,Berlin,mobile,0
+89.64,22,Mumbai,desktop,0
+87.94,18,London,mobile,0
+167.29,12,London,mobile,0
+72.59,16,Berlin,mobile,0
+89.15,8,Mumbai,desktop,0
+64.6,9,Mumbai,tablet,0
+101.57,17,Berlin,mobile,0
+40.66,20,Berlin,tablet,0
+150.46,11,Tokyo,desktop,0
+20.27,8,New York,desktop,0
+95.9,12,Berlin,tablet,0
+142.54,1,Tokyo,mobile,1
+141.38,14,Berlin,mobile,0
+10.09,6,New York,mobile,0
+65.59,14,London,mobile,0
+73.92,6,New York,tablet,0
+83.56,12,Mumbai,mobile,0
+91.92,11,Mumbai,desktop,0
+96.05,12,New York,mobile,0
+13.57,12,New York,mobile,0
+63.41,0,Berlin,mobile,1
+62.74,22,Mumbai,mobile,0
+96.71,20,Mumbai,mobile,0
+35.33,2,Mumbai,mobile,1
+77.35,16,Berlin,mobile,0
+36.01,18,Mumbai,desktop,0
+84.94,6,Berlin,mobile,0
+86.26,10,London,mobile,0
+94.48,18,Tokyo,desktop,0
+90.41,22,New York,mobile,0
+139.53,8,Tokyo,desktop,0
+57.28,6,New York,desktop,0
+91.86,14,New York,desktop,0
+115.94,14,London,tablet,0
+109.63,12,Mumbai,desktop,0
+352.64,9,Mumbai,mobile,1
+43.35,13,Tokyo,mobile,0
+125.15,13,New York,desktop,0
+525.29,4,Tokyo,mobile,1
+67.72,6,New York,mobile,0
+109.24,15,New York,desktop,0
+19.29,13,New York,mobile,0
+54.31,18,Mumbai,desktop,0
+100.39,15,Mumbai,mobile,0
+23.47,13,Tokyo,desktop,0
+66.71,9,New York,desktop,0
+53.97,21,Tokyo,tablet,0
+106.23,16,Berlin,mobile,0
+4.54,8,London,desktop,0
+55.74,17,Mumbai,desktop,0
+260.93,21,Berlin,tablet,1
+93.63,15,Mumbai,mobile,0
+59.81,6,London,desktop,0
+78.25,17,Mumbai,desktop,0
+79.22,21,London,mobile,0
+38.34,22,London,mobile,0
+142.38,15,London,desktop,0
+74.59,14,Mumbai,mobile,0
+31.94,18,New York,mobile,0
+57.1,22,Mumbai,desktop,0
+42.52,6,London,desktop,0
+93.7,8,New York,mobile,0
+65.79,19,New York,mobile,0
+83.75,14,London,desktop,0
+103.88,10,Mumbai,mobile,0
+46.94,7,Berlin,desktop,0
+171.93,21,Berlin,mobile,0
+111.12,12,London,mobile,0
+92.06,8,New York,desktop,0
+161.59,13,London,tablet,0
+156.51,10,New York,mobile,0
+139.54,2,Mumbai,mobile,1
+81.88,16,Berlin,desktop,0
+69.72,7,New York,mobile,0
+102.54,16,Mumbai,mobile,0
+48.72,6,New York,mobile,0
+119.83,7,New York,mobile,0
+69.09,14,Tokyo,mobile,0
+105.88,6,London,desktop,0
+68.21,18,New York,desktop,0
+55.39,18,Berlin,mobile,0
+62.49,10,London,mobile,0
+101.22,22,London,desktop,0
+4.03,19,New York,desktop,0
+60.82,17,London,desktop,0
+82.27,18,London,mobile,0
+55.91,13,London,mobile,0
+90.98,16,Tokyo,mobile,0
+94.94,12,New York,mobile,0
+179.59,13,New York,mobile,0
+61.7,20,New York,mobile,0
+76.56,6,Tokyo,tablet,0
+105.75,8,New York,mobile,0
+409.23,1,Mumbai,desktop,1
+32.44,6,London,tablet,0
+42.99,15,Tokyo,desktop,0
+94.21,17,Berlin,mobile,0
+83.02,6,Tokyo,mobile,0
+79.02,7,Berlin,mobile,0
+58.71,12,Tokyo,mobile,0
+52.15,16,New York,desktop,0
+117.85,18,Berlin,mobile,0
+95.49,9,New York,desktop,0
+70.27,8,Tokyo,tablet,0
+91.66,7,Tokyo,tablet,0
+77.55,11,New York,desktop,0
+282.94,3,Berlin,mobile,1
+35.3,16,Mumbai,mobile,0
+55.85,20,Mumbai,desktop,0
+68.53,12,Berlin,mobile,0
+78.79,6,Berlin,tablet,0
+59.85,10,Berlin,desktop,0
+1.19,12,New York,desktop,0
+91.56,7,Mumbai,mobile,0
+118.85,8,New York,desktop,0
+87.53,18,London,mobile,0
+65.71,22,New York,mobile,0
+74.59,12,New York,mobile,0
+34.82,11,London,desktop,0
+107.15,18,London,mobile,0
+106.54,22,Mumbai,desktop,0
+102.52,6,Tokyo,mobile,0
+107.83,11,Tokyo,mobile,0
+76.33,15,Mumbai,desktop,0
+14.27,20,London,tablet,0
+79.02,11,Berlin,mobile,0
+34.23,10,Tokyo,mobile,0
+126.27,10,Berlin,mobile,0
+101.96,12,Tokyo,mobile,0
+541.84,14,Berlin,mobile,1
+64.9,10,Mumbai,mobile,0
+160.84,22,London,desktop,0
+110.03,21,London,desktop,0
+81.2,20,New York,desktop,0
+63.83,6,New York,desktop,0
+99.19,22,Mumbai,mobile,0
+20.18,13,London,mobile,0
+33.71,12,Tokyo,desktop,0
+82.77,12,New York,tablet,0
+51.8,10,New York,mobile,0
+181.99,18,Tokyo,mobile,0
+124.72,1,New York,mobile,1
+76.93,6,Mumbai,desktop,0
+26.01,7,Mumbai,mobile,0
+314.64,23,Berlin,mobile,1
+97.78,15,Tokyo,desktop,0
+117.72,8,New York,desktop,0
+133.07,18,Tokyo,mobile,0
+36.28,12,New York,mobile,0
+41.75,20,New York,tablet,0
+7.45,20,New York,mobile,0
+48.43,10,Berlin,mobile,0
+62.77,9,Tokyo,desktop,0
+66.41,15,London,mobile,0
+35.16,11,Berlin,mobile,0
+120.21,14,New York,mobile,0
+61.33,17,Mumbai,mobile,0
+75.41,13,New York,mobile,0
+38.65,20,New York,desktop,0
+114.86,13,New York,desktop,0
+78.22,19,New York,mobile,0
+33.75,15,New York,desktop,0
+24.45,16,Mumbai,desktop,0
+61.52,6,Berlin,mobile,0
+80.44,14,Mumbai,desktop,0
+107.0,15,New York,mobile,0
+77.76,15,New York,mobile,0
+168.22,7,Berlin,mobile,0
+74.45,16,Berlin,mobile,0
+72.4,9,Tokyo,mobile,0
+142.2,8,Berlin,mobile,0
+18.52,14,London,desktop,0
+118.82,10,New York,desktop,0
+96.83,6,Tokyo,desktop,0
+50.4,17,New York,mobile,0
+1.0,13,Berlin,mobile,0
+111.45,13,Tokyo,desktop,0
+117.85,15,London,mobile,0
+77.8,13,New York,mobile,0
+51.78,10,Berlin,mobile,0
+72.04,12,Berlin,desktop,0
+129.81,19,New York,mobile,0
+134.65,12,Tokyo,desktop,0
+61.47,9,Mumbai,mobile,0
+83.53,8,New York,mobile,0
+94.07,19,London,desktop,0
+142.19,16,Tokyo,tablet,0
+53.67,21,Mumbai,desktop,0
+172.22,21,New York,mobile,0
+66.59,9,London,mobile,0
+311.23,3,London,mobile,1
+267.17,2,Tokyo,mobile,1
+90.13,20,London,mobile,0
+102.76,16,Mumbai,mobile,0
+104.66,19,New York,mobile,0
+80.47,21,Tokyo,tablet,0
+44.86,18,Tokyo,desktop,0
+60.37,8,Berlin,mobile,0
+81.96,20,London,mobile,0
+115.59,6,New York,desktop,0
+140.46,13,New York,desktop,0
+59.59,21,London,tablet,0
+148.25,22,London,mobile,0
+93.37,16,London,mobile,0
+50.42,8,London,mobile,0
+98.43,8,Tokyo,mobile,0
+44.88,7,London,desktop,0
+151.1,7,London,mobile,0
+402.65,1,London,desktop,1
+75.2,15,Mumbai,mobile,0
+99.46,22,Berlin,mobile,0
+115.98,12,Mumbai,tablet,0
+138.25,17,London,mobile,0
+34.09,12,London,mobile,0
+78.06,7,New York,desktop,0
+72.28,10,Berlin,desktop,0
+33.33,9,Berlin,mobile,0
+84.44,8,London,desktop,0
+48.31,17,Tokyo,mobile,0
+324.37,23,Tokyo,mobile,1
+138.49,15,Berlin,mobile,0
+79.06,8,New York,mobile,0
+100.68,22,Berlin,mobile,0
+256.44,14,Mumbai,tablet,1
+73.72,10,New York,desktop,0
+105.07,21,Berlin,desktop,0
+104.07,17,Berlin,desktop,0
+114.35,20,New York,mobile,0
+97.26,9,New York,mobile,0
+83.55,12,New York,tablet,0
+447.15,2,Mumbai,desktop,1
+135.22,16,New York,desktop,0
+131.18,14,Tokyo,desktop,0
+5.0,12,London,desktop,1
+77.44,9,New York,mobile,0
+14.96,18,Berlin,mobile,0
+90.36,11,Mumbai,mobile,0
+64.62,16,London,mobile,0
+112.61,10,New York,tablet,0
+58.34,21,London,desktop,0
+139.7,16,Berlin,mobile,0
+6.22,9,New York,mobile,0
+90.55,11,Tokyo,tablet,0
+96.72,14,New York,mobile,0
+100.45,13,New York,mobile,0
+122.76,20,Mumbai,tablet,0
+78.44,14,Berlin,mobile,0
+87.84,6,New York,mobile,0
+35.58,14,London,mobile,0
+21.39,21,Tokyo,mobile,0
+73.88,20,Mumbai,desktop,0
+73.17,22,Mumbai,desktop,0
+135.13,17,London,mobile,0
+18.13,21,Berlin,desktop,0
+12.96,9,New York,mobile,0
+87.57,22,London,desktop,0
+69.73,18,Mumbai,mobile,0
+76.86,7,Mumbai,desktop,0
+473.84,0,Mumbai,mobile,1
+117.0,11,Berlin,mobile,0
+39.28,8,Tokyo,desktop,0
+65.78,11,Mumbai,desktop,0
+76.92,17,New York,desktop,0
+31.77,8,Mumbai,mobile,0
+39.33,20,London,desktop,0
+6.59,17,New York,mobile,0
+140.63,20,London,desktop,0
+183.59,3,Mumbai,mobile,1
+54.16,14,London,desktop,0
+107.28,7,London,mobile,0
+112.74,21,New York,desktop,0
+78.29,16,London,mobile,0
+96.98,8,Mumbai,mobile,0
+61.65,6,Berlin,mobile,0
+46.14,10,London,desktop,0
+43.15,21,New York,mobile,0
+105.28,11,Mumbai,tablet,0
+73.81,16,Berlin,tablet,0
+130.89,17,Berlin,mobile,0
+76.73,16,Tokyo,tablet,0
+62.85,6,London,mobile,0
+77.04,21,New York,mobile,0
+33.58,20,Tokyo,mobile,0
+71.4,14,Berlin,mobile,0
+74.16,21,Berlin,mobile,0
+105.88,17,Tokyo,desktop,0
+72.4,9,Berlin,desktop,0
+44.05,22,London,desktop,0
+108.59,8,Mumbai,desktop,0
+125.71,7,London,desktop,0
+46.45,6,Tokyo,mobile,0
+157.37,18,Mumbai,mobile,0
+69.91,19,Mumbai,mobile,0
+144.54,21,Tokyo,desktop,0
+121.69,17,London,mobile,0
+64.31,8,Mumbai,desktop,0
+58.09,4,Mumbai,mobile,1
+75.41,20,Mumbai,mobile,0
+76.38,9,London,tablet,0
+81.26,17,London,desktop,0
+102.31,14,New York,desktop,0
+121.67,20,Tokyo,mobile,0
+32.11,7,Mumbai,desktop,0
+91.73,9,Berlin,desktop,0
+71.46,15,New York,mobile,0
+129.44,15,Berlin,desktop,0
+54.75,16,Mumbai,mobile,0
+82.56,8,London,mobile,0
+51.14,19,Mumbai,mobile,0
+51.67,6,Mumbai,mobile,0
+106.43,22,Mumbai,desktop,0
+88.32,20,London,desktop,0
+103.94,18,London,desktop,0
+72.16,19,Tokyo,desktop,0
+127.69,12,New York,desktop,0
+109.91,9,London,mobile,0
+91.37,20,London,desktop,0
+134.25,7,Berlin,desktop,0
+53.89,20,London,mobile,0
+66.46,13,New York,desktop,0
+50.83,20,London,mobile,0
+56.0,6,New York,mobile,0
+99.48,21,Mumbai,mobile,0
+92.94,7,New York,mobile,0
+74.96,12,New York,mobile,0
+79.82,6,Berlin,mobile,0
+101.85,11,Mumbai,mobile,0
+108.72,10,New York,mobile,0
+50.99,13,Mumbai,desktop,0
+154.26,15,Berlin,mobile,0
+239.17,0,London,mobile,1
+107.46,16,Mumbai,mobile,0
+60.38,20,New York,desktop,0
+118.02,19,London,desktop,0
+144.67,8,New York,mobile,0
+72.25,20,Mumbai,desktop,0
+95.75,15,Berlin,mobile,0
+74.23,12,Mumbai,mobile,0
+80.14,8,Mumbai,desktop,0
+39.41,20,Mumbai,mobile,0
+178.33,18,Tokyo,mobile,0
+108.98,11,London,desktop,0
+106.58,13,Berlin,mobile,0
+559.08,19,New York,mobile,1
+29.39,14,Mumbai,desktop,0
+136.59,8,Mumbai,mobile,0
+63.03,10,London,mobile,0
+36.33,17,New York,tablet,0
+121.14,12,New York,mobile,0
+85.79,9,London,mobile,0
+68.43,23,Mumbai,mobile,1
+96.94,17,Tokyo,desktop,0
+75.95,12,Tokyo,desktop,0
+117.11,6,Berlin,mobile,0
+41.3,9,Berlin,mobile,0
+55.35,21,London,mobile,0
+95.86,11,London,tablet,0
+68.89,18,Tokyo,mobile,0
+133.79,13,Tokyo,mobile,0
+94.35,10,Tokyo,tablet,0
+439.04,0,Tokyo,desktop,1
+555.19,7,Mumbai,mobile,1
+99.32,19,London,mobile,0
+55.56,13,London,desktop,0
+79.75,9,Mumbai,mobile,0
+153.74,8,Tokyo,mobile,0
+54.56,8,Mumbai,desktop,0
+73.39,12,Mumbai,desktop,0
+174.64,22,Mumbai,mobile,0
+1.0,14,Mumbai,desktop,0
+74.71,8,Mumbai,desktop,0
+68.47,10,Tokyo,mobile,0
+90.15,21,London,mobile,0
+35.99,9,Tokyo,mobile,0
+44.72,11,New York,desktop,0
+68.58,20,Tokyo,mobile,0
+52.88,17,New York,mobile,0
+97.4,18,Tokyo,mobile,0
+57.03,12,Tokyo,desktop,0
+72.67,20,New York,mobile,0
+98.99,19,Tokyo,desktop,0
+53.99,19,Tokyo,tablet,0
+105.77,12,New York,desktop,0
+92.69,18,New York,tablet,0
+94.12,13,Tokyo,mobile,0
+97.23,16,Mumbai,desktop,0
+98.3,16,London,mobile,0
+171.13,7,New York,mobile,0
+69.2,6,London,mobile,0
+103.39,16,New York,desktop,0
+83.51,16,New York,mobile,0
+63.75,18,Berlin,desktop,0
+45.52,7,Berlin,mobile,0
+82.48,16,New York,desktop,0
+76.82,19,New York,desktop,0
+689.38,5,Mumbai,mobile,1
+89.84,16,London,mobile,0
+116.81,21,London,desktop,0
+58.51,16,New York,mobile,0
+163.11,20,New York,mobile,0
+95.68,10,London,mobile,0
+37.91,22,New York,tablet,0
+125.17,15,Mumbai,desktop,0
+70.85,13,Tokyo,tablet,0
+3.17,10,New York,desktop,0
+78.37,18,Tokyo,mobile,0
+116.38,8,London,desktop,0
+104.45,10,New York,desktop,0
+112.07,17,Mumbai,desktop,0
+88.2,16,Mumbai,mobile,0
+71.09,17,Berlin,desktop,0
+55.71,20,New York,mobile,0
+30.82,11,Tokyo,tablet,0
+36.34,7,Mumbai,mobile,0
+131.04,20,Mumbai,mobile,0
+450.6,3,Mumbai,mobile,1
+69.76,21,Mumbai,desktop,0
+32.89,21,Berlin,mobile,0
+90.57,20,New York,tablet,0
+35.14,20,Tokyo,desktop,0
+55.54,11,Tokyo,mobile,0
+124.9,12,Mumbai,mobile,0
+97.17,16,Mumbai,tablet,0
+144.44,22,New York,mobile,0
+41.48,16,Berlin,tablet,0
+37.3,18,Berlin,tablet,0
+119.68,21,New York,mobile,0
+103.15,8,New York,desktop,0
+112.44,7,London,mobile,0
+75.31,9,New York,tablet,0
+93.83,21,New York,mobile,0
+55.63,20,London,desktop,0
+28.31,13,London,mobile,0
+58.28,7,Tokyo,desktop,0
+148.29,7,Mumbai,mobile,0
+54.65,12,Mumbai,mobile,0
+146.78,18,Tokyo,mobile,0
+5.51,20,Mumbai,mobile,0
+96.36,10,Tokyo,tablet,0
+122.94,14,New York,mobile,0
+67.55,11,Mumbai,desktop,0
+144.29,20,Tokyo,desktop,0
+76.71,17,Mumbai,mobile,0
+74.66,22,Mumbai,desktop,0
+49.63,16,Tokyo,tablet,0
+56.27,16,Tokyo,tablet,0
+64.79,22,Mumbai,mobile,0
+200.89,7,London,mobile,0
+47.88,21,New York,mobile,0
+106.68,6,Tokyo,mobile,0
+75.8,19,New York,mobile,0
+122.16,8,New York,mobile,0
+517.23,23,Mumbai,desktop,1
+103.68,18,Berlin,mobile,0
+117.99,11,New York,desktop,0
+77.96,20,New York,desktop,0
+66.4,7,Berlin,desktop,0
+72.31,17,London,mobile,0
+66.68,8,London,mobile,0
+63.97,7,London,mobile,0
+120.69,12,New York,desktop,0
+164.71,15,Berlin,mobile,0
+97.8,12,New York,mobile,0
+53.17,12,London,mobile,0
+37.02,7,Tokyo,mobile,0
+94.38,17,London,mobile,0
+71.58,21,Mumbai,desktop,0
+39.37,17,London,mobile,0
+45.75,22,London,mobile,0
+143.31,17,Mumbai,mobile,0
+99.54,20,Berlin,mobile,0
+15.92,21,New York,desktop,0
+168.62,18,Mumbai,tablet,0
+58.71,6,London,tablet,0
+76.24,15,Berlin,mobile,0
+84.62,16,Berlin,mobile,0
+162.59,11,London,desktop,0
+99.42,12,New York,desktop,0
+87.95,20,New York,desktop,0
+68.93,18,New York,mobile,0
+135.16,20,Berlin,desktop,0
+100.94,6,Mumbai,mobile,0
+69.27,10,London,mobile,0
+116.66,13,Mumbai,mobile,0
+69.89,19,London,mobile,0
+90.36,10,Tokyo,desktop,0
+84.56,6,Berlin,mobile,0
+58.65,13,Berlin,desktop,0
+139.71,7,Mumbai,desktop,0
+35.11,6,Berlin,mobile,0
+86.02,15,London,mobile,0
+136.15,7,Berlin,desktop,0
+71.62,19,London,tablet,0
+130.58,16,London,tablet,0
+100.64,6,Mumbai,mobile,0
+56.02,19,Berlin,mobile,0
+102.43,6,New York,mobile,0
+5.0,5,London,desktop,1
+132.89,19,London,mobile,0
+16.64,7,Berlin,mobile,0
+137.41,9,Tokyo,desktop,0
+47.41,11,Berlin,tablet,0
+89.41,22,London,desktop,0
+95.84,17,New York,desktop,0
+148.06,9,London,mobile,0
+319.64,8,Berlin,mobile,1
+57.72,15,London,desktop,0
+28.68,10,Mumbai,desktop,0
+53.88,18,Berlin,desktop,0
+61.92,16,New York,mobile,0
+119.76,17,New York,mobile,0
+111.42,8,Tokyo,mobile,0
+90.54,12,Tokyo,mobile,0
+62.07,17,Berlin,desktop,0
+129.76,13,Tokyo,mobile,0
+131.55,20,London,desktop,0
+83.47,10,Tokyo,tablet,0
+39.75,13,New York,mobile,0
+107.03,10,New York,desktop,0
+62.61,7,Mumbai,mobile,0
+155.55,15,Berlin,desktop,0
+111.3,9,London,mobile,0
+88.45,22,London,mobile,0
+120.92,20,London,desktop,0
+69.94,11,London,desktop,0
+94.87,22,New York,desktop,0
+101.3,7,New York,desktop,0
+93.78,18,London,mobile,0
+10.24,9,New York,desktop,0
+57.08,20,Mumbai,desktop,0
+20.97,20,New York,mobile,0
+107.66,14,Mumbai,desktop,0
+92.93,13,Mumbai,mobile,0
+95.38,18,London,mobile,0
+95.62,8,New York,desktop,0
+19.99,20,Mumbai,mobile,0
+81.39,20,Mumbai,desktop,0
+70.06,6,Berlin,desktop,0
+67.29,15,Tokyo,tablet,0
+94.66,22,Berlin,desktop,0
+36.29,12,New York,tablet,0
+109.86,12,Tokyo,mobile,0
+90.09,16,Mumbai,mobile,0
+49.79,16,Tokyo,mobile,0
+32.46,20,Mumbai,desktop,0
+111.51,6,London,mobile,0
+107.47,14,New York,desktop,0
+97.53,10,New York,mobile,0
+119.31,10,Tokyo,mobile,0
+119.38,21,New York,desktop,0
+83.16,16,New York,desktop,0
+83.08,18,New York,mobile,0
+747.38,4,Mumbai,mobile,1
+101.38,7,New York,mobile,0
+39.23,7,London,desktop,0
+96.52,9,Berlin,desktop,0
+76.49,16,New York,desktop,0
+111.07,12,Berlin,mobile,0
+75.91,22,Berlin,desktop,0
+112.24,12,New York,mobile,0
+105.58,6,Tokyo,mobile,0
+72.86,13,Mumbai,tablet,0
+107.09,6,Berlin,mobile,0
+48.27,9,New York,mobile,0
+19.95,14,London,mobile,0
+87.16,17,Berlin,mobile,0
+51.31,22,Mumbai,mobile,0
+37.02,8,New York,desktop,0
+64.58,6,London,desktop,0
+79.15,10,Mumbai,mobile,0
+93.87,20,New York,desktop,0
+75.07,7,Tokyo,mobile,0
+38.98,7,Tokyo,mobile,0
+85.75,18,Tokyo,mobile,0
+49.82,6,London,desktop,0
+91.33,20,London,desktop,0
+71.75,16,New York,mobile,0
+52.59,18,New York,mobile,0
+79.34,17,Tokyo,tablet,0
+465.31,4,Mumbai,mobile,1
+130.1,8,London,desktop,0
+123.03,22,Berlin,desktop,0
+54.46,9,Mumbai,mobile,0
+73.9,7,Tokyo,desktop,0
+150.72,8,New York,desktop,0
+71.72,12,London,mobile,0
+85.31,9,Mumbai,mobile,0
+101.56,20,Tokyo,desktop,0
+69.27,10,New York,desktop,0
+461.0,23,London,mobile,1
+44.56,19,Mumbai,mobile,0
+61.51,17,New York,mobile,0
+29.0,6,Berlin,desktop,0
+87.6,20,Tokyo,mobile,0
+74.57,22,Mumbai,desktop,0
+30.41,11,Berlin,mobile,0
+27.49,19,Berlin,mobile,0
+564.44,5,Mumbai,desktop,1
+57.62,15,Tokyo,mobile,0
+23.2,10,London,mobile,0
+21.12,20,New York,desktop,0
+49.69,11,London,mobile,0
+52.35,18,New York,desktop,0
+92.54,20,London,mobile,0
+109.47,12,London,mobile,0
+35.27,21,Tokyo,tablet,0
+31.84,19,Mumbai,mobile,0
+128.29,6,Tokyo,desktop,0
+84.01,10,Tokyo,desktop,0
+78.13,9,New York,mobile,0
+126.81,13,London,desktop,0
+1.71,12,Tokyo,mobile,0
+81.62,8,Mumbai,desktop,0
+90.99,18,New York,mobile,0
+46.27,13,Berlin,tablet,0
+135.4,17,Mumbai,mobile,0
+48.41,12,London,mobile,0
+32.55,22,New York,mobile,0
+115.54,18,London,desktop,0
+67.49,11,Mumbai,desktop,0
+45.59,14,London,desktop,0
+88.23,6,New York,mobile,0
+80.52,14,London,mobile,0
+103.39,8,Tokyo,desktop,0
+126.77,13,London,mobile,0
+93.29,7,Berlin,mobile,0
+109.68,18,London,mobile,0
+33.78,13,Tokyo,mobile,0
+1.0,22,Tokyo,desktop,0
+54.58,11,New York,desktop,0
+72.5,18,New York,tablet,0
+29.99,22,Mumbai,tablet,0
+88.54,15,Mumbai,desktop,0
+6.15,22,Tokyo,mobile,0
+31.11,21,London,mobile,0
+49.26,8,London,desktop,0
+1.0,9,London,mobile,0
+45.4,19,London,mobile,0
+142.24,22,New York,desktop,0
+66.57,12,New York,mobile,0
+78.27,20,New York,desktop,0
+110.47,19,Mumbai,desktop,0
+22.62,15,London,mobile,0
+182.0,15,New York,mobile,0
+108.48,10,London,mobile,0
+96.18,11,Berlin,mobile,0
+84.55,22,Berlin,mobile,0
+105.14,7,London,desktop,0
+66.7,17,New York,mobile,0
+111.11,22,Berlin,desktop,0
+99.58,12,Berlin,desktop,0
+31.88,14,New York,desktop,0
+12.29,19,New York,desktop,0
+87.37,8,London,tablet,0
+78.33,16,London,desktop,0
+64.2,11,London,mobile,0
+28.74,22,London,mobile,0
+29.0,17,Tokyo,desktop,0
+99.27,18,London,desktop,0
+58.25,16,London,desktop,0
+75.27,15,New York,mobile,0
+61.25,6,New York,desktop,0
+78.02,8,Mumbai,desktop,0
+108.41,12,Mumbai,desktop,0
+96.98,10,London,mobile,0
+97.31,6,New York,mobile,0
+73.73,20,Mumbai,mobile,0
+61.18,13,New York,tablet,0
+70.68,16,Mumbai,desktop,0
+27.02,11,New York,mobile,0
+154.96,12,New York,mobile,0
+131.14,19,New York,mobile,0
+434.45,1,Berlin,tablet,1
+90.06,10,New York,mobile,0
+71.91,22,New York,mobile,0
+108.85,15,Tokyo,mobile,0
+3.26,12,Mumbai,desktop,0
+61.31,14,Tokyo,mobile,0
+63.86,10,Berlin,mobile,0
+99.45,11,Tokyo,desktop,0
+194.49,6,Berlin,desktop,0
+83.11,7,New York,mobile,0
+124.53,9,Mumbai,desktop,0
+44.29,11,New York,mobile,0
+159.71,17,Mumbai,mobile,0
+91.56,18,Tokyo,desktop,0
+101.64,19,New York,desktop,0
+135.59,11,New York,mobile,0
+91.49,17,New York,mobile,0
+132.85,18,London,mobile,0
+48.86,16,Tokyo,desktop,0
+95.22,11,Berlin,desktop,0
+82.99,10,New York,mobile,0
+118.72,18,Tokyo,mobile,0
+47.09,22,Berlin,tablet,0
+87.38,12,New York,desktop,0
+73.33,16,London,desktop,0
+74.05,11,London,desktop,0
+47.44,7,New York,mobile,0
+70.95,20,London,mobile,0
+70.42,10,Berlin,mobile,0
+99.32,13,Tokyo,tablet,0
+59.44,19,New York,desktop,0
+70.93,8,Mumbai,mobile,0
+108.63,18,London,desktop,0
+96.56,12,Mumbai,desktop,0
+83.75,14,Tokyo,mobile,0
+84.08,11,New York,mobile,0
+87.85,14,Tokyo,tablet,0
+121.95,18,New York,desktop,0
+495.35,23,Berlin,mobile,1
+90.19,15,Mumbai,mobile,0
+74.95,6,Mumbai,mobile,0
+65.26,20,London,mobile,0
+106.23,22,Berlin,mobile,0
+65.64,15,Berlin,tablet,0
+102.81,6,London,mobile,0
+106.31,15,Tokyo,mobile,0
+42.07,21,Tokyo,mobile,0
+150.12,7,New York,mobile,0
+14.81,11,Berlin,mobile,0
+90.83,21,New York,mobile,0
+56.24,22,Mumbai,desktop,0
+158.2,18,New York,mobile,0
+95.22,21,New York,mobile,0
+89.53,18,Mumbai,mobile,0
+81.31,17,Berlin,desktop,0
+113.69,18,New York,mobile,0
+129.7,10,Mumbai,mobile,0
+19.43,17,Mumbai,desktop,0
+38.03,18,Tokyo,mobile,0
+84.95,22,Mumbai,mobile,0
+129.77,7,Berlin,mobile,0
+112.46,6,Berlin,tablet,0
+144.27,21,London,mobile,0
+64.06,15,New York,mobile,0
+88.34,20,Berlin,mobile,0
+52.91,15,Berlin,desktop,0
+14.47,15,New York,tablet,0
+71.15,13,London,mobile,0
+95.48,16,Tokyo,mobile,0
+59.2,17,London,desktop,0
+58.17,16,Mumbai,desktop,0
+60.56,16,Tokyo,desktop,0
+96.18,21,New York,mobile,0
+129.89,19,Tokyo,mobile,0
+68.93,16,Mumbai,tablet,0
+87.27,14,Berlin,mobile,0
+70.37,6,Mumbai,desktop,0
+67.84,13,Berlin,tablet,0
+52.62,13,New York,mobile,0
+69.69,13,Tokyo,mobile,0
+47.08,16,Mumbai,mobile,0
+102.03,10,Mumbai,desktop,0
+99.7,14,New York,mobile,0
+38.76,11,New York,mobile,0
+54.94,17,New York,tablet,0
+123.81,18,New York,mobile,0
+76.92,18,London,mobile,0
+44.12,7,Mumbai,desktop,0
+95.19,9,Mumbai,mobile,0
+242.91,12,Mumbai,mobile,1
+66.14,10,London,tablet,0
+89.23,16,New York,desktop,0
+25.36,16,Berlin,mobile,0
+109.21,21,Berlin,mobile,0
+72.47,22,London,desktop,0
+146.02,17,Tokyo,tablet,0
+61.67,10,Tokyo,mobile,0
+100.81,20,New York,desktop,0
+90.52,22,Berlin,desktop,0
+85.55,8,Mumbai,mobile,0
+107.22,18,London,desktop,0
+91.22,4,Mumbai,tablet,1
+56.51,12,London,desktop,0
+123.33,16,Tokyo,mobile,0
+100.18,12,Tokyo,mobile,0
+98.28,20,Berlin,mobile,0
+77.12,7,London,desktop,0
+40.99,8,New York,mobile,0
+95.63,8,London,desktop,0
+84.73,17,New York,mobile,0
+67.03,12,Mumbai,mobile,0
+70.63,10,New York,mobile,0
+99.15,11,Mumbai,mobile,0
+78.06,16,Mumbai,mobile,0
+81.05,12,Berlin,mobile,0
+91.49,19,Mumbai,mobile,0
+10.32,19,London,mobile,0
+96.62,11,London,desktop,0
+80.64,9,New York,desktop,0
+113.88,6,London,mobile,0
+99.11,8,Berlin,mobile,0
+87.85,12,New York,mobile,0
+75.37,20,Berlin,mobile,0
+130.65,6,Berlin,desktop,0
+55.01,21,Mumbai,mobile,0
+83.23,19,New York,mobile,0
+83.98,12,New York,desktop,0
+94.34,15,Tokyo,mobile,0
+118.67,7,Mumbai,desktop,0
+341.19,6,Mumbai,desktop,1
+66.47,9,Mumbai,mobile,0
+85.97,19,London,desktop,0
+113.91,22,New York,mobile,0
+20.3,10,London,tablet,0
+92.3,10,London,desktop,0
+103.25,8,New York,mobile,0
+110.21,18,Berlin,desktop,0
+63.28,18,Berlin,desktop,0
+86.49,13,New York,mobile,0
+70.42,10,London,mobile,0
+43.87,21,New York,mobile,0
+100.6,9,Tokyo,mobile,0
+49.22,7,Tokyo,desktop,0
+119.29,16,Mumbai,mobile,0
+89.39,14,Tokyo,desktop,0
+67.7,15,London,tablet,0
+82.38,8,Berlin,mobile,0
+32.11,21,Mumbai,tablet,0
+34.94,6,New York,tablet,0
+27.24,13,New York,mobile,0
+87.54,22,New York,mobile,0
+85.44,14,Mumbai,desktop,0
+119.18,8,London,mobile,0
+83.57,8,New York,mobile,0
+100.52,19,New York,mobile,0
+96.44,10,New York,mobile,0
+59.82,17,Berlin,desktop,0
+91.6,21,Berlin,mobile,0
+67.64,17,Mumbai,mobile,0
+79.69,16,London,mobile,0
+108.68,9,New York,mobile,0
+61.27,18,Berlin,desktop,0
+99.28,19,Mumbai,desktop,0
+408.03,2,London,mobile,1
+95.01,19,New York,mobile,0
+99.97,20,New York,mobile,0
+105.81,12,London,mobile,0
+46.51,16,Berlin,desktop,0
+76.59,21,Mumbai,mobile,0
+60.41,7,New York,mobile,0
+85.28,8,New York,mobile,0
+227.55,2,Tokyo,desktop,1
+99.99,11,New York,mobile,0
+109.09,15,Mumbai,desktop,0
+100.48,13,Tokyo,mobile,0
+82.45,20,Mumbai,desktop,0
+97.13,14,Mumbai,mobile,0
+32.12,19,New York,mobile,0
+135.67,12,Mumbai,desktop,0
+13.67,18,Tokyo,mobile,0
+71.81,16,London,desktop,0
+48.7,7,Tokyo,desktop,0
+49.78,19,Tokyo,mobile,0
+149.89,20,London,mobile,0
+91.48,14,Mumbai,mobile,0
+54.5,19,London,mobile,0
+102.19,11,New York,desktop,0
+23.92,14,New York,mobile,0
+111.02,20,London,tablet,0
+94.85,18,Mumbai,mobile,0
+465.7,22,Tokyo,mobile,1
+102.24,7,Berlin,tablet,0
+146.6,18,London,mobile,0
+38.2,14,New York,desktop,0
+21.23,13,New York,desktop,0
+76.66,15,Mumbai,desktop,0
+80.49,19,Mumbai,mobile,0
+96.76,7,New York,desktop,0
+36.13,6,London,mobile,0
+110.16,8,Mumbai,mobile,0
+72.86,15,London,tablet,0
+37.58,21,New York,mobile,0
+37.45,6,London,desktop,0
+70.08,20,Mumbai,mobile,0
+44.37,16,Mumbai,desktop,0
+111.35,21,New York,desktop,0
+101.45,6,New York,tablet,0
+128.43,14,London,tablet,0
+94.25,15,Mumbai,desktop,0
+412.24,19,Mumbai,mobile,1
+83.51,6,London,desktop,0
+109.41,18,New York,mobile,0
+117.77,21,London,desktop,0
+147.36,10,Mumbai,mobile,0
+36.94,10,Tokyo,desktop,0
+49.7,22,Mumbai,mobile,0
+65.05,11,London,desktop,0
+114.85,18,Berlin,mobile,0
+87.08,14,Berlin,mobile,0
+369.98,5,New York,mobile,1
+88.71,17,Tokyo,mobile,0
+57.97,15,New York,mobile,0
+97.36,7,Mumbai,tablet,0
+77.43,8,New York,mobile,0
+108.21,12,Berlin,desktop,0
+99.55,14,London,desktop,0
+101.1,11,Berlin,desktop,0
+1.0,7,New York,mobile,0
+86.27,18,New York,desktop,0
+34.14,18,Berlin,mobile,0
+107.61,20,Mumbai,tablet,0
+89.87,18,Tokyo,mobile,0
+53.69,11,Tokyo,tablet,0
+109.23,14,Berlin,desktop,0
+131.57,20,New York,mobile,0
+1.0,14,Tokyo,mobile,0
+78.65,22,New York,desktop,0
+81.63,20,Mumbai,mobile,0
+62.54,15,New York,desktop,0
+131.41,15,London,mobile,0
+92.82,6,Berlin,mobile,0
+31.66,12,Tokyo,desktop,0
+112.77,10,London,desktop,0
+13.64,7,Berlin,desktop,0
+107.02,10,London,desktop,0
+92.67,20,Berlin,mobile,0
+100.27,15,Mumbai,mobile,0
+123.26,19,Tokyo,mobile,0
+145.88,19,New York,mobile,0
+86.84,18,London,mobile,0
+55.7,17,New York,mobile,0
+192.91,0,Mumbai,mobile,1
+158.04,20,London,mobile,0
+127.69,20,Mumbai,mobile,0
+10.78,20,Tokyo,desktop,0
+84.63,16,Berlin,desktop,0
+59.82,6,London,desktop,0
+74.39,7,New York,tablet,0
+114.8,17,London,mobile,0
+53.1,14,New York,desktop,0
+106.42,13,New York,desktop,0
+81.97,8,New York,desktop,0
+143.72,7,Mumbai,mobile,0
+71.12,9,London,mobile,0
+91.89,8,London,mobile,0
+114.29,22,Mumbai,desktop,0
+64.55,21,London,mobile,0
+97.04,20,New York,desktop,0
+104.92,7,Mumbai,desktop,0
+126.38,22,London,mobile,0
+103.45,14,New York,mobile,0
+52.5,15,Mumbai,mobile,0
+84.15,10,Tokyo,mobile,0
+95.63,22,Tokyo,mobile,0
+32.39,7,Berlin,mobile,0
+98.34,6,Mumbai,desktop,0
+58.31,10,London,mobile,0
+72.5,8,Mumbai,mobile,0
+76.54,21,London,desktop,0
+16.63,21,Mumbai,tablet,0
+90.94,19,Berlin,desktop,0
+69.67,22,New York,mobile,0
+83.22,7,Tokyo,tablet,0
+117.25,6,Mumbai,mobile,0
+84.47,15,Mumbai,desktop,0
+120.79,12,Tokyo,mobile,0
+24.96,17,Berlin,mobile,0
+94.98,13,London,mobile,0
+94.14,10,Mumbai,tablet,0
+93.57,11,London,tablet,0
+3.69,9,Berlin,desktop,0
+83.42,9,Tokyo,mobile,0
+114.16,11,Mumbai,mobile,0
+15.38,16,London,desktop,0
+38.78,7,Berlin,mobile,0
+118.77,19,Berlin,mobile,0
+99.43,22,New York,tablet,0
+75.46,10,Tokyo,desktop,0
+79.38,13,New York,tablet,0
+4.54,14,London,tablet,0
+87.77,21,Tokyo,mobile,0
+382.92,1,London,mobile,1
+100.6,18,London,desktop,0
+41.25,11,London,mobile,0
+73.32,13,New York,desktop,0
+1.0,12,Mumbai,desktop,0
+62.88,9,New York,mobile,0
+114.84,7,New York,desktop,0
+18.41,8,New York,desktop,0
+110.0,12,Mumbai,mobile,0
+88.03,8,New York,desktop,0
+73.83,13,Mumbai,mobile,0
+93.9,6,Berlin,desktop,0
+100.31,12,Berlin,mobile,0
+1.0,17,New York,desktop,0
+48.7,11,London,tablet,0
+54.64,15,London,mobile,0
+53.29,17,New York,mobile,0
+83.01,6,New York,mobile,0
+25.66,6,New York,mobile,0
+27.65,22,London,tablet,0
+101.5,16,London,mobile,0
+130.26,10,Tokyo,tablet,0
+86.18,11,New York,mobile,0
+63.81,12,Tokyo,desktop,0
+78.07,12,New York,desktop,0
+48.51,7,Mumbai,mobile,0
+80.93,19,Berlin,desktop,0
+70.68,17,New York,mobile,0
+91.34,10,Tokyo,mobile,0
+94.42,12,New York,mobile,0
+58.84,7,New York,desktop,0
+77.58,14,Tokyo,desktop,0
+730.0,8,Mumbai,mobile,1
+41.59,22,New York,mobile,0
+66.83,8,London,mobile,0
+86.18,10,New York,tablet,0
+45.07,10,New York,tablet,0
+95.39,18,Berlin,mobile,0
+44.69,12,New York,mobile,0
+140.3,9,New York,desktop,0
+42.29,11,London,mobile,0
+93.62,17,London,mobile,0
+50.08,16,Mumbai,mobile,0
+69.34,21,Tokyo,mobile,0
+48.48,19,New York,mobile,0
+105.28,13,Tokyo,mobile,0
+39.86,9,New York,mobile,0
+85.58,14,London,tablet,0
+121.39,18,London,mobile,0
+43.77,13,Mumbai,desktop,0
+14.86,21,Berlin,desktop,0
+138.01,12,New York,mobile,0
+68.31,11,London,desktop,0
+111.87,2,Mumbai,mobile,1
+108.85,13,New York,tablet,0
+93.42,11,London,mobile,0
+82.16,18,New York,desktop,0
+96.43,12,Mumbai,tablet,0
+6.23,12,Berlin,desktop,0
+79.93,18,Tokyo,mobile,0
+69.47,13,Tokyo,desktop,0
+616.03,23,Berlin,mobile,1
+100.55,7,New York,mobile,0
+67.59,6,Berlin,mobile,0
+32.62,8,Berlin,mobile,0
+93.72,11,Berlin,desktop,0
+38.83,12,New York,mobile,0
+38.52,13,London,desktop,0
+102.67,20,Mumbai,desktop,0
+112.56,18,New York,mobile,0
+1.0,14,New York,tablet,0
+119.18,11,London,mobile,0
+106.05,9,Mumbai,desktop,0
+75.74,7,Berlin,mobile,0
+76.97,15,Tokyo,tablet,0
+64.07,22,London,desktop,0
+81.33,14,Mumbai,desktop,0
+441.3,1,London,desktop,1
+54.06,12,Tokyo,desktop,0
+88.21,11,New York,desktop,0
+785.34,19,London,tablet,1
+100.34,11,New York,mobile,0
+99.56,13,New York,mobile,0
+117.78,13,Tokyo,desktop,0
+120.94,6,London,desktop,0
+43.58,12,London,mobile,0
+82.07,21,Mumbai,mobile,0
+124.02,21,Mumbai,tablet,0
+40.56,22,New York,mobile,0
+88.11,22,London,mobile,0
+130.08,22,Tokyo,mobile,0
+53.33,9,New York,mobile,0
+26.09,16,London,desktop,0
+153.36,7,New York,mobile,0
+24.44,9,New York,desktop,0
+45.2,22,London,desktop,0
+67.53,7,Mumbai,mobile,0
+38.28,8,Berlin,mobile,0
+77.93,22,New York,desktop,0
+64.35,10,Mumbai,mobile,0
+111.28,11,New York,mobile,0
+98.81,20,Mumbai,mobile,0
+49.08,7,New York,desktop,0
+118.66,20,Berlin,tablet,0
+66.76,8,New York,tablet,0
+85.3,17,New York,desktop,0
+163.28,0,New York,mobile,1
+75.55,9,New York,mobile,0
+102.69,21,New York,mobile,0
+136.05,12,London,tablet,0
+90.67,9,Berlin,mobile,0
+121.64,8,Berlin,desktop,0
+30.24,10,Mumbai,desktop,0
+119.44,11,New York,tablet,0
+66.83,6,London,desktop,0
+10.38,16,London,mobile,0
+116.56,8,New York,mobile,0
+66.88,7,London,mobile,0
+28.49,11,Tokyo,mobile,0
+57.28,12,New York,mobile,0
+106.6,22,London,desktop,0
+654.02,20,Berlin,mobile,1
+57.45,14,Mumbai,desktop,0
+63.68,13,Mumbai,desktop,0
+42.35,6,Mumbai,mobile,0
+89.56,21,New York,desktop,0
+89.58,11,Tokyo,mobile,0
+64.82,10,Mumbai,desktop,0
+59.64,10,Mumbai,desktop,0
+60.18,11,Berlin,tablet,0
+65.93,21,Tokyo,mobile,0
+91.95,12,London,desktop,0
+55.9,19,Berlin,mobile,0
+78.61,16,Mumbai,desktop,0
+56.2,22,Mumbai,tablet,0
+125.83,16,London,mobile,0
+84.09,20,Mumbai,mobile,0
+1.07,9,London,mobile,0
+61.11,20,New York,desktop,0
+38.33,10,London,desktop,0
+89.77,20,New York,tablet,0
+108.32,13,London,mobile,0
+48.33,22,Mumbai,mobile,0
+89.67,14,Mumbai,mobile,0
+78.82,22,New York,mobile,0
+55.73,18,Berlin,mobile,0
+88.31,19,Berlin,mobile,0
+57.43,7,Mumbai,mobile,0
+76.95,11,Tokyo,mobile,0
+30.38,11,Mumbai,mobile,0
+55.03,17,Tokyo,mobile,0
+64.46,19,Tokyo,mobile,0
+75.34,15,New York,tablet,0
+103.76,14,New York,desktop,0
+66.43,15,Tokyo,mobile,0
+118.95,11,Mumbai,mobile,0
+138.38,8,Mumbai,desktop,0
+118.47,12,London,desktop,0
+20.58,11,Mumbai,desktop,0
+102.67,9,Berlin,mobile,0
+66.99,7,Tokyo,mobile,0
+76.0,16,New York,desktop,0
+50.49,15,Berlin,tablet,0
+78.43,8,New York,desktop,0
+130.43,18,London,desktop,0
+33.02,7,Mumbai,desktop,0
+44.47,22,London,mobile,0
+27.78,10,Mumbai,mobile,0
+65.18,20,Tokyo,desktop,0
+255.91,3,Mumbai,mobile,1
+61.72,20,London,desktop,0
+44.36,22,New York,mobile,0
+78.51,19,Mumbai,tablet,0
+58.43,21,London,mobile,0
+37.64,14,London,desktop,0
+97.77,15,New York,desktop,0
+40.82,12,Mumbai,mobile,0
+565.63,22,London,desktop,1
+64.84,20,New York,desktop,0
+31.22,22,New York,mobile,0
+78.83,21,New York,desktop,0
+52.89,18,New York,tablet,0
+106.36,7,Mumbai,desktop,0
+142.0,8,London,mobile,0
+46.56,7,New York,mobile,0
+132.06,6,New York,desktop,0
+97.08,8,Berlin,desktop,0
+100.55,18,London,tablet,0
+53.74,7,Berlin,mobile,0
+126.84,18,Berlin,mobile,0
+59.31,9,London,desktop,0
+31.83,17,Tokyo,mobile,0
+68.87,12,Mumbai,mobile,0
+87.36,16,London,mobile,0
+52.45,6,Tokyo,mobile,0
+71.16,14,Mumbai,tablet,0
+54.3,17,London,mobile,0
+104.17,15,London,mobile,0
+106.09,11,Tokyo,tablet,0
+74.85,11,Tokyo,mobile,0
+78.14,20,Berlin,mobile,0
+66.22,19,London,tablet,0
+459.38,5,Berlin,desktop,1
+81.14,7,London,mobile,0
+31.82,10,Mumbai,tablet,0
+75.85,14,New York,desktop,0
+108.3,18,London,mobile,0
+79.58,19,Mumbai,mobile,0
+124.71,21,New York,desktop,0
+72.52,6,Mumbai,desktop,0
+110.76,22,New York,desktop,0
+16.71,21,New York,desktop,0
+78.6,18,Mumbai,mobile,0
+135.75,6,New York,desktop,0
+57.72,16,London,mobile,0
+131.32,14,New York,desktop,0
+67.68,8,Tokyo,desktop,0
+122.44,10,Mumbai,desktop,0
+764.93,1,Mumbai,mobile,1
+56.55,11,London,desktop,0
+91.03,11,Mumbai,desktop,0
+37.1,9,New York,mobile,0
+71.17,15,Mumbai,mobile,0
+42.56,19,Tokyo,mobile,0
+102.31,14,New York,mobile,0
+44.44,8,Tokyo,desktop,0
+131.35,10,London,mobile,0
+82.52,22,London,mobile,0
+60.81,22,Berlin,desktop,0
+48.57,12,London,mobile,0
+102.86,17,Mumbai,mobile,0
+170.92,10,New York,mobile,0
+106.86,21,Mumbai,mobile,0
+127.31,10,New York,mobile,0
+118.66,16,Berlin,mobile,0
+143.87,22,Berlin,tablet,0
+75.62,11,Berlin,desktop,0
+110.32,19,Mumbai,mobile,0
+30.05,10,New York,mobile,0
+48.47,18,London,desktop,0
+77.86,11,New York,mobile,0
+17.83,8,New York,desktop,0
+382.61,18,London,mobile,1
+27.92,21,London,desktop,0
+40.21,14,Mumbai,desktop,0
+46.21,9,London,desktop,0
+102.43,13,New York,desktop,0
+146.17,9,Mumbai,mobile,0
+20.78,18,Mumbai,desktop,0
+1.0,20,Berlin,desktop,0
+129.56,14,London,mobile,0
+93.47,7,New York,mobile,0
+496.24,17,London,desktop,1
+88.09,12,Tokyo,desktop,0
+75.05,17,New York,mobile,0
+82.47,8,New York,mobile,0
+92.31,17,Mumbai,mobile,0
+78.7,22,Berlin,desktop,0
+405.92,0,Berlin,mobile,1
+28.3,19,London,desktop,0
+167.25,18,New York,mobile,0
+101.46,10,Mumbai,tablet,0
+112.73,7,New York,mobile,0
+104.84,6,New York,mobile,0
+92.73,14,London,desktop,0
+133.18,11,Tokyo,mobile,0
+57.2,6,New York,tablet,0
+17.93,7,Mumbai,mobile,0
+81.63,18,New York,desktop,0
+144.76,16,Berlin,mobile,0
+84.42,19,Tokyo,desktop,0
+25.71,10,New York,mobile,0
+80.44,18,Tokyo,mobile,0
+114.55,16,London,tablet,0
+31.08,9,London,mobile,0
+63.82,10,London,mobile,0
+147.08,22,New York,desktop,0
+45.31,10,London,mobile,0
+46.92,21,Berlin,desktop,0
+63.31,22,Mumbai,mobile,0
+63.16,18,Berlin,mobile,0
+105.5,7,London,mobile,0
+136.96,8,Berlin,desktop,0
+81.81,14,Berlin,desktop,0
+17.83,15,Berlin,desktop,0
+70.63,14,London,desktop,0
+73.56,16,Mumbai,tablet,0
+47.9,21,Mumbai,mobile,0
+60.99,8,Tokyo,mobile,0
+88.02,16,New York,mobile,0
+119.99,10,Mumbai,desktop,0
+118.36,6,London,mobile,0
+110.52,22,New York,mobile,0
+100.14,20,Tokyo,desktop,0
+84.5,21,Berlin,mobile,0
+95.53,13,London,desktop,0
+39.49,14,New York,mobile,0
+71.15,7,Tokyo,desktop,0
+67.29,13,London,tablet,0
+44.72,6,Berlin,desktop,0
+15.52,6,New York,tablet,0
+63.41,16,New York,mobile,0
+15.17,13,New York,mobile,0
+113.99,21,Mumbai,mobile,0
+28.18,18,Berlin,tablet,0
+71.25,18,London,tablet,0
+101.67,14,London,mobile,0
+41.27,14,Mumbai,mobile,0
+108.9,17,London,tablet,0
+107.34,16,Berlin,tablet,0
+57.78,21,Tokyo,desktop,0
+1.0,20,New York,mobile,0
+68.24,15,New York,mobile,0
+127.74,22,Tokyo,desktop,0
+45.37,16,New York,desktop,0
+86.2,11,Tokyo,mobile,0
+74.2,18,Mumbai,mobile,0
+54.82,9,Berlin,tablet,0
+76.89,14,Mumbai,desktop,0
+89.69,22,London,mobile,0
+24.28,21,London,mobile,0
+110.6,14,Mumbai,desktop,0
+93.48,18,London,mobile,0
+5.0,3,New York,mobile,1
+96.68,8,Mumbai,desktop,0
+93.4,16,Berlin,mobile,0
+60.97,22,Mumbai,tablet,0
+64.3,12,London,mobile,0
+72.07,13,Mumbai,mobile,0
+144.08,20,New York,mobile,0
+92.85,13,London,desktop,0
+44.08,12,Mumbai,desktop,0
+124.26,17,Mumbai,mobile,0
+98.36,15,London,tablet,0
+137.96,23,Berlin,mobile,1
+54.02,18,London,mobile,0
+87.91,16,Mumbai,mobile,0
+85.1,15,Tokyo,tablet,0
+122.99,16,Berlin,mobile,0
+90.43,20,London,mobile,0
+8.08,20,Berlin,mobile,0
+141.88,19,Tokyo,mobile,0
+109.68,12,London,desktop,0
+58.53,8,London,desktop,0
+70.32,11,New York,mobile,0
+59.49,13,Mumbai,desktop,0
+81.09,7,Mumbai,mobile,0
+69.77,7,New York,tablet,0
+80.21,13,Mumbai,mobile,0
+116.6,10,Mumbai,mobile,0
+74.09,14,London,desktop,0
+26.23,7,Mumbai,desktop,0
+78.53,21,London,mobile,0
+89.71,18,New York,mobile,0
+97.18,10,Tokyo,mobile,0
+93.82,9,Mumbai,desktop,0
+99.84,19,Berlin,desktop,0
+19.18,9,New York,desktop,0
+51.76,8,London,mobile,0
+59.92,16,Mumbai,mobile,0
+81.54,15,London,mobile,0
+40.09,8,New York,mobile,0
+102.12,16,Tokyo,mobile,0
+119.73,10,Mumbai,desktop,0
+133.53,14,London,mobile,0
+110.3,20,Mumbai,desktop,0
+190.22,23,New York,desktop,1
+26.42,12,New York,mobile,0
+106.81,15,Mumbai,desktop,0
+66.88,17,Tokyo,mobile,0
+53.37,16,Berlin,mobile,0
+80.86,15,New York,mobile,0
+33.67,7,New York,mobile,0
+1.0,12,Tokyo,tablet,0
+83.18,21,New York,mobile,0
+145.18,10,Mumbai,mobile,0
+96.5,11,Berlin,mobile,0
+18.24,21,London,desktop,0
+82.65,10,Mumbai,mobile,0
+154.64,10,Mumbai,mobile,1
+77.78,21,London,tablet,0
+41.61,11,New York,desktop,0
+60.85,8,London,desktop,0
+43.92,21,New York,mobile,0
+70.69,4,New York,mobile,1
+57.8,19,London,mobile,0
+60.0,11,Mumbai,mobile,0
+90.7,7,New York,desktop,0
+81.86,10,Mumbai,mobile,0
+1.0,8,London,desktop,0
+97.94,6,Mumbai,mobile,0
+52.68,7,Tokyo,mobile,0
+64.35,11,New York,desktop,0
+89.54,10,Mumbai,mobile,0
+808.63,5,Mumbai,mobile,1
+50.39,11,Tokyo,tablet,0
+50.3,6,London,tablet,0
+51.33,19,Mumbai,mobile,0
+69.51,14,Mumbai,mobile,0
+113.41,22,London,mobile,0
+1.0,8,New York,mobile,0
+30.17,18,Berlin,desktop,0
+90.18,7,London,desktop,0
+70.99,19,Mumbai,mobile,0
+64.25,13,Tokyo,desktop,0
+55.71,15,Berlin,mobile,0
+73.12,13,New York,desktop,0
+75.32,22,Berlin,mobile,0
+109.79,13,London,desktop,0
+64.83,14,Mumbai,mobile,0
+83.03,21,Berlin,desktop,0
+76.55,13,London,mobile,0
+76.9,20,Tokyo,tablet,0
+36.44,19,Berlin,mobile,0
+165.62,17,New York,mobile,0
+78.01,11,New York,desktop,0
+53.38,8,New York,desktop,0
+26.95,11,Berlin,mobile,0
+68.93,10,Mumbai,mobile,0
+66.01,6,New York,mobile,0
+32.33,18,London,desktop,0
+68.61,15,New York,desktop,0
+91.46,16,London,mobile,0
+85.96,12,Tokyo,mobile,0
+127.27,18,Berlin,mobile,0
+130.48,16,Mumbai,mobile,0
+106.35,17,London,mobile,0
+40.38,6,Mumbai,mobile,0
+99.09,18,New York,tablet,0
+136.7,8,Mumbai,mobile,0
+45.58,6,Berlin,mobile,0
+81.56,11,London,desktop,0
+117.35,6,London,mobile,0
+87.89,22,New York,desktop,0
+87.42,11,New York,mobile,0
+77.21,13,New York,mobile,0
+111.25,19,New York,desktop,0
+25.78,7,London,mobile,0
+511.66,21,Mumbai,mobile,1
+38.98,10,London,desktop,0
+75.38,14,London,mobile,0
+80.3,9,New York,mobile,0
+481.06,3,Tokyo,mobile,1
+47.06,14,Mumbai,desktop,0
+32.52,22,New York,mobile,0
+106.79,7,Berlin,mobile,0
+95.27,6,New York,tablet,0
+61.48,21,Tokyo,mobile,0
+43.8,22,London,mobile,0
+29.32,17,New York,tablet,0
+130.26,9,London,mobile,0
+95.94,10,New York,mobile,0
+94.49,18,New York,mobile,0
+123.72,12,London,mobile,0
+149.03,11,New York,desktop,0
+112.49,7,Tokyo,desktop,0
+75.45,12,New York,mobile,0
+114.4,6,London,desktop,0
+655.59,3,Berlin,desktop,1
+73.14,8,New York,desktop,0
+20.94,10,Mumbai,desktop,0
+103.63,22,New York,desktop,0
+73.83,19,New York,mobile,0
+125.92,18,Mumbai,mobile,0
+32.23,21,Mumbai,tablet,0
+61.34,19,Berlin,desktop,0
+89.04,17,New York,desktop,0
+135.27,13,New York,desktop,0
+114.12,11,Tokyo,mobile,0
+107.56,13,New York,mobile,0
+5.0,22,Tokyo,mobile,1
+89.17,7,London,mobile,0
+69.29,19,London,desktop,0
+99.11,10,New York,tablet,0
+12.92,15,Tokyo,mobile,0
+78.64,14,Mumbai,desktop,0
+142.34,15,London,mobile,0
+101.38,18,New York,tablet,0
+1.0,20,New York,mobile,0
+38.08,7,London,tablet,0
+36.19,6,Tokyo,mobile,0
+111.8,22,Berlin,mobile,0
+105.37,12,London,desktop,0
+80.4,19,London,desktop,0
+81.49,17,Berlin,mobile,0
+84.08,21,London,desktop,0
+104.53,12,New York,desktop,0
+67.47,13,Mumbai,mobile,0
+125.78,14,London,mobile,0
+96.4,13,New York,mobile,0
+99.21,14,Mumbai,desktop,0
+106.5,7,Tokyo,tablet,0
+70.54,7,New York,desktop,0
+100.14,9,Mumbai,desktop,0
+96.47,7,Berlin,desktop,0
+358.02,2,London,mobile,1
+13.22,8,New York,mobile,0
+64.51,6,London,mobile,0
+128.97,10,New York,desktop,0
+93.67,18,Mumbai,mobile,0
+73.35,9,Berlin,mobile,0
+13.58,14,Mumbai,mobile,0
+60.41,19,New York,mobile,0
+114.6,22,New York,desktop,0
+13.78,12,London,desktop,0
+23.02,15,London,mobile,0
+8.65,10,London,desktop,0
+133.09,11,Mumbai,mobile,0
+132.57,18,New York,mobile,0
+146.68,20,Mumbai,mobile,0
+102.48,6,London,mobile,0
+39.53,13,Tokyo,desktop,0
+8.24,15,London,mobile,0
+97.61,19,London,desktop,0
+135.66,7,Tokyo,tablet,0
+152.11,7,Berlin,desktop,0
+169.23,17,Mumbai,tablet,0
+97.0,11,Tokyo,mobile,0
+33.09,16,Tokyo,desktop,0
+154.5,17,New York,mobile,0
+114.18,10,Tokyo,mobile,0
+59.72,16,New York,mobile,0
+126.23,12,Tokyo,mobile,0
+88.46,9,Mumbai,desktop,0
+76.71,18,Mumbai,mobile,0
+47.49,18,New York,mobile,0
+44.7,15,Berlin,mobile,0
+81.97,14,London,mobile,0
+1.0,11,New York,mobile,0
+38.26,17,London,desktop,0
+103.4,12,Berlin,desktop,0
+53.68,6,Tokyo,desktop,0
+56.24,12,Berlin,mobile,0
+94.53,12,New York,desktop,0
+42.04,17,Berlin,mobile,0
+27.7,13,Mumbai,mobile,0
+26.72,6,Mumbai,desktop,0
+41.03,6,New York,mobile,0
+63.66,14,London,mobile,0
+127.34,13,Berlin,tablet,0
+87.37,8,London,desktop,0
+110.48,16,London,mobile,0
+149.68,17,New York,desktop,0
+50.0,18,Tokyo,mobile,0
+32.36,21,Mumbai,tablet,0
+118.36,11,Mumbai,desktop,0
+49.65,13,London,mobile,0
+87.12,6,New York,desktop,0
+80.33,11,Tokyo,desktop,0
+60.59,11,Mumbai,mobile,0
+87.19,14,Berlin,mobile,0
+48.85,18,Mumbai,mobile,0
+89.34,14,London,desktop,0
+1.0,7,New York,mobile,0
+43.72,6,Mumbai,mobile,0
+128.71,13,New York,mobile,1
+51.84,19,New York,mobile,0
+67.31,12,Berlin,mobile,0
+142.34,16,New York,desktop,0
+91.32,16,Berlin,tablet,0
+954.32,1,Mumbai,mobile,1
+68.58,9,Tokyo,mobile,0
+59.79,8,New York,desktop,0
+19.08,20,London,desktop,0
+41.76,12,London,desktop,0
+49.16,12,Mumbai,mobile,0
+153.21,22,New York,mobile,0
+99.26,19,Tokyo,desktop,0
+52.02,7,London,desktop,0
+85.09,11,New York,tablet,0
+67.03,21,New York,mobile,0
+73.11,18,London,tablet,0
+90.39,16,Berlin,mobile,0
+5.0,0,Berlin,mobile,1
+107.85,16,Berlin,mobile,0
+114.86,9,London,mobile,0
+14.45,14,Mumbai,desktop,1
+87.69,19,London,mobile,0
+43.3,15,Mumbai,mobile,0
+101.69,18,Berlin,tablet,0
+77.5,16,Tokyo,desktop,0
+90.25,14,Berlin,mobile,0
+68.13,13,Berlin,mobile,0
+42.11,14,New York,tablet,0
+124.55,20,London,mobile,0
+57.26,17,New York,tablet,0
+68.98,10,Mumbai,mobile,0
+21.62,19,New York,tablet,0
+8.89,10,New York,tablet,0
+91.89,21,Tokyo,desktop,0
+23.82,17,Mumbai,mobile,0
+1.35,7,Tokyo,mobile,0
+92.19,22,Berlin,mobile,0
+82.45,20,London,desktop,0
+65.76,16,London,desktop,0
+140.16,6,London,mobile,0
+84.24,13,New York,mobile,0
+103.03,11,Mumbai,mobile,0
+51.08,9,London,mobile,0
+123.47,22,Mumbai,mobile,0
+56.0,12,Mumbai,mobile,0
+86.35,12,Tokyo,desktop,0
+82.36,7,London,mobile,0
+117.96,21,Mumbai,mobile,0
+556.14,11,London,mobile,1
+113.89,14,Tokyo,mobile,0
+119.93,18,New York,tablet,0
+56.3,21,New York,desktop,0
+51.45,15,Tokyo,tablet,0
+254.94,3,Mumbai,mobile,1
+59.47,8,Mumbai,mobile,0
+86.5,20,Tokyo,mobile,0
+94.45,13,New York,mobile,0
+128.22,14,London,desktop,0
+87.41,10,New York,desktop,0
+88.53,18,Tokyo,mobile,0
+37.14,8,Berlin,mobile,0
+119.91,7,Tokyo,desktop,0
+107.2,22,New York,mobile,0
+120.8,22,Tokyo,desktop,0
+334.88,5,Mumbai,mobile,1
+77.56,10,London,mobile,0
+51.5,17,New York,mobile,0
+73.8,22,London,mobile,0
+22.33,10,London,desktop,0
+168.11,19,Mumbai,desktop,0
+412.04,1,Mumbai,mobile,1
+105.63,11,New York,mobile,0
+40.16,18,Mumbai,desktop,0
+68.79,17,Tokyo,desktop,0
+59.68,7,New York,mobile,0
+66.93,7,Mumbai,desktop,0
+46.27,12,New York,mobile,0
+73.55,6,Berlin,tablet,0
+1.0,18,London,mobile,0
+58.68,18,Mumbai,mobile,0
+40.75,18,Tokyo,mobile,0
+68.11,21,Berlin,desktop,0
+60.48,7,London,mobile,0
+58.24,16,Berlin,mobile,0
+91.62,19,New York,mobile,0
+95.36,16,London,mobile,0
+80.47,19,New York,mobile,0
+158.02,7,London,mobile,0
+114.51,17,London,mobile,0
+53.96,17,Mumbai,tablet,0
+32.91,21,Mumbai,mobile,0
+118.47,14,London,mobile,0
+136.56,10,Mumbai,desktop,0
+61.32,6,New York,mobile,0
+93.76,11,New York,mobile,0
+91.22,16,London,mobile,0
+73.01,13,Mumbai,mobile,0
+129.12,9,Tokyo,mobile,0
+6.25,10,Mumbai,desktop,0
+119.51,19,Mumbai,mobile,0
+119.01,20,London,desktop,0
+72.52,22,London,tablet,0
+117.88,11,Berlin,mobile,0
+371.29,5,Mumbai,mobile,1
+64.27,6,Berlin,desktop,0
+93.42,8,Tokyo,mobile,0
+44.92,11,New York,mobile,0
+74.23,10,Berlin,desktop,0
+62.9,17,New York,desktop,0
+101.03,10,Berlin,desktop,0
+106.15,8,Mumbai,desktop,0
+165.58,13,Mumbai,desktop,0
+122.79,21,New York,mobile,0
+113.76,15,Mumbai,mobile,0
+66.5,18,New York,desktop,0
+129.36,15,Berlin,desktop,0
+81.44,17,New York,desktop,0
+54.72,6,Mumbai,mobile,0
+156.96,21,London,mobile,0
+98.08,12,New York,desktop,0
+90.99,16,Mumbai,desktop,0
+95.93,9,Tokyo,mobile,0
+80.44,13,New York,tablet,0
+70.52,22,New York,mobile,0
+62.02,8,Mumbai,desktop,0
+112.46,19,New York,mobile,0
+24.37,22,London,desktop,0
+81.07,21,Mumbai,desktop,0
+123.12,8,Mumbai,desktop,0
+123.6,11,Berlin,mobile,0
+54.48,9,New York,mobile,0
+113.87,11,New York,mobile,0
+108.44,12,Tokyo,desktop,0
+120.47,12,London,tablet,0
+43.72,13,Mumbai,mobile,0
+63.84,19,New York,tablet,0
+89.69,20,London,desktop,0
+48.42,9,New York,mobile,0
+227.27,0,Mumbai,mobile,1
+92.71,18,Berlin,desktop,0
+110.4,18,New York,mobile,0
+38.68,15,New York,mobile,0
+96.96,6,Mumbai,tablet,0
+29.48,16,Tokyo,mobile,0
+34.41,13,Tokyo,desktop,0
+80.18,11,Mumbai,desktop,0
+93.33,22,New York,mobile,0
+89.09,14,Mumbai,mobile,0
+34.44,12,London,mobile,0
+330.25,19,Mumbai,mobile,1
+63.23,13,New York,mobile,0
+38.41,14,New York,desktop,0
+107.65,15,Berlin,desktop,0
+35.23,18,Berlin,desktop,0
+42.28,6,Tokyo,mobile,0
+127.26,11,Berlin,mobile,0
+57.55,8,New York,desktop,0
+95.06,16,Mumbai,desktop,0
+75.05,11,London,mobile,0
+96.98,16,New York,tablet,0
+62.83,17,New York,mobile,0
+94.68,15,Mumbai,mobile,0
+142.91,14,London,mobile,0
+48.93,21,Mumbai,mobile,0
+126.75,14,New York,desktop,0
+88.07,14,Mumbai,mobile,0
+104.17,9,Mumbai,desktop,0
+57.45,19,New York,mobile,0
+95.32,6,Tokyo,mobile,0
+72.2,20,New York,mobile,0
+116.18,18,Mumbai,mobile,0
+19.93,16,Mumbai,mobile,0
+103.66,13,Tokyo,mobile,0
+99.18,16,New York,mobile,0
+64.01,11,Tokyo,mobile,0
+73.9,17,London,mobile,0
+261.57,3,Berlin,mobile,1
+113.93,13,Mumbai,mobile,0
+109.55,15,Mumbai,mobile,0
+79.07,14,Mumbai,mobile,1
+136.06,17,Berlin,mobile,0
+23.78,6,New York,desktop,0
+118.21,9,London,mobile,0
+80.39,17,Tokyo,mobile,0
+74.61,6,Tokyo,mobile,0
+82.75,14,Tokyo,mobile,0
+48.19,19,Mumbai,mobile,0
+44.92,18,London,mobile,0
+58.95,9,New York,desktop,0
+155.02,7,Tokyo,mobile,0
+43.91,7,London,desktop,0
+63.03,21,Berlin,mobile,0
+36.97,16,New York,desktop,0
+127.49,14,Tokyo,mobile,0
+85.09,11,New York,mobile,0
+87.15,9,Berlin,tablet,0
+80.61,6,Mumbai,mobile,0
+84.79,22,Mumbai,tablet,0
+114.88,10,Tokyo,mobile,0
+67.06,14,New York,mobile,0
+88.93,13,New York,mobile,0
+82.12,13,Mumbai,tablet,0
+99.51,6,Berlin,mobile,0
+463.56,3,Mumbai,mobile,1
+127.88,6,London,desktop,0
+91.45,10,London,mobile,0
+49.83,17,Berlin,desktop,0
+58.82,13,Tokyo,tablet,0
+72.04,7,New York,tablet,0
+131.85,9,London,tablet,0
+163.74,9,New York,desktop,0
+59.33,8,London,mobile,0
+91.99,21,New York,mobile,0
+74.71,16,Tokyo,mobile,0
+35.67,22,London,mobile,0
+109.03,11,Berlin,desktop,0
+86.83,15,Mumbai,mobile,0
+63.57,9,London,mobile,0
+84.59,18,New York,mobile,0
+87.1,9,New York,mobile,0
+135.14,19,New York,mobile,0
+81.04,13,New York,mobile,0
+82.31,21,Tokyo,mobile,0
+43.03,14,Tokyo,tablet,0
+73.7,16,New York,mobile,0
+80.49,15,London,mobile,0
+101.9,14,New York,mobile,0
+53.94,17,London,mobile,0
+76.41,20,Tokyo,mobile,0
+71.85,18,New York,mobile,0
+130.91,16,Tokyo,desktop,0
+46.22,17,London,mobile,0
+10.55,20,New York,desktop,0
+13.02,18,New York,tablet,0
+95.96,18,New York,mobile,0
+80.61,20,London,tablet,0
+145.7,16,Berlin,mobile,0
+96.84,19,Tokyo,desktop,0
+48.92,20,London,mobile,0
+63.49,9,New York,mobile,0
+68.75,7,London,mobile,0
+33.72,16,Berlin,tablet,0
+47.32,22,London,mobile,0
+101.07,11,Berlin,desktop,0
+106.12,10,Mumbai,mobile,0
+49.51,16,London,mobile,0
+92.51,13,New York,mobile,0
+137.55,13,London,desktop,0
+45.63,6,Mumbai,mobile,0
+94.01,21,Mumbai,mobile,0
+216.99,15,New York,mobile,1
+113.0,6,New York,mobile,0
+80.15,8,London,desktop,0
+78.92,21,London,desktop,0
+394.38,22,Mumbai,mobile,1
+55.87,16,London,mobile,0
+99.65,16,London,mobile,0
+79.72,21,London,desktop,0
+3.47,12,Berlin,tablet,0
+35.39,21,Tokyo,mobile,0
+43.92,7,New York,desktop,0
+45.99,6,New York,desktop,0
+2.91,12,London,mobile,0
+15.9,9,London,mobile,0
+40.89,9,London,mobile,0
+74.49,11,New York,mobile,0
+115.75,8,London,desktop,0
+64.08,16,Berlin,mobile,0
+19.02,1,London,mobile,1
+363.16,9,Mumbai,mobile,1
+96.81,20,New York,mobile,0
+91.57,9,Berlin,mobile,0
+136.49,21,Berlin,mobile,0
+1.0,7,New York,mobile,0
+111.89,11,London,mobile,0
+93.64,6,London,mobile,0
+161.4,16,Berlin,mobile,0
+77.47,14,Berlin,desktop,0
+121.57,13,Berlin,desktop,0
+65.07,8,Berlin,desktop,0
+98.94,8,London,mobile,0
+133.81,22,London,mobile,0
+66.15,20,London,mobile,0
+55.07,16,Berlin,mobile,0
+96.28,13,Tokyo,mobile,0
+56.04,22,Tokyo,mobile,0
+110.6,8,London,desktop,0
+84.84,11,London,mobile,0
+93.84,19,London,mobile,0
+72.04,16,Mumbai,mobile,0
+83.18,16,London,desktop,0
+87.05,10,Berlin,mobile,0
+1.0,18,Tokyo,desktop,0
+31.73,7,Mumbai,mobile,0
+60.53,7,Tokyo,desktop,0
+276.5,18,New York,tablet,1
+56.45,21,New York,mobile,0
+50.69,11,New York,desktop,0
+127.57,10,New York,mobile,0
+98.66,20,London,desktop,0
+51.41,12,Berlin,mobile,0
+40.12,18,Mumbai,mobile,0
+62.79,20,Mumbai,mobile,0
+68.89,10,New York,tablet,0
+67.25,19,Berlin,mobile,0
+35.82,9,Berlin,mobile,0
+80.29,16,Tokyo,desktop,0
+68.6,13,London,mobile,0
+118.23,3,London,desktop,1
+55.34,12,London,desktop,0
+108.92,16,New York,mobile,0
+41.11,22,London,mobile,0
+340.11,2,Mumbai,tablet,1
+82.75,15,New York,tablet,0
+34.78,6,Berlin,desktop,0
+50.9,14,Tokyo,mobile,0
+114.82,12,New York,desktop,0
+83.43,16,Tokyo,mobile,0
+88.03,10,New York,mobile,0
+117.67,6,Mumbai,mobile,0
+54.32,21,Tokyo,desktop,0
+130.24,8,New York,desktop,0
+81.97,16,New York,mobile,0
+79.0,9,Tokyo,mobile,0
+65.13,22,New York,mobile,0
+143.77,15,Tokyo,mobile,0
+104.47,21,New York,mobile,0
+21.9,20,New York,desktop,0
+57.11,13,Mumbai,desktop,0
+74.16,13,London,mobile,0
+88.61,7,New York,mobile,0
+98.42,10,New York,mobile,0
+71.36,13,New York,mobile,0
+367.91,18,Berlin,mobile,1
+71.07,21,New York,desktop,0
+9.72,19,Mumbai,mobile,0
+30.55,11,Tokyo,desktop,0
+118.17,7,New York,desktop,0
+34.44,7,Mumbai,tablet,0
+39.78,14,London,tablet,0
+92.79,11,London,mobile,0
+88.67,11,Tokyo,tablet,0
+76.55,21,London,desktop,0
+54.59,11,New York,mobile,0
+97.1,14,London,mobile,0
+65.28,7,New York,desktop,0
+82.72,17,London,mobile,0
+115.74,16,Tokyo,desktop,0
+61.03,18,Berlin,mobile,0
+114.6,19,Berlin,desktop,0
+46.55,20,Tokyo,mobile,0
+85.75,18,London,desktop,0
+120.19,10,Mumbai,desktop,0
+69.33,13,Mumbai,mobile,0
+74.31,16,London,mobile,0
+57.02,13,Berlin,mobile,0
+83.13,13,New York,mobile,0
+128.36,18,Berlin,desktop,0
+12.77,19,Tokyo,mobile,0
+61.03,16,Berlin,desktop,0
+51.25,17,Tokyo,desktop,0
+70.13,9,London,desktop,0
+99.31,14,New York,mobile,0
+18.4,12,New York,desktop,0
+105.24,22,London,mobile,0
+65.36,18,Tokyo,mobile,0
+74.0,11,London,desktop,0
+131.82,16,Mumbai,mobile,0
+10.92,14,Berlin,desktop,0
+81.81,21,Tokyo,mobile,0
+82.14,7,New York,mobile,0
+102.91,16,London,desktop,0
+63.78,17,Mumbai,mobile,0
+56.56,21,Berlin,mobile,0
+48.36,18,London,mobile,0
+93.36,7,London,mobile,0
+71.73,15,Mumbai,mobile,0
+26.07,9,New York,mobile,0
+76.32,21,London,mobile,0
+22.19,17,New York,mobile,0
+99.01,12,Tokyo,mobile,0
+77.53,15,London,mobile,0
+66.8,19,New York,mobile,0
+96.98,12,New York,desktop,0
+28.65,7,New York,desktop,0
+72.52,16,Mumbai,mobile,0
+132.66,22,Tokyo,mobile,0
+54.69,18,New York,mobile,0
+78.25,14,Berlin,tablet,0
+31.33,21,New York,mobile,0
+70.68,12,Mumbai,mobile,0
+61.03,8,Tokyo,desktop,0
+110.56,22,New York,mobile,0
+83.42,10,Tokyo,desktop,0
+5.0,2,London,mobile,1
+53.65,19,New York,mobile,0
+72.68,19,London,desktop,0
+75.73,14,Mumbai,mobile,0
+35.74,14,Berlin,mobile,0
+1.0,15,Berlin,mobile,0
+87.77,21,Berlin,desktop,0
+119.64,17,Berlin,desktop,0
+94.06,19,London,mobile,0
+75.76,20,Tokyo,mobile,0
+87.81,15,London,mobile,0
+75.93,19,New York,mobile,0
+18.01,9,London,mobile,0
+86.2,11,New York,tablet,0
+63.48,16,Berlin,mobile,0
+96.99,15,New York,desktop,0
+89.92,7,Berlin,mobile,0
+37.41,18,New York,mobile,0
+111.04,10,London,desktop,0
+51.03,22,London,desktop,0
+61.2,17,New York,desktop,0
+54.38,12,Tokyo,mobile,0
+132.81,22,New York,desktop,0
+107.96,15,Berlin,tablet,0
+82.79,15,Berlin,desktop,0
+130.73,16,London,mobile,0
+19.61,22,Berlin,mobile,0
+118.0,9,London,mobile,0
+143.92,21,Tokyo,desktop,0
+64.32,19,London,desktop,0
+100.68,8,London,mobile,0
+129.23,13,Tokyo,tablet,0
+109.61,11,London,desktop,0
+126.49,19,Tokyo,desktop,0
+109.7,13,London,desktop,0
+129.04,18,London,desktop,0
+49.58,17,London,mobile,0
+55.02,10,Mumbai,mobile,0
+65.82,11,New York,desktop,0
+76.71,8,New York,desktop,0
+53.33,12,New York,mobile,0
+84.16,14,London,mobile,0
+76.04,14,London,mobile,0
+64.97,15,New York,desktop,0
+104.64,13,Tokyo,mobile,0
+126.5,7,Berlin,mobile,0
+93.83,20,New York,mobile,0
+99.36,15,Mumbai,desktop,0
+81.41,15,New York,desktop,0
+45.15,20,Mumbai,desktop,0
+61.47,11,New York,mobile,0
+106.92,18,New York,mobile,0
+67.62,20,London,mobile,0
+114.31,10,Tokyo,desktop,0
+38.56,6,New York,mobile,0
+55.5,13,Mumbai,mobile,0
+99.77,7,New York,mobile,0
+95.32,19,Mumbai,mobile,0
+60.35,22,Mumbai,tablet,0
+110.32,7,New York,desktop,0
+132.32,9,London,mobile,0
+67.69,16,New York,mobile,0
+75.44,16,New York,desktop,0
+5.0,2,Tokyo,mobile,1
+112.01,22,Berlin,mobile,0
+73.69,7,New York,desktop,0
+20.36,16,New York,desktop,0
+81.28,22,Berlin,mobile,0
+119.67,19,New York,desktop,0
+29.01,14,New York,tablet,0
+54.64,18,New York,tablet,0
+92.18,10,New York,desktop,0
+99.55,15,Mumbai,mobile,0
+129.3,10,New York,desktop,0
+86.31,18,Berlin,mobile,0
+304.04,0,Tokyo,mobile,1
+99.46,20,Berlin,desktop,0
+106.23,0,Mumbai,mobile,1
+47.82,8,New York,mobile,0
+12.75,14,London,desktop,0
+81.38,17,London,mobile,0
+43.18,9,Mumbai,mobile,0
+14.91,15,Tokyo,mobile,0
+46.83,7,Mumbai,desktop,0
+91.91,8,London,desktop,0
+79.3,11,Mumbai,mobile,0
+133.61,18,Mumbai,mobile,0
+25.22,12,Mumbai,mobile,0
+129.4,11,New York,mobile,0
+70.54,12,London,mobile,0
+44.95,13,Berlin,desktop,0
+42.97,10,New York,desktop,0
+115.6,10,Tokyo,mobile,0
+82.24,11,Mumbai,mobile,0
+84.58,12,Tokyo,mobile,0
+79.18,14,Mumbai,desktop,0
+28.01,14,New York,desktop,0
+116.01,21,London,mobile,0
+400.11,0,Mumbai,mobile,1
+110.12,20,London,desktop,0
+62.68,9,London,mobile,0
+112.17,3,London,mobile,1
+112.81,14,London,mobile,0
+73.38,18,Berlin,tablet,0
+109.8,23,Mumbai,mobile,1
+119.55,13,London,desktop,0
+92.66,8,New York,mobile,0
+56.49,13,Mumbai,desktop,0
+66.33,8,New York,mobile,0
+17.67,8,Berlin,tablet,0
+167.64,4,Tokyo,tablet,1
+105.12,21,New York,desktop,0
+45.66,16,Berlin,desktop,0
+53.48,19,Berlin,desktop,0
+136.38,10,New York,desktop,0
+55.01,12,Tokyo,mobile,0
+25.42,10,London,tablet,0
+83.2,17,London,desktop,0
+75.82,18,Tokyo,tablet,0
+124.37,8,London,desktop,0
+107.55,13,New York,desktop,0
+50.78,8,Berlin,mobile,0
+50.12,14,London,desktop,0
+53.56,10,Berlin,mobile,0
+58.03,6,Mumbai,desktop,0
+124.32,14,Tokyo,mobile,0
+53.79,19,Mumbai,mobile,0
+82.37,13,Berlin,tablet,0
+94.48,6,New York,mobile,0
+28.61,10,Tokyo,mobile,0
+12.21,16,New York,tablet,0
+71.97,8,Mumbai,mobile,0
+44.22,6,Mumbai,desktop,0
+95.57,6,New York,tablet,0
+45.48,17,New York,tablet,0
+102.73,23,London,desktop,1
+163.54,17,London,mobile,0
+93.6,8,New York,mobile,0
+119.68,9,Tokyo,mobile,0
+47.78,17,London,desktop,0
+111.67,10,New York,mobile,0
+264.56,0,London,mobile,1
+64.46,6,Tokyo,desktop,0
+89.02,22,Tokyo,mobile,0
+98.06,22,Mumbai,mobile,0
+162.3,13,Tokyo,mobile,1
+115.35,13,Berlin,desktop,0
+45.25,12,New York,desktop,0
+83.3,21,London,desktop,0
+89.86,14,New York,desktop,0
+30.66,8,New York,desktop,0
+148.62,19,Tokyo,mobile,0
+79.69,17,Tokyo,mobile,0
+68.48,10,London,mobile,0
+60.28,20,New York,desktop,0
+74.3,15,Mumbai,mobile,0
+109.49,20,London,mobile,1
+119.51,20,Mumbai,mobile,0
+92.32,19,Tokyo,desktop,0
+46.06,13,Berlin,mobile,0
+47.12,6,Mumbai,tablet,0
+135.0,7,Mumbai,desktop,0
+64.03,12,London,desktop,0
+95.61,10,Mumbai,mobile,0
+33.58,17,New York,desktop,0
+131.66,11,Berlin,mobile,0
+109.62,10,London,desktop,0
+43.88,16,Tokyo,mobile,0
+102.55,11,Berlin,tablet,0
+43.45,12,Mumbai,desktop,0
+44.11,6,London,desktop,0
+208.92,23,Berlin,mobile,1
+130.35,16,Berlin,mobile,0
+89.04,22,New York,desktop,0
+24.07,18,London,desktop,0
+100.24,7,Berlin,mobile,0
+94.61,16,Mumbai,desktop,0
+100.07,8,London,desktop,0
+31.63,16,Tokyo,mobile,0
+53.4,16,New York,desktop,0
+109.99,15,Berlin,desktop,0
+102.58,14,Berlin,mobile,0
+58.44,14,London,mobile,0
+62.25,22,Mumbai,desktop,0
+103.58,22,Mumbai,mobile,0
+81.55,11,Mumbai,desktop,0
+46.33,6,London,mobile,0
+94.5,22,New York,desktop,0
+42.12,12,London,desktop,0
+106.28,6,New York,desktop,0
+90.12,14,New York,mobile,0
+72.63,19,New York,mobile,0
+118.69,1,Mumbai,mobile,1
+74.12,10,Tokyo,mobile,0
+66.84,6,New York,desktop,0
+267.19,0,Tokyo,mobile,1
+127.54,22,London,desktop,0
+67.41,11,New York,mobile,0
+60.17,9,London,mobile,0
+66.02,13,Berlin,mobile,0
+75.89,13,Mumbai,desktop,0
+76.47,17,Tokyo,desktop,0
+80.1,16,New York,mobile,0
+81.49,16,London,mobile,0
+50.84,10,Berlin,desktop,0
+135.15,9,Berlin,tablet,0
+62.95,9,New York,tablet,0
+343.09,23,New York,mobile,1
+11.37,21,London,mobile,0
+84.03,11,Tokyo,tablet,0
+56.71,16,Tokyo,desktop,0
+47.97,13,Berlin,tablet,0
+51.85,22,Berlin,mobile,0
+68.5,13,Mumbai,tablet,0
+53.8,10,Tokyo,mobile,0
+111.5,12,Mumbai,desktop,0
+77.14,22,Berlin,desktop,0
+85.2,9,London,tablet,0
+134.8,12,Tokyo,mobile,0
+48.18,11,London,desktop,0
+88.71,20,Berlin,mobile,0
+1.0,15,New York,mobile,0
+125.85,6,Berlin,mobile,0
+54.54,12,Berlin,mobile,0
+66.77,7,New York,tablet,0
+3.69,19,London,mobile,0
+84.59,17,London,tablet,0
+68.36,22,London,mobile,0
+61.57,16,New York,mobile,0
+101.9,8,Mumbai,desktop,0
+84.46,8,Mumbai,desktop,0
+107.26,7,New York,desktop,0
+116.73,8,New York,desktop,0
+70.83,7,London,mobile,0
+77.85,16,New York,mobile,0
+56.74,15,Tokyo,desktop,0
+91.3,8,Mumbai,tablet,0
+125.03,19,Berlin,tablet,0
+1.5,7,London,mobile,0
+130.27,21,London,mobile,0
+30.4,10,Mumbai,desktop,0
+104.37,18,Mumbai,desktop,0
+71.45,11,New York,desktop,0
+86.73,20,London,tablet,0
+75.17,13,Mumbai,desktop,0
+130.32,9,Tokyo,mobile,0
+71.62,11,Mumbai,desktop,0
+146.95,15,Mumbai,desktop,0
+4.67,12,Mumbai,mobile,0
+67.34,12,Tokyo,mobile,0
+77.93,6,London,mobile,0
+70.23,20,London,desktop,0
+110.75,15,Berlin,mobile,0
+114.08,7,Berlin,mobile,0
+80.07,7,London,desktop,0
+95.89,7,Berlin,mobile,0
+54.37,15,Mumbai,mobile,0
+102.13,15,Mumbai,desktop,0
+171.57,1,Tokyo,mobile,1
+15.15,6,Mumbai,mobile,0
+111.13,7,Tokyo,mobile,0
+132.44,10,London,tablet,0
+104.55,19,Mumbai,tablet,0
+72.38,17,New York,mobile,0
+115.92,13,New York,mobile,0
+55.04,18,London,tablet,0
+93.26,6,Berlin,desktop,0
+1.0,13,Berlin,mobile,0
+107.82,17,Mumbai,desktop,0
+24.39,20,Mumbai,mobile,0
+92.76,21,London,desktop,0
+157.5,18,New York,desktop,0
+38.7,13,Berlin,desktop,0
+49.32,10,New York,mobile,0
+53.15,6,New York,desktop,0
+127.86,9,New York,mobile,0
+136.57,8,Tokyo,mobile,0
+95.09,13,New York,desktop,0
+30.85,6,Mumbai,desktop,0
+99.76,16,London,desktop,0
+85.57,15,New York,desktop,0
+82.62,11,Mumbai,desktop,0
+89.57,17,London,desktop,0
+56.72,22,New York,mobile,0
+126.91,9,New York,mobile,0
+9.95,18,London,tablet,0
+122.32,15,New York,desktop,0
+131.97,13,London,tablet,0
+97.04,8,New York,mobile,0
+68.97,16,New York,mobile,0
+103.39,16,Mumbai,desktop,0
+1.0,17,London,tablet,0
+84.02,20,London,desktop,0
+63.52,13,New York,desktop,0
+43.42,14,New York,mobile,0
+57.61,17,Berlin,desktop,0
+66.71,21,Berlin,mobile,0
+116.82,13,New York,tablet,0
+379.76,11,New York,tablet,1
+60.48,16,New York,tablet,0
+61.93,13,Tokyo,desktop,0
+77.24,19,Mumbai,desktop,0
+71.11,16,London,desktop,0
+125.5,20,Tokyo,mobile,0
+41.5,20,Tokyo,mobile,0
+115.97,7,London,mobile,0
+93.88,21,Mumbai,desktop,0
+93.16,11,London,desktop,0
+59.18,15,Mumbai,mobile,0
+48.23,21,New York,mobile,0
+68.78,8,Mumbai,desktop,0
+65.57,21,Mumbai,mobile,0
+159.86,16,New York,mobile,0
+98.83,7,Mumbai,mobile,0
+49.7,18,New York,desktop,0
+166.51,15,Mumbai,desktop,0
+134.32,8,Berlin,desktop,0
+24.69,6,Tokyo,desktop,0
+50.15,7,Mumbai,desktop,0
+93.5,13,London,mobile,0
+103.3,18,London,mobile,0
+79.95,19,Tokyo,mobile,0
+99.82,11,London,desktop,0
+96.37,15,New York,mobile,0
+106.47,19,New York,desktop,0
+59.25,17,New York,mobile,0
+57.47,20,New York,tablet,0
+55.08,7,London,desktop,0
+88.56,10,New York,desktop,0
+97.63,8,Berlin,desktop,0
+84.14,11,London,desktop,0
+178.44,10,Mumbai,tablet,0
+63.3,20,London,desktop,0
+18.94,17,New York,desktop,0
+138.68,17,New York,mobile,0
+72.9,21,Tokyo,mobile,0
+264.56,4,Mumbai,mobile,1
+112.35,15,Tokyo,desktop,0
+78.51,16,Tokyo,mobile,0
+91.31,18,Tokyo,desktop,0
+49.34,6,New York,mobile,0
+102.99,15,New York,tablet,0
+130.79,6,New York,mobile,0
+88.98,9,Mumbai,desktop,0
+97.73,8,Berlin,desktop,0
+56.48,10,Mumbai,mobile,0
+111.13,18,Mumbai,mobile,0
+40.86,17,Mumbai,mobile,0
+92.1,19,Mumbai,tablet,0
+25.15,10,London,mobile,0
+78.7,19,London,mobile,0
+125.21,9,New York,mobile,0
+80.51,6,Berlin,tablet,0
+275.01,21,Mumbai,mobile,1
+111.78,17,London,mobile,0
+123.15,10,Mumbai,desktop,0
+88.81,9,London,mobile,0
+166.42,10,Berlin,mobile,0
+29.08,6,Tokyo,tablet,0
+106.41,17,London,desktop,0
+185.83,10,London,desktop,0
+65.2,8,London,mobile,0
+64.13,11,New York,mobile,0
+20.21,12,New York,desktop,0
+25.91,12,New York,mobile,0
+121.78,20,London,mobile,0
+29.52,10,Mumbai,tablet,0
+15.56,18,New York,mobile,0
+95.49,11,London,mobile,0
+93.13,20,Tokyo,desktop,0
+113.78,17,London,mobile,0
+59.52,10,Mumbai,desktop,0
+80.0,19,New York,mobile,0
+1.0,6,New York,desktop,0
+41.19,17,New York,desktop,0
+62.8,12,Mumbai,mobile,0
+129.35,16,London,mobile,0
+140.46,14,Tokyo,desktop,0
+79.09,16,Mumbai,desktop,0
+133.08,19,London,desktop,0
+79.53,15,New York,mobile,0
+103.12,20,New York,mobile,0
+56.61,15,London,mobile,0
+77.72,9,Mumbai,mobile,0
+86.95,15,Tokyo,desktop,0
+92.79,16,Tokyo,mobile,0
+74.06,18,New York,tablet,0
+75.17,13,New York,desktop,0
+129.96,19,New York,mobile,0
+109.9,7,London,desktop,0
+121.61,15,London,desktop,0
+298.75,18,Tokyo,desktop,1
+27.41,14,Mumbai,mobile,0
+96.79,7,New York,desktop,0
+80.36,14,London,tablet,0
+83.78,22,New York,mobile,0
+88.09,7,New York,desktop,0
+117.76,13,Mumbai,mobile,0
+131.8,13,Tokyo,mobile,0
+149.8,14,London,desktop,0
+48.38,12,Mumbai,desktop,0
+79.93,20,Tokyo,mobile,0
+131.78,18,Berlin,mobile,0
+99.39,15,Mumbai,mobile,0
+83.76,9,Mumbai,mobile,0
+107.66,19,Berlin,mobile,0
+1.0,11,Mumbai,mobile,0
+110.31,17,London,mobile,0
+8.57,20,New York,mobile,0
+90.65,16,Mumbai,tablet,0
+57.48,19,Mumbai,desktop,0
+112.78,16,Mumbai,mobile,0
+86.42,12,London,desktop,0
+117.02,10,Mumbai,desktop,0
+122.33,17,New York,mobile,0
+98.57,17,Mumbai,mobile,0
+134.77,9,New York,tablet,0
+75.95,9,Mumbai,mobile,0
+73.35,11,Tokyo,desktop,0
+100.77,7,London,mobile,0
+133.75,8,Mumbai,mobile,0
+98.17,7,Tokyo,mobile,0
+93.3,18,London,mobile,0
+131.16,19,Mumbai,mobile,0
+74.82,12,New York,mobile,0
+160.49,22,Mumbai,mobile,0
+92.62,14,New York,desktop,0
+98.38,16,New York,desktop,0
+446.26,0,Mumbai,mobile,1
+46.42,17,Tokyo,desktop,0
+66.93,14,Berlin,mobile,0
+93.06,20,Tokyo,desktop,0
+126.29,9,Berlin,desktop,0
+95.68,16,Mumbai,desktop,0
+117.65,6,Berlin,tablet,0
+102.43,22,London,desktop,0
+51.53,10,Mumbai,desktop,0
+127.97,7,London,mobile,0
+128.03,6,Mumbai,mobile,0
+142.68,16,London,mobile,0
+105.46,19,London,mobile,0
+87.91,15,Mumbai,mobile,0
+89.37,8,Tokyo,desktop,0
+66.22,14,New York,mobile,0
+30.76,19,New York,mobile,0
+377.01,3,New York,mobile,1
+87.6,15,Tokyo,desktop,0
+62.52,14,New York,desktop,0
+62.79,20,New York,desktop,0
+99.04,20,New York,mobile,0
+96.49,13,London,desktop,0
+74.84,18,Mumbai,desktop,0
+60.02,13,Tokyo,mobile,0
+60.77,21,New York,mobile,0
+1.0,15,New York,mobile,0
+76.68,16,Tokyo,desktop,0
+68.0,19,Mumbai,mobile,0
+591.37,0,Tokyo,mobile,1
+142.48,20,London,mobile,0
+73.37,16,Mumbai,desktop,0
+78.13,13,Mumbai,mobile,0
+445.31,2,London,mobile,1
+54.73,10,Mumbai,mobile,0
+95.37,16,Mumbai,desktop,0
+104.74,15,London,desktop,0
+93.97,9,Berlin,desktop,0
+174.21,12,Tokyo,mobile,1
+32.39,16,Mumbai,desktop,0
+68.29,12,New York,mobile,0
+82.96,20,New York,tablet,0
+51.07,15,New York,mobile,0
+85.25,20,Mumbai,desktop,0
+44.4,11,New York,desktop,0
+64.76,21,London,desktop,0
+48.74,11,New York,mobile,0
+50.67,11,Berlin,mobile,0
+50.74,16,Tokyo,desktop,0
+115.32,19,New York,desktop,0
+76.07,20,London,mobile,0
+55.65,22,Mumbai,mobile,0
+51.79,11,Berlin,desktop,0
+61.72,9,New York,desktop,0
+86.97,15,Tokyo,desktop,0
+80.46,17,Berlin,mobile,0
+70.1,16,Mumbai,desktop,0
+119.45,14,London,mobile,0
+82.21,6,Mumbai,mobile,0
+68.83,16,Berlin,desktop,0
+115.87,20,London,mobile,0
+107.68,15,New York,mobile,0
+142.5,19,Tokyo,desktop,0
+34.62,13,Mumbai,desktop,0
+97.27,21,London,mobile,0
+77.16,9,Tokyo,mobile,0
+37.34,7,New York,desktop,0
+77.0,16,London,mobile,0
+91.66,21,Mumbai,desktop,0
+69.39,8,Mumbai,desktop,0
+26.72,17,Mumbai,tablet,0
+147.04,11,New York,desktop,0
+95.2,15,Mumbai,desktop,0
+63.96,15,Mumbai,mobile,0
+46.31,10,Tokyo,mobile,0
+83.55,18,New York,mobile,0
+76.04,19,Mumbai,mobile,0
+57.99,7,New York,mobile,0
+62.7,14,Berlin,desktop,0
+90.37,10,Berlin,desktop,0
+119.23,11,Berlin,mobile,0
+94.57,15,Berlin,mobile,0
+66.08,18,Mumbai,mobile,0
+90.46,18,Mumbai,mobile,0
+272.7,19,Mumbai,mobile,1
+38.27,17,New York,mobile,0
+69.13,8,Berlin,mobile,0
+577.07,4,New York,mobile,1
+82.33,19,Tokyo,mobile,0
+96.71,19,London,desktop,0
+80.28,18,New York,desktop,0
+75.67,19,Tokyo,mobile,0
+140.23,15,Tokyo,mobile,0
+110.65,7,New York,mobile,0
+72.81,12,New York,desktop,0
+75.83,22,New York,desktop,0
+5.38,14,Berlin,mobile,0
+58.43,13,New York,desktop,0
+72.03,21,London,desktop,0
+95.63,12,London,mobile,0
+44.31,18,Mumbai,mobile,0
+105.94,10,Tokyo,desktop,0
+51.79,22,Berlin,mobile,0
+107.19,22,New York,desktop,0
+84.53,12,New York,desktop,0
+102.17,17,London,desktop,0
+68.48,6,London,mobile,0
+150.03,10,Mumbai,desktop,0
+47.88,10,Mumbai,mobile,0
+64.54,12,Berlin,mobile,0
+102.09,14,Tokyo,desktop,0
+43.6,13,London,mobile,0
+60.5,21,London,desktop,0
+323.71,2,Mumbai,tablet,1
+88.59,15,London,mobile,0
+100.63,19,Mumbai,mobile,0
+70.85,14,Berlin,mobile,0
+86.15,9,Tokyo,mobile,0
+80.68,15,New York,mobile,0
+109.41,19,Berlin,mobile,0
+125.83,15,New York,mobile,0
+88.72,13,Mumbai,desktop,0
+94.36,9,London,mobile,0
+24.65,11,New York,mobile,0
+18.16,10,Mumbai,mobile,0
+128.63,18,New York,mobile,0
+9.21,16,London,desktop,0
+81.03,18,Tokyo,desktop,0
+80.91,19,New York,mobile,0
+63.05,15,Berlin,mobile,0
+82.11,11,New York,mobile,0
+50.17,8,Mumbai,mobile,0
+17.46,14,Tokyo,mobile,0
+53.28,7,Tokyo,tablet,0
+107.52,20,New York,mobile,0
+90.53,8,New York,desktop,0
+137.68,19,London,mobile,0
+71.41,14,New York,desktop,0
+85.67,13,Berlin,mobile,0
+48.4,9,Mumbai,mobile,0
+59.58,17,New York,mobile,0
+93.81,6,London,mobile,0
+598.68,3,London,mobile,1
+61.56,6,New York,mobile,0
+79.64,8,Mumbai,desktop,0
+153.26,6,Tokyo,mobile,0
+40.33,20,London,mobile,0
+65.52,10,New York,mobile,0
+25.97,19,New York,mobile,0
+104.57,10,Tokyo,desktop,0
+42.48,11,Berlin,mobile,0
+126.5,7,New York,mobile,0
+152.04,1,New York,mobile,1
+64.55,15,Tokyo,desktop,0
+19.28,19,New York,tablet,0
+22.07,17,Berlin,desktop,0
+776.73,23,Mumbai,mobile,1
+25.83,17,New York,desktop,0
+303.68,2,Mumbai,mobile,1
+88.57,9,London,desktop,0
+125.74,9,London,desktop,0
+43.0,22,New York,tablet,0
+16.01,18,Mumbai,mobile,0
+63.12,11,New York,mobile,0
+111.8,22,Mumbai,mobile,0
+1.0,15,New York,desktop,0
+56.86,14,New York,desktop,0
+143.03,21,New York,desktop,0
+130.93,21,Mumbai,mobile,0
+110.37,18,London,desktop,0
+136.0,22,New York,mobile,0
+9.88,15,London,desktop,0
+74.9,7,New York,mobile,0
+113.56,9,London,tablet,0
+71.74,19,Mumbai,mobile,0
+158.46,19,New York,mobile,0
+24.64,8,Tokyo,tablet,0
+71.51,17,Mumbai,mobile,0
+24.62,14,Tokyo,mobile,0
+40.18,18,New York,tablet,0
+74.26,7,London,mobile,0
+36.54,6,New York,desktop,0
+37.22,20,Mumbai,desktop,0
+137.01,9,New York,mobile,0
+5.0,1,Mumbai,tablet,1
+91.77,19,Tokyo,desktop,0
+87.41,22,Berlin,mobile,0
+82.17,19,Mumbai,mobile,0
+52.01,11,New York,mobile,0
+492.34,3,Mumbai,mobile,1
+101.19,22,Mumbai,mobile,0
+89.02,9,Tokyo,tablet,0
+113.63,10,Tokyo,mobile,0
+36.24,21,New York,desktop,0
+97.89,20,Tokyo,mobile,0
+51.7,9,Tokyo,desktop,0
+55.78,16,Mumbai,desktop,0
+65.07,4,London,mobile,1
+85.97,13,Mumbai,mobile,0
+110.44,22,London,mobile,0
+43.58,11,New York,mobile,0
+93.99,5,Mumbai,mobile,1
+56.42,11,Mumbai,desktop,0
+99.44,8,Berlin,mobile,0
+65.34,11,New York,desktop,0
+82.62,19,New York,mobile,0
+85.95,17,New York,mobile,0
+66.64,9,Tokyo,mobile,0
+59.53,18,New York,desktop,0
+102.8,19,Mumbai,mobile,0
+73.53,11,New York,mobile,0
+178.51,11,New York,desktop,0
+103.65,20,Mumbai,mobile,0
+90.9,21,Berlin,desktop,0
+51.42,10,Mumbai,mobile,0
+52.56,15,Mumbai,mobile,0
+52.82,8,Tokyo,mobile,0
+101.59,21,Berlin,desktop,0
+59.67,17,Tokyo,mobile,0
+120.72,22,Mumbai,desktop,0
+59.35,13,Berlin,mobile,0
+564.76,13,Mumbai,mobile,1
+114.08,8,Mumbai,desktop,0
+33.52,18,Mumbai,mobile,0
+56.74,14,Berlin,mobile,0
+123.57,22,London,mobile,0
+304.52,16,Tokyo,mobile,1
+55.96,13,Mumbai,mobile,0
+67.64,13,Mumbai,mobile,0
+105.11,15,Tokyo,tablet,0
+63.7,13,Mumbai,mobile,0
+92.06,6,London,desktop,0
+41.29,22,Berlin,desktop,0
+108.25,9,London,tablet,0
+66.17,15,New York,tablet,0
+87.68,12,New York,mobile,0
+107.75,21,New York,mobile,0
+133.26,14,New York,tablet,0
+63.01,21,New York,mobile,0
+157.23,16,Berlin,mobile,0
+108.03,7,New York,mobile,0
+88.84,15,Tokyo,desktop,0
+72.11,19,New York,mobile,0
+66.24,6,London,mobile,0
+121.57,22,Berlin,mobile,0
+92.56,12,Tokyo,mobile,0
+79.41,7,Tokyo,desktop,0
+1.0,6,Mumbai,desktop,0
+50.89,7,New York,tablet,0
+447.99,2,Mumbai,mobile,1
+37.44,13,New York,mobile,0
+93.15,8,Berlin,tablet,0
+107.68,20,Mumbai,desktop,0
+78.01,8,Tokyo,desktop,0
+106.74,14,London,mobile,0
+86.91,14,New York,mobile,0
+88.63,15,Mumbai,desktop,0
+38.54,11,New York,desktop,0
+86.49,20,Mumbai,mobile,0
+56.17,12,Mumbai,mobile,0
+23.33,8,London,desktop,0
+90.11,13,Mumbai,desktop,0
+106.91,6,New York,desktop,0
+98.53,16,London,mobile,0
+35.49,16,Berlin,mobile,0
+57.89,6,Berlin,mobile,0
+69.33,12,Tokyo,desktop,0
+83.01,11,Mumbai,desktop,0
+101.04,17,Mumbai,desktop,0
+75.96,8,Tokyo,mobile,0
+100.33,20,New York,desktop,0
+63.52,7,London,mobile,0
+54.23,17,Mumbai,mobile,0
+126.37,13,Mumbai,mobile,0
+41.07,19,New York,desktop,0
+69.41,20,New York,mobile,0
+115.78,18,New York,mobile,0
+82.38,11,Berlin,mobile,0
+26.35,7,Mumbai,mobile,0
+77.62,9,Mumbai,mobile,0
+77.08,22,Berlin,mobile,0
+126.02,21,Tokyo,tablet,0
+43.03,19,Tokyo,desktop,0
+114.25,17,Tokyo,mobile,0
+149.91,22,Berlin,mobile,0
+48.26,14,London,desktop,0
+84.33,10,Mumbai,mobile,0
+76.18,16,Tokyo,mobile,0
+66.88,22,London,mobile,0
+109.25,16,New York,desktop,0
+20.4,7,Berlin,desktop,0
+61.2,16,New York,mobile,0
+68.4,18,New York,desktop,0
+130.09,7,Mumbai,desktop,0
+93.9,7,New York,desktop,0
+52.66,13,Tokyo,tablet,0
+74.84,20,Mumbai,mobile,0
+69.18,9,Tokyo,mobile,0
+80.24,20,New York,mobile,0
+89.36,21,London,tablet,0
+61.28,22,Tokyo,desktop,0
+116.58,16,Mumbai,mobile,0
+99.29,16,Berlin,tablet,0
+16.73,17,New York,mobile,0
+69.85,16,Berlin,tablet,0
+71.71,7,Berlin,desktop,0
+51.89,19,Tokyo,mobile,0
+103.06,7,New York,desktop,0
+88.24,14,Mumbai,mobile,0
+70.86,17,London,mobile,0
+55.59,8,London,desktop,0
+117.4,11,Mumbai,mobile,0
+22.99,7,Mumbai,mobile,0
+48.46,6,Mumbai,desktop,0
+41.99,11,New York,tablet,0
+67.47,8,Mumbai,desktop,0
+76.96,11,New York,mobile,0
+31.79,16,New York,desktop,0
+45.18,20,New York,mobile,0
+91.15,11,Mumbai,mobile,0
+53.63,7,New York,mobile,0
+64.32,11,New York,mobile,0
+82.38,9,New York,mobile,0
+118.83,14,Mumbai,mobile,0
+80.56,20,Berlin,desktop,0
+94.93,19,Tokyo,desktop,0
+88.15,22,London,tablet,0
+106.25,6,London,mobile,0
+59.57,19,Mumbai,mobile,0
+84.03,9,London,mobile,0
+121.26,17,London,mobile,0
+45.8,15,New York,mobile,0
+21.75,18,Tokyo,desktop,0
+88.29,18,Berlin,mobile,0
+187.08,22,London,desktop,0
+53.01,16,London,mobile,0
+64.39,6,New York,desktop,0
+124.07,12,London,desktop,0
+39.69,17,Berlin,mobile,0
+61.9,21,New York,mobile,0
+158.19,10,Mumbai,mobile,0
+87.3,8,Tokyo,mobile,0
+88.77,7,Berlin,mobile,0
+21.91,6,Berlin,desktop,0
+528.92,0,Berlin,mobile,1
+164.93,20,New York,desktop,0
+63.62,7,Mumbai,mobile,0
+99.0,17,London,mobile,0
+82.36,15,Mumbai,desktop,0
+30.65,8,London,mobile,0
+91.44,17,Mumbai,mobile,0
+22.06,9,New York,desktop,0
+125.54,19,Mumbai,desktop,0
+64.53,11,London,mobile,0
+509.85,0,Mumbai,mobile,1
+41.83,8,New York,desktop,0
+141.58,7,New York,mobile,0
+122.54,19,London,mobile,0
+81.3,20,London,desktop,0
+24.05,9,London,tablet,0
+87.81,19,New York,desktop,0
+75.71,6,New York,desktop,0
+37.11,10,New York,desktop,0
+1.0,21,London,mobile,0
+62.48,11,New York,mobile,0
+76.01,20,Berlin,mobile,0
+152.69,22,London,desktop,0
+58.22,8,Tokyo,desktop,0
+110.12,22,New York,desktop,0
+42.96,8,London,mobile,0
+58.17,15,New York,mobile,0
+1.0,6,Mumbai,tablet,0
+50.59,7,Berlin,mobile,0
+45.01,11,Mumbai,mobile,0
+117.05,20,Tokyo,mobile,0
+105.75,19,Mumbai,desktop,0
+23.36,12,New York,mobile,0
+2.47,17,Mumbai,desktop,0
+113.99,16,New York,mobile,0
+14.0,14,Mumbai,mobile,0
+66.28,22,New York,tablet,0
+102.77,17,New York,desktop,0
+110.73,13,London,tablet,0
+123.25,19,London,desktop,0
+78.57,10,New York,mobile,0
+96.32,10,London,desktop,0
+83.31,21,Tokyo,tablet,0
+57.15,15,Mumbai,mobile,0
+43.23,13,New York,desktop,0
+130.04,14,London,mobile,0
+114.85,8,Tokyo,mobile,0
+105.39,10,London,mobile,0
+46.23,7,New York,desktop,0
+28.51,22,New York,mobile,0
+85.94,18,Tokyo,mobile,0
+122.91,11,Mumbai,desktop,0
+125.27,15,London,mobile,0
+92.72,16,London,desktop,0
+136.8,18,London,mobile,0
+78.2,6,Mumbai,mobile,0
+125.79,18,Mumbai,mobile,0
+65.71,17,London,desktop,0
+163.44,11,Mumbai,mobile,0
+78.21,20,London,mobile,0
+38.53,19,London,desktop,0
+106.27,21,Tokyo,desktop,0
+73.18,19,Mumbai,mobile,0
+33.91,21,Mumbai,desktop,0
+87.4,18,London,tablet,0
+113.91,20,New York,tablet,0
+71.77,13,London,desktop,0
+64.58,18,Mumbai,mobile,0
+130.03,20,London,mobile,0
+91.23,22,Mumbai,mobile,0
+32.86,9,Berlin,mobile,0
+1.0,12,London,mobile,0
+83.57,21,London,tablet,0
+49.1,17,Berlin,mobile,0
+127.73,8,Mumbai,tablet,0
+46.95,16,New York,mobile,0
+73.75,6,New York,mobile,0
+44.9,7,Tokyo,mobile,0
+68.81,17,Mumbai,desktop,0
+68.54,22,New York,desktop,0
+97.84,8,London,mobile,0
+147.74,14,New York,desktop,0
+7.02,16,New York,mobile,0
+70.91,13,Mumbai,desktop,0
+51.36,10,Tokyo,mobile,0
+69.35,18,New York,mobile,0
+14.84,18,London,desktop,0
+1.58,16,New York,tablet,0
+101.95,7,New York,desktop,0
+108.87,16,Mumbai,mobile,0
+47.95,7,New York,mobile,0
+128.34,18,London,mobile,0
+505.17,5,Mumbai,mobile,1
+41.73,12,Mumbai,mobile,0
+1.0,11,London,mobile,0
+86.83,20,London,desktop,0
+93.23,22,Berlin,desktop,0
+127.57,19,New York,mobile,0
+108.83,13,New York,desktop,0
+67.45,17,New York,mobile,0
+111.79,7,Tokyo,desktop,0
+67.02,17,London,desktop,0
+65.71,10,Berlin,desktop,0
+110.78,10,Mumbai,tablet,0
+53.21,13,Tokyo,desktop,0
+113.86,11,Mumbai,desktop,0
+42.42,14,Mumbai,desktop,0
+96.09,14,New York,mobile,0
+75.37,17,Mumbai,desktop,0
+90.21,21,Mumbai,mobile,0
+58.23,9,Mumbai,mobile,0
+32.96,21,Tokyo,mobile,0
+52.06,8,London,mobile,0
+100.99,16,Berlin,mobile,0
+400.17,0,Mumbai,mobile,1
+47.68,17,Berlin,mobile,0
+77.85,15,London,mobile,0
+76.16,9,London,mobile,0
+82.29,16,London,mobile,0
+106.52,7,London,mobile,0
+98.55,6,Tokyo,mobile,0
+78.05,17,London,mobile,0
+150.78,0,London,mobile,1
+37.65,16,London,desktop,0
+116.72,14,London,desktop,0
+96.61,6,London,mobile,0
+131.5,18,Tokyo,mobile,0
+660.54,22,Mumbai,mobile,1
+65.46,20,New York,desktop,0
+47.69,12,Berlin,mobile,0
+66.11,14,Berlin,mobile,0
+63.77,14,New York,mobile,0
+49.87,6,Tokyo,desktop,0
+71.48,21,Berlin,mobile,0
+106.84,15,New York,desktop,0
+60.68,6,Berlin,desktop,0
+63.46,21,London,desktop,0
+101.31,9,New York,desktop,0
+90.37,22,Mumbai,mobile,0
+48.62,9,London,desktop,0
+59.56,10,Mumbai,desktop,0
+115.45,9,Mumbai,mobile,0
+83.53,7,Tokyo,desktop,0
+107.85,15,New York,mobile,0
+82.52,18,Tokyo,desktop,0
+31.22,13,Mumbai,mobile,0
+91.08,8,Berlin,desktop,0
+1.0,10,Mumbai,desktop,0
+98.07,10,Mumbai,desktop,0
+154.52,13,New York,mobile,0
+55.59,13,Tokyo,tablet,0
+117.23,20,London,mobile,0
+103.08,12,New York,mobile,0
+158.5,18,New York,mobile,0
+77.8,20,New York,mobile,0
+62.36,12,Mumbai,tablet,0
+142.8,6,New York,mobile,0
+121.66,14,New York,mobile,0
+78.11,13,London,mobile,0
+89.29,10,Mumbai,mobile,0
+56.85,8,New York,desktop,0
+37.15,7,New York,desktop,0
+83.23,19,London,mobile,0
+102.39,13,Tokyo,mobile,0
+67.11,14,New York,desktop,0
+34.04,16,London,desktop,0
+74.43,16,Mumbai,desktop,0
+50.16,6,New York,mobile,0
+23.3,12,Tokyo,mobile,0
+121.21,13,New York,mobile,0
+93.13,10,Berlin,mobile,0
+124.28,8,New York,tablet,0
+70.79,13,Mumbai,tablet,0
+59.24,15,New York,mobile,0
+380.85,0,London,mobile,1
+49.92,15,Berlin,desktop,0
+42.36,6,New York,mobile,0
+106.95,13,New York,desktop,0
+129.74,22,London,desktop,0
+68.87,19,New York,tablet,0
+89.55,17,Mumbai,desktop,0
+94.17,9,Mumbai,mobile,0
+87.11,21,Berlin,mobile,0
+78.41,17,London,tablet,0
+17.88,22,Mumbai,mobile,0
+51.14,7,New York,desktop,0
+42.95,22,Berlin,tablet,0
+85.98,10,Mumbai,tablet,0
+65.62,17,New York,mobile,0
+92.5,8,Berlin,mobile,0
+89.08,14,Berlin,mobile,0
+147.68,11,Berlin,mobile,0
+127.9,16,Mumbai,mobile,0
+15.15,19,New York,mobile,0
+80.11,21,Mumbai,mobile,0
+43.46,12,London,desktop,0
+70.5,14,New York,desktop,0
+37.06,20,London,mobile,0
+15.46,11,London,mobile,0
+51.99,8,Mumbai,mobile,0
+78.99,10,New York,desktop,0
+124.85,10,London,mobile,0
+51.77,21,New York,tablet,0
+629.83,1,Tokyo,mobile,1
+34.98,12,London,mobile,0
+86.89,10,Mumbai,mobile,0
+48.86,12,New York,mobile,0
+90.84,10,Mumbai,mobile,0
+1.0,12,New York,mobile,0
+272.5,14,Mumbai,tablet,1
+292.46,2,Tokyo,mobile,1
+76.92,16,New York,mobile,0
+113.86,6,Mumbai,mobile,0
+89.89,6,New York,mobile,0
+81.08,11,Tokyo,mobile,0
+1.0,7,London,mobile,0
+319.68,3,London,mobile,1
+53.89,13,New York,mobile,0
+90.97,19,London,desktop,0
+78.26,20,Mumbai,mobile,0
+43.58,16,New York,desktop,0
+81.15,10,New York,mobile,0
+1.0,13,Mumbai,mobile,0
+101.39,6,Mumbai,tablet,0
+343.72,2,Mumbai,mobile,1
+73.78,15,London,desktop,0
+112.64,18,Berlin,mobile,0
+73.71,12,Mumbai,mobile,0
+79.52,13,New York,desktop,0
+103.71,9,London,mobile,0
+48.22,7,New York,desktop,0
+85.8,15,Tokyo,desktop,0
+110.5,22,New York,desktop,0
+84.9,13,Berlin,tablet,0
+496.54,3,London,mobile,1
+76.84,13,New York,tablet,0
+88.0,15,London,desktop,0
+481.36,12,Mumbai,desktop,1
+39.67,21,Berlin,desktop,0
+108.17,7,Berlin,desktop,0
+107.53,16,London,mobile,0
+107.39,22,London,tablet,0
+88.57,20,Berlin,desktop,0
+53.32,13,London,mobile,0
+70.17,7,New York,mobile,0
+149.91,15,London,mobile,0
+52.89,11,London,desktop,0
+44.35,23,Berlin,mobile,1
+99.26,21,New York,mobile,0
+64.49,16,London,mobile,0
+120.44,19,Berlin,desktop,0
+115.1,13,New York,mobile,0
+91.02,15,Mumbai,mobile,0
+94.97,12,Berlin,mobile,0
+107.22,15,Mumbai,mobile,0
+35.62,7,Mumbai,mobile,0
+25.55,12,Tokyo,desktop,0
+96.44,6,New York,desktop,0
+31.33,20,London,tablet,0
+70.71,13,London,mobile,0
+41.99,19,Tokyo,mobile,0
+106.21,6,Mumbai,mobile,0
+410.6,6,London,mobile,1
+119.91,9,Mumbai,mobile,0
+102.4,10,Tokyo,desktop,0
+1.77,16,London,desktop,0
+125.47,21,London,mobile,0
+99.9,9,Mumbai,mobile,0
+142.49,6,Mumbai,desktop,0
+95.61,22,Mumbai,mobile,0
+68.13,8,New York,mobile,0
+89.92,9,Berlin,mobile,0
+109.78,17,London,desktop,0
+168.99,18,New York,mobile,1
+95.79,22,Berlin,mobile,0
+58.01,22,New York,desktop,0
+104.99,15,Tokyo,tablet,0
+45.0,6,Tokyo,mobile,0
+43.83,17,Mumbai,desktop,0
+21.1,16,London,mobile,0
+124.69,16,Mumbai,desktop,0
+43.46,10,Mumbai,mobile,0
+46.58,12,London,mobile,0
+67.13,8,New York,tablet,0
+55.69,12,New York,desktop,0
+99.43,16,Mumbai,mobile,0
+65.14,10,Tokyo,mobile,0
+81.41,9,Mumbai,mobile,0
+62.98,15,London,mobile,0
+78.09,17,Tokyo,mobile,0
+130.16,14,Berlin,desktop,0
+129.27,11,New York,tablet,0
+80.01,22,New York,mobile,0
+99.52,19,New York,tablet,0
+76.91,10,Mumbai,tablet,0
+36.04,8,Mumbai,desktop,0
+110.21,22,Berlin,desktop,0
+57.95,6,Mumbai,desktop,0
+110.21,21,Mumbai,tablet,0
+560.29,0,Mumbai,mobile,1
+80.4,21,Tokyo,desktop,0
+70.71,21,London,mobile,0
+122.45,7,New York,mobile,0
+35.51,9,New York,mobile,0
+56.59,9,New York,tablet,0
+94.25,12,New York,desktop,0
+70.7,11,London,mobile,0
+109.93,14,Mumbai,tablet,0
+104.73,8,Mumbai,mobile,0
+104.19,14,New York,mobile,0
+32.13,7,London,mobile,0
+45.1,18,Mumbai,mobile,0
+89.45,20,New York,tablet,0
+71.36,19,London,mobile,0
+76.2,17,Tokyo,mobile,0
+51.23,7,Tokyo,mobile,0
+86.41,17,Tokyo,mobile,0
+158.36,15,New York,tablet,0
+86.29,13,London,mobile,0
+77.84,13,Mumbai,tablet,0
+58.9,8,London,desktop,0
+121.66,9,Tokyo,mobile,0
+117.31,10,New York,desktop,0
+94.45,18,Tokyo,mobile,0
+74.89,16,Mumbai,mobile,0
+120.82,13,New York,mobile,0
+47.51,10,London,mobile,0
+113.32,11,London,mobile,0
+97.85,21,London,mobile,0
+48.27,12,Mumbai,desktop,0
+123.71,10,Tokyo,desktop,0
+8.68,19,Mumbai,mobile,0
+74.54,16,London,mobile,0
+47.57,19,Mumbai,mobile,0
+42.63,21,New York,desktop,0
+102.08,16,Berlin,mobile,0
+107.89,17,London,desktop,0
+71.42,10,Mumbai,mobile,0
+67.49,9,New York,desktop,0
+50.57,12,Berlin,tablet,0
+78.86,18,New York,mobile,0
+109.54,8,New York,mobile,0
+115.87,11,London,mobile,0
+1.0,10,New York,mobile,0
+82.43,6,Berlin,desktop,0
+82.26,20,London,desktop,0
+112.29,18,New York,mobile,0
+34.66,9,Berlin,desktop,0
+92.82,20,Mumbai,mobile,0
+98.83,20,Mumbai,tablet,0
+93.47,18,Berlin,mobile,0
+95.67,11,New York,tablet,0
+58.04,18,New York,desktop,0
+44.31,6,Berlin,desktop,0
+81.98,10,London,desktop,0
+73.92,10,London,mobile,0
+78.23,14,London,desktop,0
+106.66,12,London,mobile,0
+50.69,21,Tokyo,mobile,0
+68.66,9,London,mobile,0
+66.93,8,London,mobile,0
+88.93,17,New York,desktop,0
+40.52,8,Berlin,mobile,0
+85.39,14,Berlin,mobile,0
+86.38,8,New York,mobile,0
+134.08,14,Berlin,mobile,0
+106.01,20,New York,mobile,0
+131.58,11,New York,mobile,0
+96.37,14,London,mobile,0
+81.81,16,Mumbai,mobile,0
+122.29,19,Tokyo,desktop,0
+90.62,8,New York,mobile,0
+84.98,22,Tokyo,tablet,0
+27.62,14,New York,desktop,0
+504.6,23,Mumbai,mobile,1
+46.73,19,New York,desktop,0
+45.45,19,New York,desktop,0
+78.79,15,New York,desktop,0
+91.5,21,New York,desktop,0
+76.53,9,London,desktop,0
+37.14,20,New York,desktop,0
+94.27,9,Mumbai,tablet,0
+96.96,10,Mumbai,tablet,0
+7.05,8,London,mobile,0
+83.34,10,Berlin,desktop,0
+129.54,11,London,mobile,1
+23.82,10,Berlin,mobile,0
+71.21,16,Mumbai,mobile,0
+4.84,16,Tokyo,desktop,0
+116.34,13,New York,desktop,0
+46.04,19,London,desktop,0
+86.4,13,New York,desktop,0
+141.03,17,London,desktop,0
+45.66,8,Mumbai,mobile,0
+108.9,13,London,mobile,0
+85.53,16,Tokyo,mobile,0
+89.39,9,New York,mobile,0
+463.03,12,Mumbai,mobile,1
+129.03,17,New York,mobile,0
+95.89,10,Mumbai,mobile,0
+29.15,20,Berlin,desktop,0
+23.41,16,London,tablet,0
+143.75,16,London,mobile,0
+106.38,15,Berlin,mobile,0
+41.97,12,London,mobile,0
+92.64,7,London,mobile,0
+71.73,13,New York,desktop,0
+11.05,22,London,mobile,0
+115.86,14,Mumbai,mobile,0
+135.51,16,Mumbai,mobile,0
+203.51,23,London,mobile,1
+77.87,18,Tokyo,desktop,0
+58.22,14,New York,desktop,0
+64.88,18,London,mobile,0
+72.37,12,Tokyo,desktop,0
+137.66,12,Mumbai,desktop,0
+372.81,0,Mumbai,mobile,1
+125.19,18,New York,desktop,0
+58.01,9,New York,mobile,0
+27.54,11,New York,mobile,0
+30.23,17,London,desktop,0
+4.46,9,Berlin,mobile,0
+48.13,11,Tokyo,mobile,0
+118.75,22,Mumbai,desktop,0
+110.07,7,Tokyo,mobile,0
+112.58,8,Mumbai,mobile,0
+66.82,18,Berlin,mobile,0
+51.94,14,London,desktop,0
+78.3,11,Mumbai,tablet,0
+52.58,13,London,desktop,0
+115.41,10,New York,mobile,0
+76.99,15,New York,desktop,0
+56.83,17,Berlin,desktop,0
+212.73,4,London,mobile,1
+1.0,9,Mumbai,desktop,0
+60.72,8,Mumbai,mobile,0
+114.56,15,New York,desktop,0
+147.93,22,New York,mobile,0
+52.36,20,London,mobile,0
+474.67,0,Berlin,mobile,1
+173.51,10,Berlin,tablet,0
+72.47,8,Tokyo,desktop,0
+46.37,22,New York,mobile,0
+80.42,15,Mumbai,mobile,0
+61.86,6,New York,mobile,0
+92.83,17,Tokyo,tablet,0
+56.69,8,London,mobile,0
+122.01,10,London,mobile,0
+39.33,15,New York,mobile,0
+86.6,17,London,desktop,0
+42.33,20,Mumbai,desktop,0
+80.38,14,New York,tablet,0
+87.68,12,Berlin,tablet,0
+109.35,15,Mumbai,desktop,0
+73.41,11,Berlin,mobile,0
+92.21,12,New York,mobile,0
+101.51,17,Mumbai,mobile,0
+87.06,21,Mumbai,mobile,0
+396.09,3,London,mobile,1
+108.16,17,Berlin,desktop,0
+88.37,20,Mumbai,mobile,0
+70.49,6,Mumbai,mobile,0
+123.5,18,Berlin,tablet,0
+79.31,18,Berlin,mobile,0
+71.7,14,Mumbai,desktop,0
+79.19,15,Mumbai,mobile,0
+91.78,10,Berlin,desktop,0
+50.76,14,Berlin,mobile,0
+57.84,15,London,mobile,0
+74.07,20,Mumbai,mobile,0
+76.71,12,New York,mobile,0
+99.26,18,Berlin,mobile,0
+62.28,21,New York,mobile,0
+92.59,8,London,mobile,0
+99.48,12,London,mobile,0
+77.66,20,Mumbai,mobile,0
+21.96,11,Tokyo,mobile,0
+108.54,9,New York,mobile,0
+76.7,15,Berlin,mobile,0
+41.12,10,New York,desktop,0
+93.77,16,Mumbai,mobile,0
+55.19,14,Berlin,desktop,0
+141.04,11,Tokyo,mobile,0
+40.53,22,London,desktop,0
+116.68,9,New York,mobile,0
+67.47,6,London,mobile,0
+33.97,7,Mumbai,tablet,0
+62.98,14,Tokyo,mobile,0
+124.83,7,London,mobile,0
+116.71,19,Tokyo,mobile,0
+64.85,12,Mumbai,mobile,1
+52.04,9,New York,desktop,0
+104.65,19,Berlin,tablet,0
+64.8,15,Berlin,desktop,0
+117.5,11,New York,mobile,0
+99.72,13,London,mobile,0
+93.89,16,New York,desktop,0
+81.36,20,Berlin,mobile,0
+52.64,6,Mumbai,tablet,0
+50.68,21,London,mobile,0
+63.54,9,New York,mobile,0
+78.92,19,Mumbai,desktop,0
+70.15,8,New York,desktop,0
+41.72,11,Mumbai,mobile,0
+49.88,12,London,mobile,0
+77.94,14,New York,mobile,0
+91.75,17,Berlin,mobile,0
+62.73,7,Berlin,mobile,0
+99.39,8,Mumbai,tablet,0
+46.96,12,Mumbai,mobile,0
+82.16,14,London,mobile,0
+91.59,7,New York,mobile,0
+97.49,7,New York,desktop,0
+131.15,10,New York,mobile,0
+63.39,19,New York,desktop,0
+50.47,17,Mumbai,mobile,0
+14.51,18,London,desktop,0
+72.51,18,New York,mobile,0
+35.21,12,Berlin,desktop,0
+16.56,9,Mumbai,mobile,0
+123.34,14,New York,desktop,0
+78.54,8,Berlin,mobile,0
+96.32,6,London,mobile,0
+63.5,9,London,mobile,0
+134.06,23,London,desktop,1
+31.62,13,New York,mobile,0
+129.01,15,Berlin,tablet,0
+89.13,21,Mumbai,desktop,0
+85.67,14,London,mobile,0
+47.97,16,New York,mobile,0
+62.12,8,Tokyo,desktop,0
+1.0,7,Berlin,mobile,0
+95.81,15,Tokyo,mobile,0
+55.78,12,New York,mobile,0
+95.69,11,New York,tablet,0
+84.84,12,Mumbai,tablet,0
+63.1,8,Tokyo,desktop,0
+104.65,15,Berlin,desktop,0
+82.46,22,London,desktop,0
+106.63,22,Berlin,desktop,0
+24.98,20,Tokyo,desktop,0
+108.95,15,Mumbai,desktop,0
+74.24,8,London,mobile,0
+119.46,8,London,mobile,0
+31.07,7,London,tablet,0
+16.98,7,New York,desktop,0
+90.65,21,Mumbai,mobile,0
+48.8,16,Tokyo,desktop,0
+75.07,6,New York,mobile,0
+63.94,8,Mumbai,mobile,0
+68.07,11,Mumbai,mobile,0
+52.19,14,Tokyo,mobile,0
+55.25,15,New York,mobile,0
+71.05,13,Tokyo,desktop,0
+42.98,9,Berlin,mobile,0
+58.21,13,New York,desktop,0
+65.73,16,New York,mobile,0
+101.17,19,Mumbai,mobile,0
+40.09,14,Berlin,mobile,0
+79.39,18,Tokyo,mobile,0
+65.49,6,New York,mobile,0
+85.7,18,London,desktop,0
+41.13,9,Berlin,desktop,0
+41.51,21,Mumbai,desktop,0
+94.78,13,London,tablet,0
+23.09,20,Tokyo,desktop,0
+92.71,10,New York,desktop,0
+404.38,2,Berlin,mobile,1
+76.42,7,London,desktop,0
+93.68,17,Tokyo,desktop,0
+65.01,16,Mumbai,tablet,0
+218.61,3,Mumbai,mobile,1
+52.77,17,Mumbai,mobile,0
+44.15,22,New York,mobile,0
+105.9,17,Mumbai,desktop,0
+11.45,16,London,mobile,0
+76.33,12,London,tablet,0
+112.91,18,Berlin,desktop,0
+71.61,18,New York,desktop,0
+113.89,7,Berlin,mobile,0
+48.94,22,Berlin,mobile,0
+86.26,18,Tokyo,desktop,0
+172.81,21,Mumbai,mobile,1
+106.14,17,Berlin,tablet,0
+97.54,9,Mumbai,mobile,0
+52.21,8,New York,desktop,0
+91.18,14,Tokyo,mobile,0
+25.59,22,Berlin,mobile,0
+95.61,22,Tokyo,mobile,0
+61.14,14,Mumbai,mobile,0
+119.95,16,Tokyo,mobile,0
+111.0,12,London,desktop,0
+35.25,10,London,mobile,0
+39.72,11,London,desktop,0
+134.06,6,London,mobile,0
+91.37,19,New York,desktop,0
+134.95,11,London,mobile,0
+95.67,10,London,desktop,0
+129.26,6,New York,mobile,0
+115.73,19,Tokyo,mobile,0
+110.68,13,Mumbai,desktop,0
+57.92,12,Tokyo,mobile,0
+102.25,6,Mumbai,desktop,0
+90.58,10,Tokyo,desktop,0
+92.66,17,New York,mobile,0
+96.63,7,London,mobile,0
+51.4,15,New York,mobile,0
+42.42,11,London,mobile,0
+76.51,13,London,desktop,0
+56.4,16,New York,mobile,0
+81.87,15,Berlin,desktop,0
+113.05,13,New York,tablet,0
+5.19,16,Mumbai,mobile,0
+102.15,10,Mumbai,desktop,0
+89.58,19,London,desktop,0
+43.06,20,Tokyo,desktop,0
+90.61,7,New York,mobile,0
+70.09,10,New York,desktop,0
+92.32,19,Tokyo,mobile,0
+78.68,13,New York,desktop,0
+58.03,11,London,tablet,0
+64.54,13,Tokyo,tablet,0
+90.15,13,New York,mobile,0
+131.22,20,Tokyo,mobile,0
+40.69,18,Mumbai,tablet,0
+1.0,12,New York,mobile,0
+73.46,15,New York,desktop,0
+39.06,19,London,desktop,0
+75.88,11,London,mobile,0
+72.87,9,Mumbai,tablet,0
+93.1,13,New York,mobile,0
+106.9,16,Tokyo,desktop,0
+269.82,3,London,mobile,1
+150.38,22,New York,desktop,0
+65.21,20,London,mobile,0
+105.89,18,Berlin,mobile,0
+114.99,16,Tokyo,mobile,0
+106.23,19,Tokyo,mobile,0
+7.79,10,Mumbai,desktop,0
+58.02,22,London,tablet,0
+68.0,12,New York,mobile,0
+33.39,22,New York,mobile,0
+5.0,0,London,mobile,1
+89.94,10,London,mobile,0
+1.0,8,Tokyo,tablet,0
+82.19,14,New York,desktop,0
+100.25,7,Mumbai,desktop,0
+93.69,12,London,desktop,0
+5.0,6,New York,mobile,1
+71.61,20,London,desktop,0
+20.94,7,London,mobile,0
+73.04,12,Tokyo,mobile,0
+94.76,8,Mumbai,desktop,0
+71.65,9,New York,mobile,0
+19.33,15,Mumbai,mobile,0
+98.51,21,New York,mobile,0
+101.55,22,Mumbai,desktop,0
+88.52,8,New York,mobile,0
+79.96,16,London,desktop,0
+85.5,13,Berlin,mobile,0
+116.53,14,London,mobile,0
+74.53,20,New York,mobile,0
+112.99,14,Mumbai,tablet,0
+176.86,13,New York,mobile,0
+19.68,18,Tokyo,desktop,0
+152.68,7,London,tablet,0
+95.76,16,London,mobile,0
+90.04,16,Mumbai,tablet,0
+117.83,11,Mumbai,mobile,0
+127.38,8,Mumbai,tablet,0
+84.17,8,Mumbai,tablet,0
+54.61,12,Tokyo,mobile,0
+40.03,8,New York,desktop,0
+105.79,6,London,desktop,0
+94.71,17,New York,mobile,0
+127.36,22,Tokyo,mobile,0
+486.51,5,London,mobile,1
+71.75,22,New York,mobile,0
+88.23,13,Berlin,mobile,0
+68.77,21,Tokyo,mobile,0
+105.6,19,Berlin,desktop,0
+94.96,20,New York,desktop,0
+76.8,20,London,desktop,0
+100.82,21,New York,desktop,0
+64.21,7,London,mobile,0
+74.0,21,Tokyo,mobile,0
+45.03,22,Mumbai,mobile,0
+77.38,15,London,mobile,0
+142.8,14,New York,desktop,0
+105.41,8,London,mobile,0
+90.61,7,New York,mobile,0
+60.01,19,Berlin,mobile,0
+28.02,8,New York,desktop,0
+115.84,12,New York,tablet,0
+73.4,13,London,mobile,0
+108.67,16,Berlin,mobile,0
+88.71,6,New York,mobile,0
+77.89,17,London,mobile,0
+728.56,23,New York,mobile,1
+56.09,12,New York,desktop,0
+85.55,20,New York,desktop,0
+49.8,11,Berlin,mobile,0
+99.79,20,Berlin,mobile,0
+40.23,6,New York,mobile,0
+105.35,8,Tokyo,desktop,0
+100.69,17,London,mobile,0
+481.15,3,Mumbai,tablet,1
+24.0,19,New York,desktop,0
+19.57,22,Mumbai,mobile,0
+92.56,18,Berlin,desktop,0
+108.0,12,New York,mobile,1
+122.26,18,New York,desktop,0
+134.64,17,Mumbai,mobile,0
+161.47,10,Berlin,mobile,0
+63.56,14,London,desktop,0
+133.5,15,New York,mobile,0
+33.65,8,London,desktop,0
+102.21,17,London,mobile,0
+69.07,22,Mumbai,desktop,0
+92.32,11,Tokyo,mobile,0
+101.38,8,Mumbai,desktop,0
+37.57,8,Tokyo,mobile,0
+349.72,1,Mumbai,mobile,1
+86.45,13,Berlin,desktop,0
+83.08,15,Mumbai,tablet,0
+699.44,2,London,mobile,1
+53.73,22,Berlin,tablet,0
+97.66,21,Berlin,tablet,0
+95.36,18,London,mobile,0
+107.38,18,London,mobile,0
+53.39,15,Berlin,desktop,0
+82.82,13,Tokyo,desktop,0
+29.35,13,Mumbai,desktop,0
+28.01,11,New York,mobile,0
+95.75,15,Mumbai,desktop,0
+71.66,22,London,mobile,0
+90.9,9,Berlin,mobile,0
+90.31,8,London,mobile,0
+83.59,12,Mumbai,desktop,0
+177.99,10,Tokyo,tablet,0
+99.78,9,Tokyo,desktop,0
+115.89,17,London,desktop,0
+49.34,9,London,tablet,0
+79.55,10,Tokyo,mobile,0
+39.33,8,Mumbai,mobile,0
+119.27,17,Tokyo,desktop,0
+83.17,7,New York,mobile,0
+27.62,10,Mumbai,mobile,0
+57.56,22,Mumbai,desktop,0
+1.0,22,New York,mobile,0
+61.33,10,New York,desktop,0
+191.26,16,New York,tablet,0
+76.21,16,New York,mobile,0
+32.74,10,London,desktop,0
+80.76,9,London,mobile,0
+75.03,16,Mumbai,mobile,0
+112.92,16,Tokyo,mobile,0
+117.15,21,Mumbai,mobile,0
+147.8,11,London,desktop,0
+34.42,13,Berlin,desktop,0
+14.17,21,New York,mobile,0
+51.21,17,Berlin,desktop,0
+119.63,6,Mumbai,mobile,0
+50.84,9,Berlin,desktop,0
+18.48,10,Berlin,tablet,0
+38.45,18,Berlin,desktop,0
+15.48,16,Tokyo,mobile,0
+64.38,22,Mumbai,tablet,0
+73.58,14,Berlin,desktop,0
+77.9,16,New York,mobile,0
+75.96,22,New York,mobile,0
+138.88,18,Mumbai,mobile,0
+127.53,16,Berlin,mobile,0
+139.22,5,Mumbai,tablet,1
+1.0,13,Berlin,desktop,0
+76.03,15,Berlin,desktop,0
+44.51,14,New York,tablet,0
+56.37,6,New York,mobile,0
+61.16,12,Mumbai,tablet,0
+61.56,6,Berlin,desktop,0
+77.07,22,London,desktop,0
+67.67,13,Tokyo,desktop,0
+106.94,19,Berlin,mobile,0
+92.49,9,London,desktop,0
+52.78,22,New York,mobile,0
+128.72,17,Tokyo,mobile,0
+233.29,1,New York,desktop,1
+91.47,18,London,desktop,0
+96.44,15,London,desktop,0
+42.49,16,Mumbai,mobile,0
+80.31,21,Mumbai,mobile,0
+103.71,15,Mumbai,mobile,0
+67.27,18,Mumbai,desktop,0
+108.32,20,Mumbai,mobile,0
+91.05,10,Mumbai,mobile,0
+67.79,16,London,mobile,0
+30.24,20,Berlin,mobile,0
+125.66,15,Tokyo,mobile,0
+65.04,19,Berlin,desktop,0
+92.49,18,Tokyo,mobile,0
+24.85,16,New York,tablet,0
+13.74,20,New York,desktop,0
+74.41,11,London,mobile,0
+78.53,11,New York,mobile,0
+34.99,20,Berlin,desktop,0
+39.34,12,Tokyo,mobile,0
+92.55,17,New York,mobile,0
+71.87,21,New York,desktop,0
+114.52,20,New York,desktop,0
+70.99,7,New York,desktop,0
+127.72,10,Mumbai,mobile,0
+75.83,7,New York,mobile,0
+75.62,19,New York,mobile,0
+117.56,8,Mumbai,desktop,0
+86.76,22,Berlin,desktop,0
+92.48,22,New York,mobile,0
+64.51,11,Tokyo,mobile,0
+57.64,14,Tokyo,mobile,0
+100.28,18,New York,desktop,0
+110.23,22,London,desktop,0
+16.25,9,London,mobile,0
+59.01,6,New York,desktop,0
+100.41,19,Mumbai,mobile,0
+70.41,16,Berlin,mobile,0
+66.68,10,New York,desktop,0
+50.9,13,New York,tablet,0
+98.92,19,New York,desktop,0
+104.41,22,New York,mobile,0
+52.53,20,Mumbai,tablet,0
+170.04,22,New York,mobile,0
+60.2,17,Berlin,desktop,0
+64.93,7,London,mobile,0
+39.82,9,London,desktop,0
+74.64,7,Berlin,mobile,0
+90.81,11,Mumbai,mobile,0
+73.3,22,Berlin,mobile,0
+102.48,8,New York,desktop,0
+104.07,21,New York,mobile,0
+92.64,20,Tokyo,mobile,0
+107.88,6,New York,desktop,0
+89.53,13,Tokyo,mobile,0
+54.53,19,New York,desktop,0
+23.45,17,London,mobile,0
+81.02,19,Berlin,desktop,0
+86.99,7,New York,desktop,0
+1.0,7,Berlin,mobile,0
+96.81,20,New York,mobile,0
+33.16,11,Mumbai,tablet,0
+94.79,21,Tokyo,desktop,0
+26.25,21,London,mobile,0
+163.49,5,Mumbai,mobile,1
+123.74,15,New York,mobile,0
+81.13,11,New York,desktop,0
+78.9,13,London,desktop,0
+72.62,18,Tokyo,mobile,0
+44.68,20,New York,desktop,0
+134.61,6,Mumbai,desktop,0
+64.48,14,Berlin,desktop,0
+104.95,21,New York,desktop,0
+72.11,22,London,desktop,0
+100.02,18,New York,desktop,0
+33.19,22,New York,mobile,0
+113.97,22,Berlin,desktop,0
+118.34,20,London,mobile,0
+109.33,12,London,mobile,0
+154.24,13,New York,desktop,0
+94.78,20,New York,mobile,0
+86.2,14,New York,mobile,0
+73.73,9,New York,mobile,0
+119.17,20,Tokyo,mobile,0
+60.39,7,New York,desktop,0
+42.38,11,Tokyo,desktop,0
+56.89,16,Tokyo,desktop,0
+87.61,21,Berlin,desktop,0
+65.64,18,New York,desktop,0
+105.97,14,Berlin,desktop,0
+77.78,12,New York,desktop,0
+51.68,10,New York,mobile,0
+71.05,9,New York,mobile,0
+52.11,13,Mumbai,tablet,0
+53.18,10,Berlin,desktop,0
+79.71,8,Mumbai,desktop,0
+80.25,12,London,mobile,0
+66.54,11,Mumbai,desktop,0
+76.64,10,Mumbai,desktop,0
+89.67,21,Mumbai,mobile,0
+57.1,11,London,desktop,0
+178.32,12,New York,desktop,0
+52.49,13,Berlin,tablet,0
+59.13,10,Mumbai,desktop,0
+98.09,12,New York,desktop,0
+140.51,6,London,desktop,0
+123.65,11,Mumbai,desktop,0
+33.91,8,Tokyo,mobile,0
+39.0,17,Berlin,mobile,0
+29.12,22,Berlin,mobile,0
+122.99,18,Tokyo,desktop,0
+93.55,10,London,mobile,0
+102.56,7,London,mobile,0
+25.28,21,Tokyo,mobile,0
+144.85,20,Berlin,tablet,0
+83.58,11,Tokyo,desktop,0
+6.5,22,New York,mobile,0
+59.51,13,Mumbai,desktop,0
+91.14,20,Tokyo,mobile,0
+113.7,9,London,mobile,0
+89.87,20,London,desktop,0
+102.36,10,London,desktop,0
+64.18,8,New York,mobile,0
+98.24,12,London,mobile,0
+23.96,15,Tokyo,desktop,0
+92.82,17,London,mobile,0
+50.36,21,Mumbai,desktop,0
+79.4,13,Tokyo,desktop,0
+97.71,11,New York,mobile,0
+111.09,14,Berlin,mobile,0
+116.83,21,Mumbai,mobile,0
+42.05,21,New York,mobile,0
+81.29,17,New York,mobile,0
+124.3,8,New York,mobile,0
+49.21,12,Mumbai,desktop,0
+105.99,14,Mumbai,mobile,0
+117.07,11,New York,desktop,0
+56.29,8,New York,mobile,0
+50.14,17,Berlin,mobile,0
+66.71,10,Mumbai,mobile,0
+131.74,22,London,mobile,0
+107.21,9,Mumbai,mobile,0
+47.9,10,New York,mobile,0
+74.64,8,Tokyo,mobile,0
+98.59,22,Berlin,mobile,0
+74.18,15,Tokyo,desktop,0
+27.71,19,London,desktop,0
+111.68,8,Tokyo,tablet,0
+47.23,7,New York,mobile,0
+128.4,6,London,mobile,0
+44.62,7,London,mobile,0
+52.47,6,London,mobile,0
+120.6,16,London,mobile,0
+88.41,13,London,mobile,0
+137.48,15,London,tablet,0
+104.15,8,London,mobile,0
+96.87,8,Tokyo,tablet,0
+8.43,20,New York,desktop,0
+89.46,9,Tokyo,desktop,0
+114.32,7,New York,mobile,0
+117.31,10,Tokyo,desktop,0
+92.34,15,Mumbai,desktop,0
+92.17,20,New York,mobile,0
+121.51,13,Berlin,mobile,0
+80.66,19,London,mobile,0
+126.77,22,New York,desktop,0
+101.09,16,New York,tablet,0
+90.82,13,Mumbai,mobile,0
+139.28,15,New York,mobile,0
+101.88,13,Berlin,mobile,0
+107.11,21,New York,mobile,0
+58.1,16,London,desktop,0
+113.86,20,Tokyo,mobile,0
+496.84,5,Mumbai,mobile,1
+138.71,14,New York,mobile,0
+54.08,18,Mumbai,desktop,0
+116.97,18,New York,mobile,0
+62.12,14,Berlin,mobile,0
+69.52,21,Mumbai,mobile,0
+279.7,9,Mumbai,mobile,1
+62.08,13,Mumbai,tablet,0
+72.22,16,New York,mobile,0
+71.87,10,Mumbai,tablet,0
+5.92,18,New York,tablet,0
+46.16,8,Mumbai,mobile,0
+90.83,7,Mumbai,mobile,0
+1.0,6,Tokyo,desktop,0
+1.0,17,Mumbai,mobile,0
+139.23,7,Berlin,desktop,0
+90.63,12,Tokyo,mobile,0
+25.01,8,Berlin,desktop,0
+69.98,20,Tokyo,desktop,0
+18.68,10,Tokyo,desktop,0
+69.09,8,New York,mobile,0
+85.61,15,New York,desktop,0
+266.52,2,London,mobile,1
+70.26,13,London,mobile,0
+175.6,20,Tokyo,mobile,0
+120.53,14,Tokyo,desktop,0
+69.07,12,London,mobile,0
+43.15,6,London,mobile,0
+31.37,21,Tokyo,mobile,0
+79.58,14,London,mobile,0
+93.98,11,Tokyo,tablet,0
+49.68,17,New York,tablet,0
+57.44,10,Tokyo,desktop,0
+11.65,22,Berlin,desktop,0
+105.65,13,Tokyo,mobile,0
+186.11,20,Berlin,desktop,0
+134.56,22,New York,tablet,0
+83.87,10,Tokyo,mobile,0
+88.01,18,London,mobile,0
+81.52,16,London,desktop,0
+25.37,10,Berlin,desktop,0
+27.48,19,London,mobile,0
+27.67,19,Berlin,mobile,0
+47.99,15,Tokyo,mobile,0
+74.1,17,Tokyo,mobile,0
+91.77,16,Mumbai,mobile,0
+89.83,10,Tokyo,mobile,0
+23.69,20,Mumbai,mobile,0
+118.41,21,Tokyo,desktop,0
+70.87,14,New York,tablet,0
+1.26,9,Tokyo,desktop,0
+72.24,6,New York,tablet,0
+163.66,20,Berlin,desktop,0
+115.26,18,Berlin,desktop,0
+88.29,9,New York,mobile,0
+152.16,9,New York,tablet,0
+111.85,10,Berlin,mobile,0
+102.09,9,Mumbai,desktop,0
+39.31,11,Mumbai,mobile,0
+144.29,13,Tokyo,desktop,0
+99.21,18,Tokyo,mobile,0
+80.05,10,Berlin,mobile,0
+59.6,6,Berlin,mobile,0
+73.15,20,Berlin,desktop,0
+91.64,8,Mumbai,desktop,0
+64.02,7,New York,mobile,0
+79.74,14,London,tablet,0
+143.06,15,Mumbai,mobile,0
+21.85,13,Tokyo,mobile,0
+70.77,6,Berlin,mobile,0
+65.96,15,Mumbai,mobile,0
+48.38,15,Berlin,tablet,0
+73.38,20,Berlin,mobile,0
+89.37,9,Mumbai,mobile,0
+86.51,16,Tokyo,mobile,0
+97.54,18,New York,mobile,0
+104.0,8,New York,desktop,0
+70.87,15,London,desktop,0
+115.3,13,Berlin,desktop,0
+92.34,13,Tokyo,desktop,0
+101.25,16,Tokyo,mobile,0
+84.84,14,Mumbai,desktop,0
+561.59,15,Berlin,desktop,1
+54.27,19,Tokyo,tablet,0
+93.19,10,New York,mobile,0
+107.7,11,London,desktop,0
+65.17,18,Berlin,mobile,0
+77.68,10,Mumbai,mobile,0
+92.51,12,Berlin,mobile,0
+2.32,6,Mumbai,mobile,0
+112.36,13,Tokyo,mobile,0
+149.38,20,Berlin,desktop,0
+54.03,15,New York,tablet,0
+92.24,17,New York,desktop,0
+134.11,19,New York,tablet,0
+93.8,20,Tokyo,desktop,0
+72.3,12,Tokyo,desktop,0
+62.15,19,Mumbai,mobile,0
+53.76,8,Tokyo,desktop,0
+80.38,13,Mumbai,mobile,0
+56.14,21,New York,mobile,0
+122.62,9,Tokyo,mobile,0
+152.24,6,Mumbai,mobile,0
+92.23,6,Tokyo,mobile,0
+89.74,16,New York,desktop,0
+98.88,8,Berlin,tablet,0
+40.09,9,New York,mobile,0
+56.26,16,Berlin,desktop,0
+109.25,17,New York,mobile,0
+54.98,11,New York,desktop,0
+81.02,22,New York,mobile,0
+78.64,11,Mumbai,mobile,0
+56.61,6,London,mobile,0
+104.98,10,Berlin,desktop,0
+82.52,9,New York,mobile,0
+126.47,14,London,desktop,0
+50.41,6,Mumbai,mobile,0
+119.62,20,London,mobile,0
+326.9,4,London,mobile,1
+93.45,12,New York,mobile,0
+114.26,7,New York,mobile,0
+64.39,22,Tokyo,desktop,0
+39.62,19,Mumbai,mobile,0
+151.71,13,New York,desktop,0
+69.08,18,Tokyo,desktop,0
+43.78,18,London,desktop,0
+59.56,8,London,desktop,0
+124.68,19,New York,desktop,0
+108.68,17,Tokyo,desktop,0
+148.07,22,Mumbai,desktop,0
+42.48,10,Tokyo,desktop,0
+33.79,15,Tokyo,desktop,0
+71.9,9,Berlin,mobile,0
+166.04,20,New York,mobile,0
+88.86,14,Mumbai,desktop,0
+105.54,18,Tokyo,mobile,0
+59.81,6,New York,tablet,0
+21.66,8,Tokyo,mobile,0
+58.81,11,Mumbai,mobile,0
+88.68,15,Mumbai,mobile,0
+62.86,17,New York,mobile,0
+136.19,18,New York,tablet,0
+116.73,12,Berlin,desktop,0
+88.4,6,Tokyo,mobile,0
+37.42,9,New York,mobile,0
+82.64,22,New York,desktop,0
+48.31,18,London,mobile,0
+112.06,6,New York,mobile,0
+44.26,17,Berlin,desktop,0
+28.81,17,Tokyo,mobile,0
+50.92,15,New York,mobile,0
+79.92,10,Tokyo,desktop,0
+54.25,9,London,desktop,0
+78.43,8,Tokyo,desktop,0
+90.96,6,New York,mobile,0
+68.02,19,Mumbai,mobile,0
+32.95,21,Berlin,desktop,0
+705.74,4,Mumbai,mobile,1
+117.96,6,New York,desktop,0
+70.2,8,London,mobile,0
+107.63,13,Berlin,mobile,0
+148.28,18,London,mobile,0
+69.79,12,New York,desktop,0
+68.95,8,Mumbai,mobile,0
+68.37,17,London,desktop,0
+51.16,9,Mumbai,mobile,0
+119.53,11,Mumbai,desktop,0
+74.77,16,London,mobile,0
+58.25,22,Tokyo,mobile,0
+115.68,22,Berlin,mobile,0
+73.66,11,New York,mobile,0
+70.18,20,New York,mobile,0
+131.3,21,New York,desktop,0
+76.01,21,Mumbai,desktop,0
+120.77,18,New York,mobile,0
+1.0,11,New York,mobile,0
+83.83,13,Berlin,mobile,0
+72.31,20,New York,mobile,0
+107.37,18,Mumbai,desktop,0
+125.08,8,London,mobile,0
+99.85,11,Tokyo,desktop,0
+48.89,14,London,desktop,0
+114.16,21,New York,mobile,0
+83.48,19,Tokyo,mobile,0
+74.71,9,Tokyo,mobile,0
+121.7,11,Berlin,mobile,0
+62.47,7,New York,desktop,0
+65.87,17,Tokyo,desktop,0
+86.44,6,Mumbai,desktop,0
+121.87,9,New York,desktop,0
+88.14,20,Mumbai,mobile,0
+115.06,17,Tokyo,desktop,0
+160.47,0,Mumbai,mobile,1
+149.07,14,Berlin,mobile,0
+93.86,9,London,desktop,0
+71.62,14,Tokyo,desktop,0
+421.26,12,Mumbai,mobile,1
+108.46,14,New York,mobile,0
+69.98,20,Tokyo,mobile,0
+98.85,11,London,desktop,0
+3.48,22,London,mobile,0
+89.98,20,New York,desktop,0
+131.77,21,Tokyo,mobile,0
+79.57,6,Berlin,mobile,0
+11.71,11,New York,mobile,0
+47.3,8,New York,desktop,0
+88.49,21,London,tablet,0
+44.71,22,London,desktop,0
+55.44,22,New York,mobile,0
+83.2,9,Mumbai,mobile,0
+84.43,20,New York,tablet,0
+115.67,8,London,mobile,0
+41.77,12,Berlin,mobile,0
+86.64,12,Mumbai,mobile,0
+106.26,19,Mumbai,mobile,0
+62.92,8,Mumbai,tablet,0
+83.3,21,London,tablet,0
+81.09,18,New York,mobile,0
+81.09,21,Berlin,desktop,0
+65.04,15,Berlin,mobile,0
+166.01,6,Mumbai,mobile,0
+76.28,17,New York,mobile,0
+41.08,9,London,desktop,0
+31.94,21,London,mobile,0
+175.88,11,Mumbai,mobile,0
+49.09,6,Mumbai,mobile,0
+58.69,8,New York,desktop,0
+53.17,17,New York,desktop,0
+39.06,11,London,mobile,0
+129.13,9,London,mobile,0
+83.14,12,New York,desktop,0
+80.38,19,New York,desktop,0
+120.17,6,Berlin,mobile,0
+140.41,7,Mumbai,desktop,0
+119.26,21,Tokyo,desktop,0
+18.35,18,New York,mobile,0
+80.4,22,Berlin,mobile,0
+104.97,21,London,desktop,0
+97.96,14,Tokyo,mobile,0
+23.23,22,New York,mobile,0
+78.12,15,London,desktop,0
+105.89,22,Tokyo,mobile,0
+61.16,21,London,mobile,0
+30.77,14,Mumbai,mobile,0
+251.34,20,London,desktop,1
+137.5,8,Berlin,desktop,0
+63.82,11,Mumbai,mobile,0
+59.64,19,London,desktop,0
+86.58,14,Mumbai,desktop,0
+103.25,17,Berlin,tablet,0
+73.95,20,London,mobile,0
+38.39,16,London,mobile,0
+100.43,21,Tokyo,mobile,0
+82.24,22,Mumbai,desktop,0
+690.96,4,Tokyo,mobile,1
+91.13,14,New York,desktop,0
+96.22,17,Tokyo,desktop,0
+62.84,14,Mumbai,desktop,0
+140.33,15,New York,desktop,0
+80.13,9,New York,mobile,0
+72.96,6,Mumbai,tablet,0
+536.2,4,Tokyo,mobile,1
+106.7,20,Mumbai,mobile,0
+106.82,20,Mumbai,desktop,0
+26.31,16,Mumbai,desktop,0
+80.28,13,Berlin,desktop,0
+267.42,23,London,desktop,1
+74.62,12,London,mobile,0
+47.05,19,London,mobile,0
+198.16,12,Mumbai,tablet,1
+77.29,12,New York,desktop,0
+146.26,7,Mumbai,mobile,0
+69.7,12,New York,tablet,0
+61.42,18,Tokyo,mobile,0
+92.91,19,New York,mobile,0
+91.67,8,Mumbai,tablet,0
+110.83,15,London,mobile,0
+90.9,18,Mumbai,tablet,0
+95.23,9,New York,mobile,0
+398.76,3,Tokyo,tablet,1
+94.28,18,New York,mobile,0
+87.99,21,Berlin,tablet,0
+67.92,7,London,mobile,0
+76.0,7,Mumbai,mobile,0
+81.79,19,Mumbai,mobile,0
+57.2,15,London,desktop,0
+61.38,7,New York,mobile,0
+49.93,15,London,mobile,0
+65.25,18,Tokyo,desktop,0
+84.13,15,New York,mobile,0
+55.08,12,New York,mobile,0
+154.47,10,Berlin,mobile,1
+65.9,7,New York,tablet,0
+357.35,0,Mumbai,desktop,1
+79.87,19,New York,desktop,0
+208.72,18,London,mobile,1
+38.16,7,Mumbai,mobile,0
+74.04,9,New York,desktop,0
+95.4,21,New York,mobile,0
+81.87,13,Tokyo,mobile,0
+5.0,5,Mumbai,mobile,1
+46.22,19,Mumbai,mobile,0
+77.38,14,London,mobile,0
+63.06,17,New York,desktop,0
+134.21,17,Tokyo,mobile,0
+63.03,18,London,desktop,0
+100.03,14,London,mobile,0
+96.1,19,London,tablet,0
+93.23,16,London,mobile,0
+79.04,14,Mumbai,desktop,0
+61.12,11,London,desktop,0
+93.99,8,London,mobile,0
+109.38,19,New York,mobile,0
+99.77,18,New York,mobile,0
+45.46,16,London,mobile,0
+103.3,18,New York,desktop,0
+91.14,8,New York,tablet,0
+90.15,13,New York,mobile,0
+73.75,10,Mumbai,desktop,0
+58.19,12,London,tablet,0
+67.52,22,Berlin,mobile,0
+43.81,11,Berlin,mobile,0
+63.7,14,Tokyo,mobile,0
+51.24,10,London,tablet,0
+62.49,17,Tokyo,mobile,0
+104.42,14,Berlin,mobile,0
+38.61,12,Tokyo,mobile,0
+61.18,16,London,tablet,0
+117.25,13,Mumbai,mobile,0
+62.75,11,New York,mobile,0
+159.68,13,London,desktop,0
+34.73,17,London,mobile,0
+84.78,10,Mumbai,mobile,0
+111.89,15,Mumbai,mobile,0
+40.7,14,Mumbai,desktop,0
+57.34,14,Mumbai,desktop,0
+797.34,6,Mumbai,mobile,1
+58.31,14,New York,desktop,0
+88.13,15,Berlin,tablet,0
+84.36,20,Tokyo,desktop,0
+117.22,16,Berlin,mobile,0
+69.35,20,New York,desktop,0
+52.66,22,Tokyo,desktop,0
+108.1,1,Tokyo,tablet,1
+58.51,16,Tokyo,tablet,0
+59.49,9,London,tablet,0
+52.55,11,Mumbai,tablet,0
+50.2,18,London,desktop,0
+27.59,13,New York,desktop,0
+61.92,14,Tokyo,desktop,0
+146.08,7,London,mobile,0
+115.06,13,New York,desktop,0
+58.58,12,New York,desktop,0
+86.94,15,London,tablet,0
+113.59,11,Mumbai,mobile,0
+67.25,6,Berlin,desktop,0
+68.67,11,Tokyo,mobile,0
+15.17,17,Mumbai,mobile,0
+139.74,11,Mumbai,desktop,0
+70.89,15,Mumbai,mobile,0
+107.93,15,Berlin,mobile,0
+66.55,19,Mumbai,desktop,0
+73.79,21,New York,mobile,0
+21.0,18,Berlin,tablet,0
+82.75,10,Mumbai,mobile,0
+19.83,11,New York,tablet,0
+66.19,12,Tokyo,desktop,0
+110.44,13,New York,mobile,0
+131.45,13,New York,desktop,0
+135.9,10,New York,desktop,0
+82.93,17,Mumbai,mobile,0
+63.25,15,Berlin,mobile,0
+140.17,20,London,mobile,0
+91.97,6,Mumbai,desktop,0
+83.17,16,Mumbai,mobile,0
+97.87,6,New York,tablet,0
+29.53,8,New York,mobile,0
+63.77,17,New York,mobile,0
+89.09,7,London,desktop,0
+34.18,7,Berlin,mobile,0
+89.75,22,Mumbai,desktop,0
+111.49,12,Mumbai,mobile,0
+108.62,11,Mumbai,mobile,0
+61.75,15,London,mobile,0
+47.97,16,London,desktop,0
+106.01,23,Mumbai,mobile,1
+68.31,9,New York,mobile,0
+55.53,16,Tokyo,tablet,0
+18.22,18,London,mobile,0
+46.99,10,Berlin,mobile,0
+151.91,19,London,mobile,0
+64.63,11,Berlin,tablet,0
+46.93,21,London,desktop,0
+103.52,19,London,desktop,0
+100.66,17,Berlin,mobile,0
+188.1,7,London,mobile,0
+43.0,4,Mumbai,mobile,1
+102.11,11,New York,mobile,0
+68.49,10,London,tablet,0
+61.42,13,London,mobile,0
+68.02,15,Mumbai,mobile,0
+356.21,14,Mumbai,mobile,1
+54.56,11,Berlin,mobile,0
+53.68,19,London,mobile,0
+73.42,22,New York,tablet,0
+102.66,7,Tokyo,desktop,0
+9.51,8,Berlin,tablet,0
+92.79,17,New York,mobile,0
+86.87,12,Tokyo,tablet,0
+45.13,10,Mumbai,desktop,0
+76.84,6,Tokyo,tablet,0
+112.88,11,Berlin,mobile,0
+45.22,14,Tokyo,desktop,0
+101.6,13,Mumbai,mobile,0
+142.94,6,London,tablet,0
+610.14,23,Berlin,mobile,1
+732.67,5,Mumbai,mobile,1
+47.59,21,London,desktop,0
+67.2,10,London,mobile,0
+121.25,6,Mumbai,desktop,0
+88.35,10,New York,mobile,0
+35.74,19,Tokyo,desktop,0
+74.57,6,New York,mobile,0
+70.78,17,Tokyo,mobile,0
+118.06,8,New York,desktop,0
+56.81,11,New York,mobile,0
+95.57,11,New York,mobile,0
+1.0,22,Mumbai,mobile,0
+89.08,10,Mumbai,tablet,0
+54.59,13,Berlin,tablet,0
+159.37,9,Tokyo,desktop,0
+108.77,12,Mumbai,mobile,0
+53.21,10,Berlin,mobile,0
+131.79,13,New York,desktop,0
+82.94,7,New York,mobile,0
+107.22,16,London,desktop,0
+50.49,19,London,desktop,0
+94.97,17,London,desktop,0
+89.76,14,Berlin,mobile,0
+46.06,19,Berlin,desktop,0
+54.82,12,Mumbai,tablet,0
+79.84,21,New York,mobile,0
+31.6,18,Mumbai,desktop,0
+35.22,16,New York,desktop,0
+80.88,9,Tokyo,mobile,0
+74.27,21,Mumbai,mobile,0
+34.43,9,Mumbai,mobile,0
+125.06,14,Tokyo,mobile,0
+28.29,13,London,mobile,0
+65.63,18,London,desktop,0
+121.32,17,Berlin,desktop,0
+77.52,8,Mumbai,desktop,0
+617.25,4,Berlin,mobile,1
+91.82,15,New York,mobile,0
+100.7,9,New York,mobile,0
+60.87,22,Mumbai,desktop,0
+83.97,21,Mumbai,desktop,0
+56.26,12,Berlin,tablet,0
+83.2,22,London,mobile,0
+81.9,8,New York,desktop,0
+41.36,9,Berlin,mobile,0
+113.4,8,Berlin,desktop,0
+1.0,9,New York,desktop,0
+16.66,9,London,tablet,0
+104.89,18,Berlin,tablet,0
+53.55,18,New York,tablet,0
+89.55,22,London,mobile,0
+69.98,7,London,desktop,0
+63.98,15,New York,mobile,0
+5.0,23,Mumbai,mobile,1
+55.84,14,London,desktop,0
+256.41,5,Mumbai,mobile,1
+126.17,14,London,desktop,0
+76.38,15,Mumbai,mobile,0
+90.92,21,New York,mobile,0
+81.83,11,Mumbai,mobile,0
+80.82,12,Mumbai,mobile,0
+109.37,12,London,desktop,0
+56.29,7,Mumbai,tablet,0
+139.06,21,Mumbai,mobile,0
+664.01,0,London,desktop,1
+92.35,22,Mumbai,desktop,0
+60.38,15,New York,mobile,0
+56.92,12,Berlin,mobile,0
+54.62,17,Mumbai,desktop,0
+447.79,5,Mumbai,mobile,1
+60.18,22,Berlin,mobile,0
+144.77,20,Berlin,mobile,0
+66.27,13,Mumbai,mobile,0
+30.56,7,New York,mobile,0
+91.06,9,Mumbai,mobile,0
+106.97,9,London,desktop,0
+104.61,21,Tokyo,tablet,0
+23.27,13,New York,desktop,0
+44.14,21,London,tablet,0
+94.65,20,London,mobile,0
+101.56,8,Mumbai,mobile,0
+85.98,13,London,mobile,0
+87.1,20,London,desktop,0
+6.53,12,London,mobile,0
+66.33,14,London,desktop,0
+110.17,13,New York,mobile,0
+58.9,19,New York,desktop,0
+80.32,12,Tokyo,tablet,0
+103.1,20,London,desktop,0
+76.7,21,London,tablet,0
+140.28,14,New York,mobile,0
+96.81,14,London,mobile,0
+98.04,10,Mumbai,mobile,0
+46.47,19,London,mobile,0
+66.1,6,New York,desktop,0
+101.53,9,Mumbai,mobile,0
+37.46,7,Tokyo,desktop,0
+72.6,6,Tokyo,desktop,0
+69.28,19,New York,desktop,0
+5.29,22,Tokyo,desktop,0
+103.17,14,London,mobile,0
+42.35,9,New York,desktop,0
+58.26,12,London,desktop,0
+63.81,20,New York,mobile,0
+79.1,7,Berlin,mobile,0
+137.78,14,Berlin,tablet,0
+96.7,8,London,desktop,0
+43.54,21,London,mobile,0
+63.55,9,London,desktop,0
+97.43,16,London,desktop,0
+130.23,18,Mumbai,mobile,0
+95.14,14,New York,desktop,0
+101.67,9,Berlin,mobile,0
+65.69,22,New York,mobile,0
+292.36,23,Berlin,mobile,1
+114.11,10,Berlin,desktop,0
+94.91,13,Berlin,mobile,0
+136.83,18,New York,mobile,0
+79.63,16,New York,mobile,0
+83.59,7,Mumbai,mobile,0
+104.71,12,Mumbai,mobile,0
+138.86,10,Mumbai,mobile,0
+102.41,19,London,mobile,0
+66.36,10,Berlin,tablet,0
+111.93,15,London,desktop,0
+104.1,10,London,mobile,0
+118.71,17,Tokyo,mobile,0
+85.97,10,Mumbai,mobile,0
+69.74,19,Mumbai,mobile,0
+112.81,14,Tokyo,desktop,0
+94.71,14,Mumbai,mobile,0
+45.63,11,Berlin,mobile,0
